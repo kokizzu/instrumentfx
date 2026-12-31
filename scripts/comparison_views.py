@@ -929,7 +929,7 @@ def test_comparison_selection():
     membership = state['comparison_membership']
     expected_summary = f"Four-table comparisons: {len(membership['all-guitar.md'])} guitar, {len(membership['all-bass.md'])} documented bass-capable, {len(membership['all-vocal.md'])} vocal; technical and market verification remain incomplete."
     assert state['migration']['root_category_and_instrument_views'] == expected_summary, 'Live migration summary has stale instrument counts'
-    expected_warning = f"{state['canonical_root_model_count']} root-canonical models;{state['legacy_only_model_count']} legacy-only. Legacy compatibility files remain;specification and market research incomplete."
+    expected_warning = f"{state['canonical_root_model_count']} root-canonical models;{state['legacy_only_model_count']} legacy-only. Specification and market research remain incomplete."
     assert state['migration']['warning'] == expected_warning, 'Live migration warning has stale inventory counts'
     readme = (ROOT/'README.md').read_text()
     stale = re.sub(r'(\| \[brand/JOYO.md\]\(brand/JOYO.md\) \|)[^\n]+', r'\g<1>GEM BOX original,II,III |', readme)
