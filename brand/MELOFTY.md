@@ -18,6 +18,7 @@ Consolidated **2026-11-04** from the revision-qualified findings below; this is 
 |---|---|
 | Displays / controls | Manufacturer V1.7.4: 7-inch color touchscreen, mini readouts, 4 rotaries, 9 footswitches, 4 named panel buttons plus power/lock. Six performance switches in documented modes. Importer explicitly reports nine individual switch displays. The V1.7.4 manufacturer panel diagram was visually inspected2026-11-06: nine switch-associated readout positions and a separate pedal readout; independent physical panel count and LCD/OLED technology remain unresolved. A [retailer OLED claim](#axom-max--retailer-oled-lead-and-specification-conflicts) is separately qualified. Separate pedal readout is not added to nine. |
 | Expression | Built-in toe-switched MASTER+EXP1 or EXP1+EXP2; MASTER Pre/Post and 0–100 endpoints. External EXP3, 10–100kΩ TRS; internal EXP2/EXP3 wording conflict retained. External global master assignment and headphone/USB/loop/tail coverage remain unknown. |
+| Live control | [Six scenes per preset or three scenes plus three stomps in Hybrid 3](#axom-max--pitch-scenes-and-live-switching). Two scenes per switch remain unverified. |
 | Processing / memory | Two nine-slot chains, CPU-limited; 19 modules, advertised 880+ models, 504 locations and six Subpatch scenes. Default MIDI map separates two factory and two user banks, each126 locations; supplied/blank allocation remains manufacturer-unverified. [Recovered quick-guide19-entry list](#axom-max--recovered-quick-guide-processing-category-census) is documented; per-category algorithm counts andcurrent-firmware census remain pending. [Cross-chain slot occupancy](#axom-max--cross-chain-move-and-module-editing-boundaries) is separate from CPU availability. |
 | Connections / power / body | Guitar TS, mic/line combo with switchable48V phantom, two sends/two returns, TS/XLR stereo mains, phones, EXP, MIDI IN/OUT-THRU and USB-C. Phones6.35mm is corroborated in several manuals; German specification3.5mm conflict remains. 9VDC/3A center-negative;381×230×73mm axes unlabeled;3.45kg. USB bus power is not established. |
 | Creative / additional distributor instrument examples | [Adagio Italia,2026-09-29](#axom-max--italian-distributor-instrument-examples-and-source-conflicts) names acoustic guitar,12-string andbanjo inaddition toviolin/sax/flute. These are sound examples,not verifiedalgorithm names,polyphony ordedicated acoustic-simulator architecture. |
@@ -31,6 +32,22 @@ Consolidated **2026-11-04** from the revision-qualified findings below; this is 
 | Indonesia hardware | No qualified exact Shopee offer, live stock or separate new/used IDR established. Seller/accessory/bundle identity must be checked before adding a price. |
 
 Sources, page references, historical claims and unresolved contradictions are retained in the detailed sections below. No current-firmware equivalence or ownership is inferred.
+
+### AXOM MAX — pitch scenes and live switching
+
+Checked 2026-12-31 against the [manufacturer manual V1.7.4](https://shop-warwick.b-cdn.net/media/23/53/74/1790324346/4on4_MEL_AXOM_MAX_Manual_EN.pdf?ts=1790324346) and [MELOFTY FAQ](https://www.meloftyaudio.com/faq). No hardware test. This model remains outside the active inventory.
+
+**Six scenes per preset.** FS3–5 and FS7–9 share the six performance positions. FS1 handles tap/functions and FS2/6 handle banks and utilities. The [mode diagrams on pp. 10–12](https://shop-warwick.b-cdn.net/media/23/53/74/1790324346/4on4_MEL_AXOM_MAX_Manual_EN.pdf?ts=1790324346#page=10) show what is available at once.
+
+| Mode | One press recalls or toggles | Practical limit |
+|---|---|---|
+| Subpatch | One of S1–S6 | All six performance switches select scenes. |
+| Stomp | Bypass of one or more modules per switch | Latching toggles on/off. Momentary returns on release. Neither documents two scene recalls on one switch. |
+| Hybrid 3 | Three stomps and three scenes | Each row can display 1–3 or 4–6. Six scene switches plus two dedicated stomps are unavailable in this layout. |
+
+**Keeping a tone while changing key.** The [scene editor, pp. 21–23](https://shop-warwick.b-cdn.net/media/23/53/74/1790324346/4on4_MEL_AXOM_MAX_Manual_EN.pdf?ts=1790324346#page=21) links module parameters and bypass within a preset by default. Enable SUBPATCH on Pitch alone to vary its settings by scene. Leave drive and Acoustic Sim linked. This documents shared editing. Test whether a temporary stomp survives a scene change before relying on it live. The FAQ identifies FX → Acoustic Sim with a nylon sound and gives an octave-down Pitch example. It reports no dedicated 12-string sound, qualifying the [earlier distributor examples](#axom-max--italian-distributor-instrument-examples-and-source-conflicts). Chord tracking and the exact semitone range remain open.
+
+**Twelve choices and song order.** Using one scene per pitch takes at least two presets for twelve choices. Saving a preset sets its starting scene. [AXOM Controller, p. 54](https://shop-warwick.b-cdn.net/media/23/53/74/1790324346/4on4_MEL_AXOM_MAX_Manual_EN.pdf?ts=1790324346#page=54) lets players reorder and copy presets. Neither this procedure nor the [mobile app 2.0.0 notes](https://apps.apple.com/us/app/melofty/id6762972347) establishes linked edits across copies or a song list referencing reusable rigs. [MIDI Learn, pp. 37–40](https://shop-warwick.b-cdn.net/media/23/53/74/1790324346/4on4_MEL_AXOM_MAX_Manual_EN.pdf?ts=1790324346#page=37) lists six scene recalls, stomp and block toggles, and expression controls. Direct MIDI selection of a pitch interval remains unverified.
 
 ### Initial discovery baseline — 31 October 2026
 

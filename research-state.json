@@ -143696,6 +143696,18 @@
       "active": false,
       "fully_verified": false,
       "root": "brand/MELOFTY.md#axom-max--partial-discovery-lead",
+      "live_switching": {
+        "checked": "2026-12-31",
+        "evidence": "brand/MELOFTY.md#axom-max--pitch-scenes-and-live-switching",
+        "sources": [
+          "https://shop-warwick.b-cdn.net/media/23/53/74/1790324346/4on4_MEL_AXOM_MAX_Manual_EN.pdf?ts=1790324346",
+          "https://www.meloftyaudio.com/faq",
+          "https://apps.apple.com/us/app/melofty/id6762972347"
+        ],
+        "scope": "V1.7.4 pp. 5, 9–12, 21–23, 37–40, 54. App 2.0.0 is a separate version.",
+        "finding": "Six subpatches per preset. Hybrid 3 exposes three scenes and three stomp controls. Module parameters and bypass linked by default. FAQ confirms Pitch and Acoustic Sim with nylon, qualifies the 12-string claim.",
+        "next": "Test live stomp persistence, chord transposition, per-switch scene pairs and song references on current hardware. Keep outside active counts."
+      },
       "source": "https://shop.warwick.de/media/23/53/74/1790324346/4on4_MEL_AXOM_MAX_Manual_EN.pdf?ts=1790324346",
       "identity": "Manufacturer-authored V1.7.4 2026-08-31,58pages",
       "layout": "Mini screens documented; count/placement/technology unresolved; screenshot failed.",
