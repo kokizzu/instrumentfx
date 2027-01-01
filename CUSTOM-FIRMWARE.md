@@ -350,7 +350,7 @@ A **patch** modifies a specific factory version. A **replacement** runs a differ
         3. [OpenGP180](https://github.com/freedomcomedelivery/OpenGP180) — R5.1 port of OpenGP150, tested on the author’s GP-180
             1. Use four scenes per preset and eight setlists of up to 32 songs each. Assign the third switch in Stomp or Hybrid mode and hold it in Live Set to advance a scene.
             2. Build a 12-block chain and load up to 15 NAM models, 10 IRs and eight custom effects.
-    6. [GP-200](brand/VALETON.md#gp-200)
+    6. [GP-200](brand/VALETON.md#gp-200) · [Stock 1.9.3](https://www.valeton.net/firmware/#130-131-wpfd-gp-200-gp-200r-gp-200x) now [includes native NAM A2 Lite and Global TAP](https://guitarload.com.br/noticia/valeton-gp-200-nam-a2-lite-nativo-atualizacao/). Check each patch’s supported base version. Compatibility with 1.9.3 is unverified.
         1. [GP-200 Custom 0.8.5](https://github.com/Goaltoday/GP-200-FIRMWARE-MODS) — Goaltoday, patch for 1.8.0 or 1.8.2. [altstrument](https://altstrument.org/firmware/valeton-gp-200/gp-200-firmware-mods) also lists the GP-200X and R. The author excludes the GP-200JR and GP-200LT.
             1. Recall [eight scenes](https://github.com/Goaltoday/GP-200-FIRMWARE-MODS/blob/main/docs/scenes.md) plus the base sound per preset. Each scene can change parameters and bypass states while keeping the same models, order and routing.
             2. Use two effects from the [same family](https://github.com/Goaltoday/GP-200-FIRMWARE-MODS/blob/main/docs/effect-blocks.md), split the chain into two independently panned paths and see DSP usage on screen.
