@@ -1,6 +1,6 @@
 # Darkglass multi-effects
 
-[All bass](../all-bass.md) · [Repository](../README.md)
+[All guitar](../all-guitar.md) · [All bass](../all-bass.md) · [Repository](../README.md)
 
 <!-- brand-index begins -->
 **Model and section index — A–Z, natural numeric order**
@@ -16,18 +16,25 @@
 | Field | Sourced finding |
 |---|---|
 | Firmware / first hardware release | 2025-04-22 (manufacturer announcement proxy). Manufacturer announcement reproduced as a press release by Bass Gear Magazine; exact first retail shipment unverified. [launch 1](https://www.bassgearmag.com/darkglass-electronics-introduces-anagram-the-future-of-bass-reimagined/) |
-| Firmware / latest verification | KosmOS 1.19.2 — Latest verified. Current manufacturer product page lists 1.19.2, fixing clearing hidden/favorite blocks. Linked package filename identifies build 1.19.2.24 dated 2026-11-05; build date is not a verified public release date. Update span uncomputed. Suite app and manual 1.17 versions are separate. [firmware 1](https://www.darkglass.com/en-gb/products/anagram) |
-| Firmware / release date | Not verified (unknown precision) |
-| Firmware / release-to-update duration | Not calculable from verified dates; observed release span, not continuous support or promised future updates. |
-| Firmware / audit date | 2026-11-21; [firmware recap](../FIRMWARE-UPDATES.md). |
+| Firmware / latest verification | KosmOS 1.21.1 — Latest verified. Darkglass lists KosmOS 1.21.1 as the latest device firmware. Its December 18 announcement calls the release 1.21. The same-day community record gives the patch number. All Anagrams now have 15 Guitar Essentials blocks and ten additional guitar blocks. This release also adds instrument and subcategory filters and fixes some dual-mono routing after Merge. [firmware 1](https://www.darkglass.com/products/darkglass-suite) [firmware 2](https://www.youtube.com/watch?v=Imim0eWcRzI) [firmware 3](https://anagramanswers.com/threads/kosmos-1-21-1.879/) |
+| Firmware / release date | 2026-12-18 (day precision) |
+| Firmware / release-to-update duration | 1.66 years; observed release span, not continuous support or promised future updates. |
+| Firmware / audit date | 2027-01-01; [firmware recap](../FIRMWARE-UPDATES.md). |
 | Pitch / note handling | Documented polyphonic. Manufacturer explicitly labels Pitch Shifter and Subcitri Octaver polyphonic; Sublime and Sublemon Octavers monophonic. Pitch Bender also listed, without an explicit input-polyphony label in the checked list. Exact shift ranges unverified here. [pitch 1](https://www.darkglass.com/pages/anagram-manual) [pitch 2](https://api.darkglass.com/static/Anagram-Manual.pdf) |
 | Pitch / preset recall | KosmOS 1.17 manual: 42 banks × 3 = 126 presets; read-only factory area can be copied into writable User area. Later area expansion and full current capacity not reconciled; not a fixed 126 factory plus 126 user claim. |
 | Pitch / DSP resources | Six-core architecture; manual chain view supports two rows and up to 24 blocks per preset. This does not guarantee 24 pitch instances. No manufacturer per-pitch CPU percentage or measured pitch-instance ceiling in checked sources; resource use remains algorithm/chain dependent and unmeasured. |
 | Pitch / qualifications | Polyphony labels concern the named algorithms, not every octave or synth block. Axioma is explicitly a mono synth. No Hotone resource percentage transferred. |
 | Pitch / comparison | [Polyphony, presets and DSP recap](../PITCH-SHIFTING.md). |
 
+Firmware rechecked on 2027-01-01. The pitch evidence retains its 2026-11-21 review date and original revision limits.
+
+Earlier firmware evidence as of 2026-11-21 · Current manufacturer product page lists 1.19.2, fixing clearing hidden/favorite blocks. Linked package filename identifies build 1.19.2.24 dated 2026-11-05; build date is not a verified public release date. Update span uncomputed. Suite app and manual 1.17 versions are separate.
+
 Sources checked:
 
+- [Darkglass Anagram firmware history](https://www.darkglass.com/products/darkglass-suite) — The manufacturer marks 1.21.1 as latest, with 1.20.0 and 1.19.2 below it. The changelog opens the 15 Guitar Essentials blocks to all users, adds ten more guitar blocks, and fixes area reordering and some dual-mono chains after Merge. (checked 2027-01-01).
+- [Darkglass Electronics announcement of the 1.21 guitar update](https://www.youtube.com/watch?v=Imim0eWcRzI) — Published December 18, 2026. The manufacturer announces 25 free guitar blocks for all Anagram owners. (checked 2027-01-01).
+- [Anagram Answers release thread](https://anagramanswers.com/threads/kosmos-1-21-1.879/) — The contemporaneous user community post identifies the December 18 release as 1.21.1. Darkglass labels its dated video 1.21. (checked 2027-01-01).
 - [Darkglass introduces ANAGRAM press release](https://www.bassgearmag.com/darkglass-electronics-introduces-anagram-the-future-of-bass-reimagined/) — Helsinki April 22, 2025 launch announcement; not an independently verified first shipment. (Manufacturer announcement reproduced by Bass Gear Magazine).
 - [Darkglass Anagram current firmware and changelog](https://www.darkglass.com/en-gb/products/anagram) — KosmOS 1.19.2 and hidden/favorite-block clearing fix. Package name 1.19.2.24 with 2026-11-05 build label, not a dated release announcement. (Manufacturer current product web text and linked package URL).
 - [Darkglass Anagram official block list](https://www.darkglass.com/pages/anagram-manual) — Pitch Shifter/Subcitri explicitly polyphonic; Sublime/Sublemon explicitly monophonic; Pitch Bender and mono Axioma separately listed. (Manufacturer current manual/support web text).
@@ -55,7 +62,7 @@ Sources checked:
 <!-- model-images:Darkglass::Anagram ends -->
 
 
-Bass multi-effects platform; checked2026-10-18,partial. Ownership unverified. Guitar cabinet choices do not independently establish guitar/vocal comparison membership. Expression accessory is a separate product,not another processor.
+Guitar and bass multi-effects on [KosmOS 1.21.1](https://www.darkglass.com/products/darkglass-suite). Darkglass [announced 25 free guitar blocks](https://www.youtube.com/watch?v=Imim0eWcRzI) for all Anagram owners on December 18, 2026. The earlier bass-focused review was checked 2026-10-18. Ownership remains unverified. Expression accessory is a separate product,not another processor.
 
 | Field | Finding / qualification | Evidence |
 |---|---|---|
@@ -63,6 +70,7 @@ Bass multi-effects platform; checked2026-10-18,partial. Ownership unverified. Gu
 | Knobs / footswitches / buttons |6 endless push rotaries,3 footswitches;separate button census pending visual audit. Encoder pushes are not extra standalone buttons. | [Product][ANA-P] |
 | Display |**7-inch touchscreen**;published color-mode detail unverified. | [Product][ANA-P] |
 | Processing / category choices |Hexacore,32-bit48kHz;advertised12 serial/24 parallel blocks,50+effects. Exact category census andDSP/model-complexity restrictions unresolved. | [Product][ANA-P] |
+| Processing / KosmOS 1.21.1 | Darkglass opened the 12 amps and three drives from Guitar Essentials to all owners and added ten guitar blocks. The 25 blocks are library choices. The simultaneous processing limit is a separate specification. | [Darkglass changelog](https://www.darkglass.com/products/darkglass-suite) and [manufacturer announcement](https://www.youtube.com/watch?v=Imim0eWcRzI) |
 | Processing / version1.19.1 census | [Global manufacturer block list](https://www.darkglass.com/pages/anagram-manual),checked **2026-11-04**: **124 listed entries**;4 preamps,12 amps,23 bass cabinets,6 guitar cabinets,18 artist cabinets,12 drives,16 EQ/filter/dynamics,12 modulation/pitch,8 delay/reverb,13 utilities. New names relative tosaved1.18.1 census include **Hi-Five103,SWE Nordline4×10,Pheral91 Phaser**. Axioma remains explicitly mono;Subcitri/Pitch Shifter explicitly polyphonic. Counts include loaders/variants,not124 simultaneous orguaranteedlicensed effects. Regional1.17.3 page andPDF1.17 remain dated sources;exact introduction versions unverified. | [Global block list](https://www.darkglass.com/pages/anagram-manual) |
 | Firmware /1.19 introduction and routing fixes | **1.19.0 introduces Hi-Five103,Pheral91 andSWE Nordline IRs**. **1.19.1** fixes NAM A2 input-level regression andFX Loop/Return blend coloration/phase;maker warns presets may sound different withBlend<100% orwhenbypassed andcombined withMerge. Release claims,not adevice test. | [Manufacturer changelog](https://www.darkglass.com/products/darkglass-suite),checked2026-11-04 |
 | MIDI /1.19 scene-bank behavior | **Sets Bank & Scene** changes active bank;**Sets Scene** preserves it. Next/Previous skips empty scenes andwraps. This separates MIDI scene selection fromwhich scenes onboard feet activate;not additional scenes/presets orglobal EXP. | [Manufacturer1.19.0 notes](https://www.darkglass.com/products/darkglass-suite) |
@@ -147,8 +155,8 @@ Checked 2026-10-18; no plugin/manual files downloaded.
 | Synth / Axioma architecture and templates | [Official nine-page Axioma manual](https://cdn.shopify.com/s/files/1/0735/5065/9813/files/Axioma_Manual.pdf?v=1789980649),read as text: **monophonic**,12 templates,two oscillators plus octave-down sub,dry/synth blend. Saw/square/triangle waveforms,oscillator coarse/fine tuning;filter cutoff,resonance,envelope/decay andattack/release. Templates are plugin starting sounds,not12 additional hardware preset locations. |
 | Synth / Axioma tracking restrictions | Instrument modes:4-string bass,5-string bass,5/6-string,guitar,baritone/wide. **Does not track below open B of5-string bass**. Sensitivity controls detection,not output level. Manufacturer recommends first block andclean single-note playing;chords/double-stops are not tracked polyphonically. Guitar mode establishes this plugin’s intended input,not ordinary-offer entitlement toall Guitar Essentials content. |
 | Synth / Axioma arpeggiator | Root-triggered diatonic arpeggiation:16th-note steps,Free/key selection;Major,Minor,Maj7,Min7,Minor-Major7;Up,Down,Up-Down,Random;1–3octaves. Newnotes restart pattern. This is synth arpeggiation,not documented drum accompaniment. |
-| Processing / Guitar Essentials edition | [Official edition page](https://www.darkglass.com/en-int/pages/anagram-guitar-essentials) lists **12 amplifiers and3 drive pedals**,dedicated rendered interfaces;limited Sweetwater/Andertons edition,matte-black chassis/shiny-black knobs andleather case. This is a documented edition lead,not a newly counted Indonesian hardware model orproof the ordinary cached offer includes these plugins/case. |
-| Editor / licensing evidence gap | Official edition links [Anagram Marketplace](https://marketplace.anagram.shop/),but browser text response was empty. Edition page establishes bundled premium guitar content;ordinary-device purchase eligibility,price,activation,transfer andused-device license retention remain unverified. Open-source component notices are not marketplace entitlement evidence. |
+| Processing / Guitar Essentials edition | [Official edition page](https://www.darkglass.com/en-int/pages/anagram-guitar-essentials) lists **12 amplifiers and3 drive pedals**,dedicated rendered interfaces;limited Sweetwater/Andertons edition,matte-black chassis/shiny-black knobs andleather case. The physical bundle remains edition-specific. [KosmOS 1.21.1](https://www.darkglass.com/products/darkglass-suite) now makes the 15 Guitar Essentials blocks available on the regular unit as well. No additional hardware model is counted. |
+| Editor / licensing evidence gap | Official edition links [Anagram Marketplace](https://marketplace.anagram.shop/),but browser text response was empty. Guitar Essentials is available to all owners as of 1.21.1. Pricing, activation, transfer and used-device access for other paid content remain unverified. Open-source component notices are not marketplace entitlement evidence. |
 
 Next research: return toexact Shopee discovery,prioritizing an identifiable Guitar Essentials offer oranother eligible missing model. Retain unresolved file-format,area-capacity,license andpanel fields forAnagram rather than repeating unchanged searches.
 

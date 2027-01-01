@@ -27107,14 +27107,14 @@
   },
   "instrument_views": {
     "all-guitar.md": {
-      "record_count": 338,
+      "record_count": 339,
       "scope": "All recorded eligible guitar/acoustic multi-effects; four complete comparison tables, not navigation only",
       "technical_refresh": false
     },
     "all-bass.md": {
       "record_count": 179,
-      "bass_focused_record_count": 40,
-      "shared_bass_capable_count": 139,
+      "bass_focused_record_count": 39,
+      "shared_bass_capable_count": 140,
       "scope": "All positively documented bass-capable records in current classification, compared across four tables; remaining guitar classification explicitly unresolved",
       "technical_refresh": false
     },
@@ -27137,7 +27137,7 @@
     "legacy_effects_directory_present": true,
     "new_progress_markdown_created": false,
     "new_effects_directory_documents_created": false,
-    "root_category_and_instrument_views": "Four-table comparisons: 338 guitar, 179 documented bass-capable, 73 vocal; technical and market verification remain incomplete.",
+    "root_category_and_instrument_views": "Four-table comparisons: 339 guitar, 179 documented bass-capable, 73 vocal; technical and market verification remain incomplete.",
     "headrush_saved_models_consolidated": true,
     "old_sources_deleted_this_session": true,
     "warning": "403 root-canonical models;0 legacy-only. Specification and market research remain incomplete.",
@@ -58162,15 +58162,15 @@
     "unique_brand_model_pairs": 403,
     "canonical_root_models": 403,
     "legacy_only_models": 0,
-    "guitar_view_models": 338,
-    "bass_focused_models": 40,
+    "guitar_view_models": 339,
+    "bass_focused_models": 39,
     "vocal_only_models": 25,
     "vocal_view_models": 73,
     "excluded_overlap": 0,
     "count_method": "Locally checked sum of inventory list lengths, unique pairs and instrument partition; consolidation does not add models",
     "date": "2027-01-01",
     "bass_view_models": 179,
-    "bass_shared_models": 139,
+    "bass_shared_models": 140,
     "comparison_tables_per_instrument": 4,
     "specialists_segregated": true,
     "workflow_files": 0,
@@ -58584,6 +58584,7 @@
       "Mosky::RC5",
       "Mosky::DC5",
       "Ammoon::PockRock",
+      "Darkglass::Anagram",
       "DK::iE-550",
       "DK::iE-350",
       "Blackstar::ID:X Floor Three",
@@ -58858,6 +58859,7 @@
     ]
   },
   "comparison_bass_basis": {
+    "Darkglass::Anagram": "Darkglass documents bass processing in the [Anagram manual](https://www.darkglass.com/pages/anagram-manual) and made 25 guitar blocks available to every Anagram in [KosmOS 1.21.1](https://www.darkglass.com/products/darkglass-suite).",
     "NUX::MG-50Li": "Exact MG-50Li global manufacturer explicitly supports guitar and bass;US manufacturer also identifies bassists. Not inferred from EQ,capture loading or a sibling. https://nuxaudio.com/product/mg50li/ https://www.nux.us/products/mg-50li",
     "MOD Audio::Duo": "Exact original Duo manufacturer product explicitly supports guitar,bass andvoice withindependent processing;noDuoX inference. https://mod.audio/mod-duo/",
     "Fractal Audio::FM9 Turbo": "Own3.x manual explicitly coversTurbo andaccepts guitar/bass atInput1,p21;notMKII sibling inference. https://www.fractalaudio.com/downloads/manuals/FM9/FM9-Owners-Manual.pdf",
@@ -95633,7 +95635,7 @@
     "scope": "Explicit uncertainty signals in selected comparison field labels and values only; omissions, stale historical caveats and semantic conflicts need human review. Zero flags never means fully verified.",
     "model_count": 403,
     "models_with_signals": 403,
-    "flagged_field_count": 5539,
+    "flagged_field_count": 5544,
     "models": {
       "Alesis::MIDIverb 4": {
         "link": "brand/ALESIS.md#midiverb-4",
@@ -102316,6 +102318,20 @@
             ]
           },
           {
+            "field": "Processing / version1.19.1 census",
+            "source": "brand/DARKGLASS.md",
+            "signals": [
+              "unverified"
+            ]
+          },
+          {
+            "field": "Editor / current package listing",
+            "source": "brand/DARKGLASS.md",
+            "signals": [
+              "conflict"
+            ]
+          },
+          {
             "field": "Power / USB / battery",
             "source": "brand/DARKGLASS.md",
             "signals": [
@@ -102331,6 +102347,13 @@
           },
           {
             "field": "Synth / acoustic",
+            "source": "brand/DARKGLASS.md",
+            "signals": [
+              "unverified"
+            ]
+          },
+          {
+            "field": "Synth / creative index qualification",
             "source": "brand/DARKGLASS.md",
             "signals": [
               "unverified"
@@ -102443,6 +102466,20 @@
             "source": "brand/DARKGLASS.md",
             "signals": [
               "not_established"
+            ]
+          },
+          {
+            "field": "Firmware / first hardware release",
+            "source": "brand/DARKGLASS.md",
+            "signals": [
+              "unverified"
+            ]
+          },
+          {
+            "field": "Pitch / note handling",
+            "source": "brand/DARKGLASS.md",
+            "signals": [
+              "unverified"
             ]
           }
         ]
@@ -159025,8 +159062,8 @@
         "synth": "Axioma monophonic;twooscillatorsplussub",
         "pitch": "Subcitri/PitchShifterpolyphonic;Sublime/Sublemonmonophonic;PitchBenderunverified",
         "instrument": "Acousticsimulationunverified",
-        "qualification": "OwnAxiomamanual+1.19.1list;arpeggiator/Shimmer/moddelay;licenseandDSPqualification",
-        "evidence_basis": "Existingcanonicalmanufacturerrecords;notcompletefreshfourcategoryaudit"
+        "qualification": "The Axioma and 1.19.1 evidence retains its licensing and DSP limits. KosmOS 1.21.1 makes 25 guitar blocks available to all owners.",
+        "evidence_basis": "The earlier Axioma manual and block census are retained. Guitar availability checked 2027-01-01 against https://www.darkglass.com/products/darkglass-suite and https://www.youtube.com/watch?v=Imim0eWcRzI."
       },
       {
         "key": "Line 6::M13",
@@ -187866,7 +187903,7 @@
       },
       "Darkglass::Anagram": {
         "model_key": "Darkglass::Anagram",
-        "checked_date": "2026-11-21",
+        "checked_date": "2027-01-01",
         "first_release": {
           "date": "2025-04-22",
           "precision": "day",
@@ -187877,14 +187914,16 @@
           "note": "Manufacturer announcement reproduced as a press release by Bass Gear Magazine; exact first retail shipment unverified."
         },
         "firmware": {
-          "version": "KosmOS 1.19.2",
-          "date": null,
-          "precision": "unknown",
+          "version": "KosmOS 1.21.1",
+          "date": "2026-12-18",
+          "precision": "day",
           "status": "verified_latest",
           "source_urls": [
-            "https://www.darkglass.com/en-gb/products/anagram"
+            "https://www.darkglass.com/products/darkglass-suite",
+            "https://www.youtube.com/watch?v=Imim0eWcRzI",
+            "https://anagramanswers.com/threads/kosmos-1-21-1.879/"
           ],
-          "note": "Current manufacturer product page lists 1.19.2, fixing clearing hidden/favorite blocks. Linked package filename identifies build 1.19.2.24 dated 2026-11-05; build date is not a verified public release date. Update span uncomputed. Suite app and manual 1.17 versions are separate."
+          "note": "Darkglass lists KosmOS 1.21.1 as the latest device firmware. Its December 18 announcement calls the release 1.21. The same-day community record gives the patch number. All Anagrams now have 15 Guitar Essentials blocks and ten additional guitar blocks. This release also adds instrument and subcategory filters and fixes some dual-mono routing after Merge."
         },
         "pitch": {
           "status": "documented_polyphonic",
@@ -187901,6 +187940,24 @@
           ]
         },
         "sources": [
+          {
+            "url": "https://www.darkglass.com/products/darkglass-suite",
+            "title": "Darkglass Anagram firmware history",
+            "access": "checked 2027-01-01",
+            "evidence": "The manufacturer marks 1.21.1 as latest, with 1.20.0 and 1.19.2 below it. The changelog opens the 15 Guitar Essentials blocks to all users, adds ten more guitar blocks, and fixes area reordering and some dual-mono chains after Merge."
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=Imim0eWcRzI",
+            "title": "Darkglass Electronics announcement of the 1.21 guitar update",
+            "access": "checked 2027-01-01",
+            "evidence": "Published December 18, 2026. The manufacturer announces 25 free guitar blocks for all Anagram owners."
+          },
+          {
+            "url": "https://anagramanswers.com/threads/kosmos-1-21-1.879/",
+            "title": "Anagram Answers release thread",
+            "access": "checked 2027-01-01",
+            "evidence": "The contemporaneous user community post identifies the December 18 release as 1.21.1. Darkglass labels its dated video 1.21."
+          },
           {
             "url": "https://www.bassgearmag.com/darkglass-electronics-introduces-anagram-the-future-of-bass-reimagined/",
             "title": "Darkglass introduces ANAGRAM press release",
@@ -187926,8 +187983,85 @@
             "evidence": "Six cores, two-row 24-block chain view, 42 three-preset banks and factory-to-user copying. Earlier manual is not proof of all 1.19.2 capacities."
           }
         ],
-        "duration": null,
-        "audit_format": "firmware-pitch-v1"
+        "duration": {
+          "minimum_days": 605,
+          "maximum_days": 605,
+          "label": "1.66 years"
+        },
+        "audit_format": "firmware-pitch-v1",
+        "prior_audits": [
+          {
+            "model_key": "Darkglass::Anagram",
+            "checked_date": "2026-11-21",
+            "first_release": {
+              "date": "2025-04-22",
+              "precision": "day",
+              "kind": "manufacturer_announcement_proxy",
+              "source_urls": [
+                "https://www.bassgearmag.com/darkglass-electronics-introduces-anagram-the-future-of-bass-reimagined/"
+              ],
+              "note": "Manufacturer announcement reproduced as a press release by Bass Gear Magazine; exact first retail shipment unverified."
+            },
+            "firmware": {
+              "version": "KosmOS 1.19.2",
+              "date": null,
+              "precision": "unknown",
+              "status": "verified_latest",
+              "source_urls": [
+                "https://www.darkglass.com/en-gb/products/anagram"
+              ],
+              "note": "Current manufacturer product page lists 1.19.2, fixing clearing hidden/favorite blocks. Linked package filename identifies build 1.19.2.24 dated 2026-11-05; build date is not a verified public release date. Update span uncomputed. Suite app and manual 1.17 versions are separate."
+            },
+            "pitch": {
+              "status": "documented_polyphonic",
+              "algorithms": "Manufacturer explicitly labels Pitch Shifter and Subcitri Octaver polyphonic; Sublime and Sublemon Octavers monophonic. Pitch Bender also listed, without an explicit input-polyphony label in the checked list. Exact shift ranges unverified here.",
+              "preset": "KosmOS 1.17 manual: 42 banks × 3 = 126 presets; read-only factory area can be copied into writable User area. Later area expansion and full current capacity not reconciled; not a fixed 126 factory plus 126 user claim.",
+              "dsp": "Six-core architecture; manual chain view supports two rows and up to 24 blocks per preset. This does not guarantee 24 pitch instances. No manufacturer per-pitch CPU percentage or measured pitch-instance ceiling in checked sources; resource use remains algorithm/chain dependent and unmeasured.",
+              "measurements": [],
+              "source_urls": [
+                "https://www.darkglass.com/pages/anagram-manual",
+                "https://api.darkglass.com/static/Anagram-Manual.pdf"
+              ],
+              "notes": [
+                "Polyphony labels concern the named algorithms, not every octave or synth block. Axioma is explicitly a mono synth. No Hotone resource percentage transferred."
+              ]
+            },
+            "sources": [
+              {
+                "url": "https://www.bassgearmag.com/darkglass-electronics-introduces-anagram-the-future-of-bass-reimagined/",
+                "title": "Darkglass introduces ANAGRAM press release",
+                "access": "Manufacturer announcement reproduced by Bass Gear Magazine",
+                "evidence": "Helsinki April 22, 2025 launch announcement; not an independently verified first shipment."
+              },
+              {
+                "url": "https://www.darkglass.com/en-gb/products/anagram",
+                "title": "Darkglass Anagram current firmware and changelog",
+                "access": "Manufacturer current product web text and linked package URL",
+                "evidence": "KosmOS 1.19.2 and hidden/favorite-block clearing fix. Package name 1.19.2.24 with 2026-11-05 build label, not a dated release announcement."
+              },
+              {
+                "url": "https://www.darkglass.com/pages/anagram-manual",
+                "title": "Darkglass Anagram official block list",
+                "access": "Manufacturer current manual/support web text",
+                "evidence": "Pitch Shifter/Subcitri explicitly polyphonic; Sublime/Sublemon explicitly monophonic; Pitch Bender and mono Axioma separately listed."
+              },
+              {
+                "url": "https://api.darkglass.com/static/Anagram-Manual.pdf",
+                "title": "Anagram manual, KosmOS 1.17",
+                "access": "Manufacturer 97-page PDF web text; cover version retained",
+                "evidence": "Six cores, two-row 24-block chain view, 42 three-preset banks and factory-to-user copying. Earlier manual is not proof of all 1.19.2 capacities."
+              }
+            ],
+            "duration": null,
+            "audit_format": "firmware-pitch-v1"
+          }
+        ],
+        "pitch_checked_date": "2026-11-21",
+        "firmware_checked_date": "2027-01-01",
+        "notes": [
+          "Firmware rechecked on 2027-01-01. The pitch evidence retains its 2026-11-21 review date and original revision limits.",
+          "Earlier firmware evidence as of 2026-11-21 · Current manufacturer product page lists 1.19.2, fixing clearing hidden/favorite blocks. Linked package filename identifies build 1.19.2.24 dated 2026-11-05; build date is not a verified public release date. Update span uncomputed. Suite app and manual 1.17 versions are separate."
+        ]
       },
       "DemonFX::Dual Mod Workstation": {
         "model_key": "DemonFX::Dual Mod Workstation",
@@ -220488,8 +220622,8 @@
     "next_models": [],
     "status": "all_models_checked_with_explicit_gaps",
     "completed_model_count": 403,
-    "last_model": "MOOER::GE100 Pro Li",
-    "last_commit_parent": "ed29dc584c44bf94b204f0ee45c0a0439281fafd",
+    "last_model": "Darkglass::Anagram",
+    "last_commit_parent": "f29352e024193b6b5bd41f1500f44603d28069df",
     "format_version": "firmware-pitch-v1",
     "pitch_next_models": [],
     "pitch_completed_model_count": 403,
