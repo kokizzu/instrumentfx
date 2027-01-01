@@ -9641,25 +9641,27 @@ Original manufacturer manual©2012. Text audit only;no device/software execution
 | Field | Sourced finding |
 |---|---|
 | Firmware / first hardware release | 2026-11 (manufacturer announced retail month (Japan)). Zoom release dated October 9 announces early November 2026 availability. Exact shipping day unverified; announcement date is not retail release. [launch 1](https://prtimes.jp/main/html/rd/p/000000018.000122390.html) |
-| Firmware / latest verification | 1.32 — Latest verified. Current support offers 1.32. November 2026 history adds SessionZ Pedal and SUB IN tuning, reduces DNA-model processing load and fixes Bluetooth noise. Initial 1.00 production is also November 2026; exact sequence dates unresolved. [firmware 1](https://zoomcorp.com/en/us/multi-effects/guitar-effects/neurig/neurig_support/) [firmware 2](https://zoomcorp.com/documents/4005/NEURIG_VersionHistory_132_en.pdf) |
-| Firmware / release date | 2026-11 (month precision) |
-| Firmware / release-to-update duration | -0.08–0.08 years (date ranges overlap; order unresolved); observed release span, not continuous support or promised future updates. |
-| Firmware / audit date | 2026-11-23; [firmware recap](../FIRMWARE-UPDATES.md). |
-| Pitch / note handling | Documented polyphonic. Poly Pitch Shifter explicitly supports chords. Separate Mono Pitch Shifter targets single-note playing; Pitch Shifter, Harmony Pitch Shifter and Octaver are also listed. Parameter ranges not established by the short effect list. [pitch 1](https://zoomcorp.com/manuals/neurig-en/) [pitch 2](https://zoomcorp.com/manuals/neurig-fx-list-en/) [pitch 3](https://zoomcorp.com/documents/4005/NEURIG_VersionHistory_132_en.pdf) [pitch 4](https://zoomcorp.com/documents/3975/E_NEURIG.pdf) |
-| Pitch / preset recall | 200 user Rigs; Program mode offers four Programs per Rig and up to three parameter settings per effect, recalled with Programs. Stomp mode stores one setting per effect. Auto Save defaults ON; manual saving available. External expression control supported. |
-| Pitch / DSP resources | Up to 14 effects, subject to a 100% processing budget. Unavailable choices are grayed out; Process Overflow shows individual effect loads. No numeric Poly Pitch Shifter cost established in reviewed text. Firmware 1.32 reduces DNA-model load, so overall capacity depends on firmware and chain. Manufacturer manual printed p.51 illustrates a rejected TS Drive selection at 41% against 91% already used, with Zoom Noise Reduction 2% and Phaser 3% entries. These are illustrative non-pitch loads, not measured current-firmware costs or a Poly Pitch Shifter percentage. |
-| Pitch / qualifications | Documentation only; no hardware load measurement. December 2026 capture/store features are advertised future additions, not assumed available on the audit date. |
+| Firmware / latest verification | 1.50 — Latest verified. Zoom released 1.50 on December 24 with Drop Tune, Spring 63, Reverse Reverb, expanded MIDI and expression control, NAM calibration and USB reamping. SessionZ Pedal 1.2.0 is a separate app release. [firmware 1](https://zoomcorp.com/en/us/multi-effects/guitar-effects/neurig/neurig_support/) [firmware 2](https://zoomcorp.com/en/us/news/neurig_v150/) |
+| Firmware / release date | 2026-12-24 (day precision) |
+| Firmware / release-to-update duration | 0.07–0.15 years; observed release span, not continuous support or promised future updates. |
+| Firmware / audit date | 2027-01-01; [firmware recap](../FIRMWARE-UPDATES.md). |
+| Pitch / note handling | Documented polyphonic. Poly Pitch Shifter and Drop Tune both support chords. Firmware 1.50 adds Drop Tune for downward shifts in semitone steps or by an octave. Mono Pitch Shifter and Pedal Mono Pitch target single notes. The list also includes Pitch Shifter, Harmony Pitch Shifter and Octaver. The full Poly Pitch Shifter range is unverified. [pitch 1](https://zoomcorp.com/en/us/news/neurig_v150/) [pitch 2](https://zoomcorp.com/manuals/neurig-en/) [pitch 3](https://zoomcorp.com/manuals/neurig-fx-list-en/) [pitch 4](https://zoomcorp.com/documents/4005/NEURIG_VersionHistory_132_en.pdf) [pitch 5](https://zoomcorp.com/documents/3975/E_NEURIG.pdf) |
+| Pitch / preset recall | 200 Rigs including 75 presets. Four Programs per Rig recall bypass states and up to three distinct parameter settings per effect. Stomp mode stores one setting per effect. Auto Save defaults on and manual saving is available. CC69 selects Programs A–D in Program mode. |
+| Pitch / DSP resources | Up to 14 effects per Rig within a 100% processing budget. Process Overflow shows individual loads and blocks over-budget choices. The 1.32 update reduced DNA model load. No verified DSP percentage for either chord shifter. An older manual example (p. 51) shows TS Drive at 41% rejected with 91% already used, including Zoom Noise Reduction at 2% and Phaser at 3%. These are illustrative loads for other effects. |
+| Pitch / qualifications | Documentation only. Four Program switches share three settings per effect. Four distinct shift amounts from one block, tracking quality and latency have not been verified. |
 | Pitch / comparison | [Polyphony, presets and DSP recap](../PITCH-SHIFTING.md). |
 
 Sources checked:
 
 - [Zoom NEURIG launch release](https://prtimes.jp/main/html/rd/p/000000018.000122390.html) — October 9, 2026 release announces early November 2026 Japanese retail. (manufacturer press release inspected).
-- [NEURIG support](https://zoomcorp.com/en/us/multi-effects/guitar-effects/neurig/neurig_support/) — Windows and Mac firmware 1.32 offered separately from driver and IR content. (official page inspected).
+- [NEURIG support](https://zoomcorp.com/en/us/multi-effects/guitar-effects/neurig/neurig_support/) — Firmware 1.50 for Windows and Mac, Windows 11 64-bit audio driver and the browser NAM/IR loader. (Zoom, checked 2027-01-01).
 - [NEURIG firmware history](https://zoomcorp.com/documents/4005/NEURIG_VersionHistory_132_en.pdf) — 1.32 November 2026: SessionZ, SUB IN tuner, reduced DNA load, Bluetooth fix. 1.00 production November 2026. (official PDF inspected).
-- [NEURIG operation manual](https://zoomcorp.com/manuals/neurig-en/) — 200 Rigs; four Programs, three effect parameter slots; auto-save. 14 effects subject to 100% budget, per-effect load display; expression control. (official HTML inspected).
-- [NEURIG effect list](https://zoomcorp.com/manuals/neurig-fx-list-en/) — Poly Pitch Shifter supports chords; separate Mono Pitch Shifter, generic Pitch Shifter, Harmony Pitch Shifter and Octaver. (official HTML inspected).
-- [NEURIG product features](https://zoomcorp.com/en/us/multi-effects/guitar-effects/neurig/) — Capture and store expansion advertised for December 2026, after this audit date. (official page inspected).
+- [NEURIG Operation Manual, Z2I-5931-02](https://zoomcorp.com/manuals/neurig-en/) — 75 preset Rigs within 200 total, four Programs, three slots per effect, 14 effects within the DSP limit, multiple control assignments and the 1.50 MIDI chart. (Zoom, checked 2027-01-01).
+- [NEURIG Effect List, Preset 1.20, Z2I-5985-02](https://zoomcorp.com/manuals/neurig-fx-list-en/) — Both Drop Tune and Poly Pitch Shifter support chords. The 14 categories contain 216 named entries including Tools. (Zoom, checked 2027-01-01).
+- [NEURIG product page, Zoom US](https://zoomcorp.com/en/us/multi-effects/guitar-effects/neurig/) — Select retailer availability, native NAM A2-Lite support, 22 multilayer IRs and a headline count of 139 effects. (Zoom, checked 2027-01-01).
 - [NEURIG operation manual — Process Overflow illustration, printed p.51](https://zoomcorp.com/documents/3975/E_NEURIG.pdf) — Illustration shows TS Drive 41%, Used 91%/100%, Zoom Noise Reduction 2%, Phaser 3%; no pitch algorithm visible. Manual warns display illustrations can differ from actual product. No hardware measurement or firmware-specific numeric pitch load inferred. (Official PDF downloaded and page 51 visually inspected; SHA256 f4cfd3536158bf19393f484d39c3a748c4b3307ce8bb977e969aa750c2ef761b).
+- [Zoom release announcement, December 24, 2026](https://zoomcorp.com/en/us/news/neurig_v150/) — Confirms chord-compatible Drop Tune, Spring 63, Reverse Reverb, MIDI, NAM calibration, expression, USB reamping and SessionZ Pedal capture. (Zoom, checked 2027-01-01).
+- [SessionZ Pedal Capture Guide 1.2, p. 8](https://zoomcorp.com/media/documents/E_SessionZ_Pedal_CaptureGuide.pdf) — Capture requires NEURIG 1.50 or later, SessionZ Pedal 1.2.0 or later, a connected app, Wi-Fi internet and TONE3000. (Zoom, checked 2027-01-01).
 
 <!-- firmware-pitch:Zoom::NEURIG ends -->
 
@@ -9683,7 +9685,7 @@ Sources checked:
 <!-- model-images:Zoom::NEURIG ends -->
 
 
-Checked 2026-10-18. Announced guitar multi-effects; planned early-November launch. Catalogue inclusion does not establish shipping or Indonesian availability. Partial; no device/software tested. Bass/vocal suitability unverified. [Product][NEU-P]
+**Guitar multi-effects** · Checked 2027-01-01. [Zoom US](https://zoomcorp.com/en/us/multi-effects/guitar-effects/neurig/) lists availability at select retailers. The original [Japan announcement][NEU-P] reviewed 2026-10-18 targeted early November. Indonesian stock and bass or vocal processing remain unverified. Documentation review only.
 
 <!-- comparison evidence begins -->
 | Field | Finding / qualification | Evidence |
@@ -9693,29 +9695,29 @@ Checked 2026-10-18. Announced guitar multi-effects; planned early-November launc
 | Controls / onboard previous-next Rig | English manufacturer manual describes **press1+2 for previous Rig,3+4 for next Rig** onHOME. Individual1–4 select Programs inProgram mode;these are different actions. **MASTER range:MUTE…+6dB,center0dB** applies to the hand knob,not proven external-pedal endpoints. | [Own English manual](https://zoomcorp.com/manuals/neurig-en/),Z2I-5931-01,checked2026-11-01;no hardware test |
 | Display | Two 240×320 touch LCDs. Diagonal and explicit color specification unresolved. | [Manual][NEU-M] |
 | Dimensions / weight | 236.4 W×120.6 D×54.2 H mm;850 g. | [Manual][NEU-M] |
-| Processing / memory | **Regional release status:** Japan early-November plan;US now advertises selected-retailer availability;no inspected shipping unit. [Manufacturer availability qualifications](#neurig--regional-release-status-boundary). Up to14 effects/RIG;200 user RIGs;up to4 programs/RIG, not800 independent RIGs. DSP-budget restriction detailed below. | [Manual][NEU-M] |
-| Factory memory | Preset1.00 enumerates75 RIGs:10 DNA Amp,10 DNA Stomp,50 Song,5 Routing. Initial slot layout/overwrite protection unverified. | [Rig list][NEU-R] |
-| Category choices | Preset1.00 derived census: Dynamics10,Filter15,Drive26,Drive-DNA10,Amp Head22,Amp Head-DNA10,Cabinet22,Amp+Cabinet-DNA10,Modulation26,SFX4,Delay17,Reverb17,Pedal17,Tool7. **213 entries=139 other effects+30 DNA+22 conventional amps+22 cabinets**. Document count, not installed-firmware test; identical names in distinct DNA/standard categories remain separate entries. | [Effect list][NEU-F] |
-| Synth / acoustic | Acoustic Simulator explicitly converts electric-guitar tone toward acoustic guitar. Mono Pitch Shifter and Poly Pitch Shifter are distinct; polyphonic pitch shifting is not polyphonic synthesis. Synth inventory unresolved. | [Effect list][NEU-F] |
+| Processing / memory | Up to **14 effects** per Rig within the DSP budget. **200 Rigs total**, each with up to four Programs. Program mode recalls effect states and one of three parameter slots per effect. Stomp mode retains one setting per effect. | [Manual 1.50](https://zoomcorp.com/manuals/neurig-en/) |
+| Factory memory | **75 presets** within 200 Rigs. The Preset 1.00 list groups them into 10 DNA Amp, 10 DNA Stomp, 50 Song and 5 Routing Rigs. Initial overwrite protection unverified. | [Manual 1.50](https://zoomcorp.com/manuals/neurig-en/) · [Rig list](https://zoomcorp.com/manuals/neurig-rig-list-en/) · [Japanese list][NEU-R] |
+| Category choices | **216 entries** in Preset 1.20 across Dynamics (10), Filter (15), Drive (26), Drive DNA (10), Amp Head (22), Amp Head DNA (10), Cabinet (22), Amp+Cabinet DNA (10), Modulation (27), SFX (4), Delay (17), Reverb (19), Pedal (17), Tool (7). Standard and DNA rows count separately. Preset 1.00 had 213 entries (26 Modulation, 17 Reverb), comprising 139 other effects, 30 DNA models, 22 conventional amps and 22 cabinets. Zoom still advertises 139 effects. The full list includes amps, cabinets and tools and measures available choices only. | [Effect list 1.20](https://zoomcorp.com/manuals/neurig-fx-list-en/) · [Original list][NEU-F] · [Zoom US](https://zoomcorp.com/en/us/multi-effects/guitar-effects/neurig/) |
+| Synth / acoustic | Acoustic Simulator creates an acoustic-guitar sound from electric guitar. Poly Pitch Shifter and Drop Tune support chords. A dedicated tracking synthesizer remains unverified. | [Effect list 1.20](https://zoomcorp.com/manuals/neurig-fx-list-en/) · [Original list][NEU-F] |
 | I/O | Mono INPUT, RETURN/SUB IN, SEND/SUB OUT, L/R outputs;3.5mm phones/MIDI IN/OUT;CONTROL;USB-C. TRS MIDI wiring type pending. | [Manual][NEU-M] |
 | Analog levels | INPUT1MΩ,+12.4dBu max;RETURN1MΩ,INST/LINE+12.4/+18.4dBu max. Outputs330Ω,+12.4/+18.4dBu;phones24+24mW into32Ω,56Ω impedance. | [Manual][NEU-M] |
 | USB / monitoring controls | [Recording Gain and startup balance](#neurig--usb-monitoring-and-power-specific-brightness): ±15dB recording trim; direct/host balance0–100 resets50. Not pedal endpoints. | [English manual](https://zoomcorp.com/manuals/neurig-en/) |
 | Conversion / USB | 48kHz;current Japanese-02/English manuals specify32-bit AD/DA;earlier Japanese-01 reading24-bit/64× retained below.32-bit float processing. USB2in/2out48kHz32-bit float/24-bit;USB MIDI. | [Manual][NEU-M] |
 | Power / battery / USB | USB bus power;5V2A(10W) minimum supply, not measured draw. Internal3.7V nominal/4.2V max2900mAh Li-ion;~3h charge/~4.5h runtime, condition-dependent. Barrel polarity N/A to documented USB supply. | [Manual][NEU-M] |
-| IR / NAM / capture | Native **NAM A2 Lite** advertised;22 multilayer cabinet IRs and50 user IR slots. Other NAM architectures/conversion restrictions pending. NAM A2 capture uses Wi-Fi/TONE3000 server and is planned for December; not verified shipping capability or offline training. | [Product][NEU-P] |
-| Editor / software | SessionZ Pedal iOS/Android advertised; current app availability/OS minima and desktop editor unresolved. Store/capture planned for December. Audio drivers remain separate. | [Product][NEU-P] |
-| Looper / live routing | Advertised45s looper,overdub/Undo/Redo;duration modes/persistence/drums pending. Product claims gapless program changes and tails **within a RIG**, not all RIG changes. Parallel/split outputs advertised. | [Product][NEU-P] |
-| IDR used | Unknown;no exact qualified offer. | Search checked2026-10-18 |
-| IDR new | Unknown;exact Shopee NEURIG search empty,not proof of unavailability. Seller/item,condition,stock,region,bundle,warranty/voucher/checkout unresolved. No exchange-rate estimate. | Search checked2026-10-18 |
+| IR / NAM / capture | Native NAM A2-Lite playback, 22 multilayer cabinet IRs and 50 user IR slots per the original specification. **NAM A2 capture requires NEURIG ≥1.50 and SessionZ Pedal ≥1.2.0**. The unit records through SEND/RETURN and uploads via Wi-Fi to TONE3000 for training. Other architectures and conversion limits remain unverified. Firmware 1.50 adds NAM level calibration. | [Zoom US](https://zoomcorp.com/en/us/multi-effects/guitar-effects/neurig/) · [Original specifications][NEU-P] · [Capture guide, p. 8](https://zoomcorp.com/media/documents/E_SessionZ_Pedal_CaptureGuide.pdf) · [Zoom release notes](https://zoomcorp.com/en/us/news/neurig_v150/) |
+| Editor / software | [SessionZ Pedal](https://zoomcorp.com/en/us/software-product-page/software-sub-cat/sessionz-pedal/) edits and manages Rigs over Bluetooth on [Android](https://play.google.com/store/apps/details?id=jp.co.zoom.sessionz.pedal), [iPhone and iPad](https://apps.apple.com/id/app/sessionz-pedal/id6800752982) (iOS/iPadOS 17+). Requires NEURIG **1.32+**. Availability varies by region, including an exclusion for mainland China. Android minimum and a desktop Rig editor remain unverified. | [App manual 1.2](https://zoomcorp.com/media/documents/E_SessionZ_Pedal_v1.2.pdf) · [Support](https://zoomcorp.com/en/us/multi-effects/guitar-effects/neurig/neurig_support/) |
+| Looper / live routing | Up to 45 seconds with overdub, undo and redo. Changing Rigs or powering off erases the phrase. Zoom advertises gapless changes with tails between Programs in a Rig. Firmware 1.50 adds stereo Splitter and Line Selector outputs and more Mixer placement and pan options for parallel paths. Drum support unverified. | [Manual 1.50](https://zoomcorp.com/manuals/neurig-en/) · [Product][NEU-P] · [Zoom release notes](https://zoomcorp.com/en/us/news/neurig_v150/) |
+| IDR used | Unknown. No verified exact-model used offer in Indonesia. | Searches 2026-10-18 and 2027-01-01 |
+| IDR new | Unknown. No qualifying exact-model Shopee Indonesia offer verified. Seller, item, condition, stock, region, bundle, warranty, voucher and checkout still unresolved. No currency conversion. | Searches 2026-10-18 and 2027-01-01 |
 
 ### NEURIG — update-dependent loading and USB operation
 
-Checked2026-10-18 against original manual Z2I-5930-01. Pre-release documentation; no installation ordevice operation.
+The original manual Z2I-5930-01 (checked 2026-10-18) treated app control and file loading as future features. The [SessionZ Pedal](https://zoomcorp.com/en/us/software-product-page/software-sub-cat/sessionz-pedal/) page and [Support](https://zoomcorp.com/en/us/multi-effects/guitar-effects/neurig/neurig_support/) downloads now document their availability (checked 2027-01-01).
 
 | Field | Evidence / qualification |
 |---|---|
-| Editor / NAM and IR availability | The manual's app section describes SessionZ Pedal control and NAM/IR loading as **future-update functionality**. Product-page capability advertising therefore does not establish launch-day import availability. Exact update/version and supported NAM architectures beyond advertised A2 Lite remain unresolved. [Manual][NEU-M] |
-| USB / audio driver and power selection | Windows instructions require **ZOOM NEURIG Driver**;Mac/mobile need no driver permanual. Minimum OS/package availability unverified. Audio+MIDI mode has USB/Battery power selection;Battery is specified for mobile hosts,USB for computers with adequate power. Selection is **not saved** andresets toUSB atstartup. Audio-driver support isnot editor support. [Manual][NEU-M] |
+| Editor / NAM and IR availability | [SessionZ Pedal](https://zoomcorp.com/en/us/software-product-page/software-sub-cat/sessionz-pedal/) loads files from TONE3000. Zoom also hosts a [NAM/IR Loader](https://zoomcorp.com/nam-ir-loader-for-neurig/) for importing and deleting .nam and .wav files in Chrome (Windows/Mac) or Edge. Safari is unsupported. File management alone does not establish web Rig editing or a pedal-hosted interface. The older future-update wording in the [manual][NEU-M] does not date the first available import build. |
+| USB / audio driver and power selection | Windows requires the ZOOM NEURIG Driver. [Support](https://zoomcorp.com/en/us/multi-effects/guitar-effects/neurig/neurig_support/) lists Windows 11 64-bit. The [manual][NEU-M] specifies driverless Mac/mobile operation. Audio+MIDI power selection resets to USB at startup. Choose Battery for mobile hosts or USB for computers supplying adequate power. Firmware 1.50 adds USB reamping through DNA or NAM. [Manual 1.50](https://zoomcorp.com/manuals/neurig-en/). |
 | Looper / time and stop modes | **Free** records until manual stop or45s maximum;timed recording uses1–64quarter notes. Stop modes:Quick immediate,End atloopend,Fade stops after15s. Power-off persistence,stereo limits andRIG-change behavior remain unverified. [Manual][NEU-M] |
 
 ### NEURIG — processing ceiling and parameter slots
@@ -9729,12 +9731,12 @@ Checked2026-10-18 against original manual Z2I-5930-01, sections on RIG effect co
 
 ### NEURIG — English manual display and expression scope
 
-Checked2026-10-31: [manufacturer English manual](https://zoomcorp.com/manuals/neurig-en/),Z2I-5931-01. Pre-release/shipping qualifications above remain.
+Checked2026-10-31: [manufacturer English manual](https://zoomcorp.com/manuals/neurig-en/),Z2I-5931-01. The [regional release record](#neurig--regional-release-status-boundary) tracks availability. Expression control rechecked 2027-01-01 against [Manual 1.50](https://zoomcorp.com/manuals/neurig-en/).
 
 | Field | Evidence / qualification |
 |---|---|
 | Display / shared-switch layout | **Two240×320 touch LCDs serve four footswitches**;HOME shows assigned effect/Program names along the screen bottoms. Stage View enlarges labels. This is not four individual footswitch displays;diagonal remains unresolved. |
-| Expression / Rig scope | EXT Pedal assignment is configured for the selected **Rig**:No Assign,Auto Assign,Input Volume orOutput Volume,with Min/Max for volume roles. This documents Rig-level setup,not a verified system-wide override;numeric range,recall,bypass/phones/tails/loop coverage and compatible pedal wiring remain unknown. |
+| Expression / Rig scope | For each Rig, select No Assign, Auto Assign, Manual Assign, Input Volume or Output Volume. **Manual Assign controls up to four parameters** at once. One external footswitch can toggle multiple effects. The volume roles have Min/Max settings. System-wide override, numeric endpoints, recall, bypass, phones, tails, loop coverage and third-party pedal wiring remain unverified. [Manual 1.50](https://zoomcorp.com/manuals/neurig-en/). |
 | Conversion / language-document conflict | English specifications state **32-bit A/D and32-bit D/A**,versus earlier Japanese24-bit/64× evidence. Preserve both;no hardware-revision explanation established.32-bit float DSP/USB formats are separate specifications. |
 
 ### NEURIG — Japanese revision02 and loop lifetime
@@ -9748,20 +9750,20 @@ Checked2026-10-31: [current Japanese manufacturer manual](https://zoomcorp.com/m
 
 ### NEURIG — regional release-status boundary
 
-Checked **2026-11-01**. [US manufacturer page](https://zoomcorp.com/en/us/multi-effects/guitar-effects/neurig/) says **currently available at select retailers**. [Japanese manufacturer page](https://zoomcorp.com/ja/jp/multi-effects/guitar-effects/neurig/) still gives **earlyNovember planned launch**;[October26 maker exhibition notice](https://zoomcorp.com/ja/jp/news/tokyogakkiexpo2026/) advertises advance demonstrations forOctober31–November1 andNovember release. These are regional manufacturer statements,not independently inspected shipping hardware,live Indonesian stock oran IDR offer. Earlier pre-release observations remain dated provenance;do not generalize one region’s launch wording worldwide.
+[Zoom US](https://zoomcorp.com/en/us/multi-effects/guitar-effects/neurig/) still lists availability at select retailers as of 2027-01-01. When checked on 2026-11-01 the [Japanese page](https://zoomcorp.com/ja/jp/multi-effects/guitar-effects/neurig/) projected early November. The [October 26 exhibition notice](https://zoomcorp.com/ja/jp/news/tokyogakkiexpo2026/) announced October 31–November 1 previews and a November release. These regional statements leave the exact first shipment and Indonesian availability unverified.
 
-The product still marks **SessionZ Pedal andcloud capture forDecember2026**. Selected-retailer availability does not certify those future functions are installed orreleased. Current direct-EXP Rig scope,min/max numerical limits,recall andoutput coverage remain unresolved.
+The December 2026 app and capture plans recorded on November 1 now have a release notice. Zoom announced NAM capture on **December 24** with [SessionZ Pedal](https://zoomcorp.com/en/us/software-product-page/software-sub-cat/sessionz-pedal/) 1.2.0 and NEURIG 1.50. [Zoom release notes](https://zoomcorp.com/en/us/news/neurig_v150/) · [Capture guide, p. 8](https://zoomcorp.com/media/documents/E_SessionZ_Pedal_CaptureGuide.pdf).
 
 ### NEURIG — MIDI volume and Program-selection boundary
 
-Checked **2026-11-03** in the [manufacturer English manual](https://zoomcorp.com/manuals/neurig-en/),Z2I-5931-01,MIDI chart dated **2026-09-03,Version1.00**. Documentation only;no MIDI messages sent orsoftware installed.
+Checked 2027-01-01 against [Manual 1.50](https://zoomcorp.com/manuals/neurig-en/), Z2I-5931-02. The previous Z2I-5931-01 chart (version 1.00 dated 2026-09-03, reviewed 2026-11-03) accepted only bank select CC0/32 and Program select CC69 and lacked tempo sync. It required Program Change Receive and a matching RX channel. Firmware 1.50 supersedes those limits. No MIDI or hardware test.
 
 | Field | Evidence / qualification |
 |---|---|
-| MIDI / documented CC limits | Recognized **CC0/32 bank select andCC69 Program select**;chart explicitly says otherCCs do not work. Thus generic MIDI support doesnot establish CC7/11 globalvolume orarbitrary continuous effect control inthis documented revision. Later changes remain unverified. |
-| MIDI / Program versus Rig | CC69 values**0–3 selectPrograms1–4** within aRig,viaMIDI IN orUSB,requiringProgramChangeReceive On andmatchingRXchannel. Bank-mode PC uses**bank×10+PC**;Direct uses**bank×128+PC**,addressing200Rigs. Neither creates800 independentRig memories oranalog globalvolume. |
+| MIDI / documented CC limits | Firmware 1.50 receives CC1 for the expression pedal, CC49–52 for switches 1–4, CC53 for the external switch, CC60–63 for the looper on HOME or Looper screens, CC64 for tap, CC68 for tuner, CC70 for bypass and CC71 for mode. Rig MIDI Receive maps CC4–5, 7–31, 33–37, 39–48, 77–95 and 102–119 to effect on/off or a parameter range. CC7 and CC11 are assignable per Rig. Global volume remains unverified. [Manual 1.50](https://zoomcorp.com/manuals/neurig-en/). |
+| MIDI / Program versus Rig | **CC69** selects Programs A–D (0–3), next (8) or previous (9) within one Rig. Stomp mode ignores CC69. **CC72** selects the next Rig (64–127) or previous Rig (0–63). Incoming Program Change addresses 200 Rigs using bank × 10 + PC in Bank mode or bank × 128 + PC in Direct mode. Enable MIDI In for MIDI, USB or both and match the receive channel or use Omni. [Manual 1.50](https://zoomcorp.com/manuals/neurig-en/). |
 | Expression / heel-toe meaning | TheRig-level volume setup defines **Min atfull-up heel andMax atfull-down toe**. AutoAssign cancontrol multiplePedal effects inoneRig. Numeric limits,held-position recall,globaloverride andbypass/phone/tail/recorded-loop attenuation remain unverified. |
-| MIDI / clock boundary | Chart doesnot support tempo synchronization;THRU distribution isnot internal clock-following. The documented externalFP02M analog path remains separate fromMIDI. |
+| MIDI / clock boundary | Firmware 1.50 can send PC and CC. Each Rig can follow incoming MIDI Clock for BPM or transmit clock. MIDI In and Out default to Off. Start, Stop and Continue remain unsupported. MIDI Thru and the analog FP02M path are separate. [Manual 1.50](https://zoomcorp.com/manuals/neurig-en/). |
 
 ### NEURIG — named pedal effects and distinct volume paths
 
@@ -9777,16 +9779,16 @@ Complete English top/back inventory supports the revised no-treadle/control cens
 
 ### NEURIG — creative algorithms and hold-effect boundaries
 
-Checked **2026-11-04** against the [manufacturer English Effect List](https://zoomcorp.com/manuals/neurig-fx-list-en/), **Preset1.00, Z2I-5985-01**. Reference inventory, not installed-firmware verification.
+Rechecked 2027-01-01 against [Effect list 1.20](https://zoomcorp.com/manuals/neurig-fx-list-en/) (Z2I-5985-02). Drop Tune, Spring 63 and Reverse Reverb join the Preset 1.00 inventory (Z2I-5985-01, checked 2026-11-04). [Zoom release notes](https://zoomcorp.com/en/us/news/neurig_v150/).
 
 | Field | Exact-model distinction / limitation |
 |---|---|
-| Pitch / note handling | **Poly Pitch Shifter** explicitly supports chords; **Mono Pitch Shifter** and **Pedal Mono Pitch** specify single-note playing. **Pitch Shifter, Harmony Pitch Shifter, Octaver, Detune, Pedal Pitch** have separate entries; their descriptions do not establish chord support. Harmony uses key/scale; numerical ranges remain unverified. |
+| Pitch / note handling | **Poly Pitch Shifter** and **Drop Tune** support chords. Drop Tune lowers pitch in semitone steps or by one octave. **Mono Pitch Shifter** and **Pedal Mono Pitch** specify single notes. Chord handling for Pitch Shifter, Harmony Pitch Shifter, Octaver, Detune and Pedal Pitch is unverified. Harmony uses key and scale. [Effect list 1.20](https://zoomcorp.com/manuals/neurig-fx-list-en/). |
 | Synth / instrument simulation | **Acoustic Simulator** explicitly transforms electric-guitar tone toward acoustic guitar; **Sitar Simulator** is separate. **Slow Attack** gives a violin-like onset, not documented violin synthesis. |
 | Synth / processing distinction | Resonance/Low-Pass/Sequence/Random/Step Filters are filtering; **Oscillator Echo** controls delay oscillation. Neither establishes a dedicated tracking synthesizer. **Bend Chorus** uses input-triggered pitch bending; synth-note polyphony remains unverified. |
 | Processing / sample and hold | **Loop Roll** samples/holds via footswitch. **Hold Delay** and **Hold Reverb** engage on press and hold the effect sound on release. **Slicer, Ring Modulator, Bomber, Pedal Bit Crusher, Reverse Delay, Pitch Delay, Ice Delay, Particle Reverb** are additional named choices. These are not independent loopers or proof of infinite sustain/preset-tail continuity. |
 
-The existing fourteen-slot/DSP ceiling applies; availability does not guarantee arbitrary simultaneous combinations. NAM/IR importing and future cloud-capture promises remain separate from creative processing. Exact Shopee Indonesia searches yielded no qualified hardware offer; this does not establish market absence. Existing ownership, category membership and release qualifications are unchanged. No local download or device operation.
+The existing fourteen-slot/DSP ceiling applies; availability does not guarantee arbitrary simultaneous combinations. NAM/IR import and cloud capture are separate from creative processing. Exact Shopee Indonesia searches yielded no qualified hardware offer; this does not establish market absence. Existing ownership, category membership and release qualifications are unchanged. No local download or device operation.
 
 ### NEURIG — USB monitoring and power-specific brightness
 
@@ -9805,7 +9807,7 @@ Exact pedal coverage ofUSB playback,headphones,loops andtails remains unverified
 [NEU-F]: https://zoomcorp.com/manuals/neurig-fx-list-ja/
 [NEU-R]: https://zoomcorp.com/manuals/neurig-rig-list-ja/
 
-Original manual Z2I-5930-01;effect list Z2I-5984-01;rig list Preset1.00. Pre-release documentation may change. All remaining fields above stay partial.
+The original pre-release sources were manual Z2I-5930-01, effect list Z2I-5984-01 and Rig list Preset 1.00. Later revisions are identified above. Unverified fields remain open.
 
 ## RFX-1000
 

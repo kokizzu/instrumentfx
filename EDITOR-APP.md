@@ -138,7 +138,7 @@
 | Zoom | [G2 FOUR](brand/ZOOM.md#g2-four)<br>[G2X FOUR](brand/ZOOM.md#g2x-four) | [Handy Guitar Lab for G2 FOUR](https://zoomcorp.com/en/us/multi-effects/guitar-effects/g2-four-g2x-four/g2four-support/) | ☐ | ☐ | ☐ | ☑ | ☑ | ☑ | ☐ | ☐ | USB |
 | Zoom | [G7.1ut](brand/ZOOM.md#g71ut) | [G7.1ut Editor Librarian](https://zoomcorp.com/en/us/multi-effects/guitar-effects/g71ut/g71ut-support/) | ☑ | ☑ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | Legacy |
 | Zoom | [MS-50G Plus](brand/ZOOM.md#ms-50g-plus)<br>[MS-60B Plus](brand/ZOOM.md#ms-60b-plus)<br>[MS-70CDR Plus](brand/ZOOM.md#ms-70cdr-plus)<br>[MS-80IR Plus](brand/ZOOM.md#ms-80ir-plus) | [Handy Guitar Lab](https://zoomcorp.com/en/us/multi-effects/multistomp-pedals/ms-50g-plus/ms-50g-support/) | ☐ | ☐ | ☐ | ☐ | ☑ | ☑ | ☐ | ☐ | Choose the app for your exact Plus model |
-| Zoom | [NEURIG](brand/ZOOM.md#neurig) | [SessionZ Pedal](https://apps.apple.com/id/app/sessionz-pedal/id6800752982) | ☐ | ☐ | ☐ | ☑ | ☑ | ☑ | ☐ | ☐ |  |
+| Zoom | [NEURIG](brand/ZOOM.md#neurig) | [SessionZ Pedal](https://zoomcorp.com/en/us/software-product-page/software-sub-cat/sessionz-pedal/) | ☐ | ☐ | ☐ | ☑ | ☑ | ☑ | ☐ | ☐ | Bluetooth, firmware ≥1.32. [Capture](https://zoomcorp.com/media/documents/E_SessionZ_Pedal_CaptureGuide.pdf) needs firmware ≥1.50 and app ≥1.2.0. The [web loader](https://zoomcorp.com/nam-ir-loader-for-neurig/) manages NAM/IR files only. |
 | Zoom | [RFX-2000](brand/ZOOM.md#rfx-2000) | [RFX-2000 patch editor](https://zoomcorp.com/media/documents/E_RFX2000.pdf#page=24) | ☑ | ☑ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | Legacy CD-ROM |
 
 ## Community and third-party editors
