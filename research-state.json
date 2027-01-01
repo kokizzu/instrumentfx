@@ -95633,7 +95633,7 @@
     "scope": "Explicit uncertainty signals in selected comparison field labels and values only; omissions, stale historical caveats and semantic conflicts need human review. Zero flags never means fully verified.",
     "model_count": 403,
     "models_with_signals": 403,
-    "flagged_field_count": 5485,
+    "flagged_field_count": 5496,
     "models": {
       "Alesis::MIDIverb 4": {
         "link": "brand/ALESIS.md#midiverb-4",
@@ -129016,17 +129016,17 @@
             ]
           },
           {
+            "field": "Controls / mode switching",
+            "source": "brand/VALETON.md",
+            "signals": [
+              "unverified"
+            ]
+          },
+          {
             "field": "Display",
             "source": "brand/VALETON.md",
             "signals": [
               "unknown"
-            ]
-          },
-          {
-            "field": "Processing / categories",
-            "source": "brand/VALETON.md",
-            "signals": [
-              "unverified"
             ]
           },
           {
@@ -129042,6 +129042,13 @@
             "source": "brand/VALETON.md",
             "signals": [
               "unverified"
+            ]
+          },
+          {
+            "field": "I/O / global input andcabinet scope",
+            "source": "brand/VALETON.md",
+            "signals": [
+              "not_established"
             ]
           },
           {
@@ -129063,6 +129070,14 @@
             "source": "brand/VALETON.md",
             "signals": [
               "unknown"
+            ]
+          },
+          {
+            "field": "IDR / Nafiri conflicting stock signals",
+            "source": "brand/VALETON.md",
+            "signals": [
+              "unknown",
+              "conflict"
             ]
           },
           {
@@ -129095,11 +129110,77 @@
             ]
           },
           {
+            "field": "IDR / additional Gelora hardware ask",
+            "source": "brand/VALETON.md",
+            "signals": [
+              "unknown"
+            ]
+          },
+          {
+            "field": "IDR / three additional exact hardware asks",
+            "source": "brand/VALETON.md",
+            "signals": [
+              "unknown",
+              "conflict"
+            ]
+          },
+          {
+            "field": "IDR / Medan Semarang Denpasar additional asks",
+            "source": "brand/VALETON.md",
+            "signals": [
+              "unknown"
+            ]
+          },
+          {
+            "field": "IDR / Salomo voucher-dependent sold-out ask",
+            "source": "brand/VALETON.md",
+            "signals": [
+              "unverified"
+            ]
+          },
+          {
             "field": "IDR qualification",
             "source": "brand/VALETON.md",
             "signals": [
               "unknown",
               "unresolved"
+            ]
+          },
+          {
+            "field": "IDR / additional sold-out hardware asks",
+            "source": "brand/VALETON.md",
+            "signals": [
+              "unknown",
+              "unverified"
+            ]
+          },
+          {
+            "field": "Memory / selective factory reset",
+            "source": "brand/VALETON.md",
+            "signals": [
+              "unverified"
+            ]
+          },
+          {
+            "field": "IDR Condition unknown / BANGBONGMUSICBEKASI,Kab.Bekasi",
+            "source": "brand/VALETON.md",
+            "signals": [
+              "unknown"
+            ]
+          },
+          {
+            "field": "IDR Condition unknown / Seven Stereo Music & Audio Store,KotaBandung",
+            "source": "brand/VALETON.md",
+            "signals": [
+              "unknown",
+              "not_established"
+            ]
+          },
+          {
+            "field": "Firmware / release date",
+            "source": "brand/VALETON.md",
+            "signals": [
+              "unknown"
             ]
           }
         ]
@@ -212381,7 +212462,7 @@
       },
       "Valeton::GP-50": {
         "model_key": "Valeton::GP-50",
-        "checked_date": "2026-11-22",
+        "checked_date": "2027-01-01",
         "first_release": {
           "date": "2025-12-10",
           "precision": "day",
@@ -212395,11 +212476,11 @@
           "version": "1.1.0",
           "date": null,
           "precision": "unknown",
-          "status": "latest_located",
+          "status": "verified_latest",
           "source_urls": [
-            "https://www.valeton.net/wpfd_file/gp-50-firmware-v1-1-0-zip%EF%BC%88compatible-with-computer-software-v2-1-0-and-mobile-software-v2-1-0%EF%BC%89/"
+            "https://www.valeton.net/firmware/#130-228-wpfd-gp-50-1765344576"
           ],
-          "note": "Highest numbered exact-model official package located, 1.19 MB, paired with desktop/mobile 2.1.0. Created/Updated 25 August 2026 are repository fields, not independently verified firmware release dates. Manual/PDF metadata are separate. Dynamic catalogue prevents exhaustive latest guarantee; package not run."
+          "note": "Valeton lists 1.1.0 as the latest GP-50 firmware, compatible with desktop and mobile software 2.1.0. The directory does not give a firmware release date."
         },
         "pitch": {
           "status": "documented_polyphonic",
@@ -212417,6 +212498,12 @@
           ]
         },
         "sources": [
+          {
+            "url": "https://www.valeton.net/firmware/#130-228-wpfd-gp-50-1765344576",
+            "title": "Valeton GP-50 firmware directory",
+            "access": "checked 2027-01-01",
+            "evidence": "The GP-50 folder lists 1.1.0 above 1.0.5 and specifies desktop and mobile software 2.1.0."
+          },
           {
             "url": "https://www.valeton.net/wpfd_file/gp-50-firmware-v1-1-0-zip%EF%BC%88compatible-with-computer-software-v2-1-0-and-mobile-software-v2-1-0%EF%BC%89/",
             "title": "Official GP-50 firmware 1.1.0 package listing",
@@ -212443,7 +212530,81 @@
           }
         ],
         "duration": null,
-        "audit_format": "firmware-pitch-v1"
+        "audit_format": "firmware-pitch-v1",
+        "prior_audits": [
+          {
+            "model_key": "Valeton::GP-50",
+            "checked_date": "2026-11-22",
+            "first_release": {
+              "date": "2025-12-10",
+              "precision": "day",
+              "kind": "official public launch; earlier trade-show preview distinct",
+              "source_urls": [
+                "https://www.youtube.com/watch?v=ctW1-go0z_I"
+              ],
+              "note": "Official introduction says GP-50 has arrived, published 10 December 2025. Earlier Shanghai trade-show preview is distinct; first shipment not independently verified."
+            },
+            "firmware": {
+              "version": "1.1.0",
+              "date": null,
+              "precision": "unknown",
+              "status": "latest_located",
+              "source_urls": [
+                "https://www.valeton.net/wpfd_file/gp-50-firmware-v1-1-0-zip%EF%BC%88compatible-with-computer-software-v2-1-0-and-mobile-software-v2-1-0%EF%BC%89/"
+              ],
+              "note": "Highest numbered exact-model official package located, 1.19 MB, paired with desktop/mobile 2.1.0. Created/Updated 25 August 2026 are repository fields, not independently verified firmware release dates. Manual/PDF metadata are separate. Dynamic catalogue prevents exhaustive latest guarantee; package not run."
+            },
+            "pitch": {
+              "status": "documented_polyphonic",
+              "algorithms": "Own firmware 1.1.0 effects list explicitly labels OCTA and Pitch polyphonic; Detune spans ±50 cents. OCTA mixes down/up octaves and dry; Pitch offers upper/lower semitone shifts and separate dry/shifted levels. Complete numeric endpoints and scale-intelligent harmony are not specified.",
+              "preset": "100 patch locations, 55 factory-filled (00–54); nine simultaneous modules maximum. PRE menu alternatives are not independently duplicated pitch instances. SnapTone disables AMP/CAB rather than proving simultaneous capture/amp/cab processing.",
+              "dsp": "No per-pitch CPU percentage published in inspected sources. Nine-module maximum and SnapTone AMP/CAB exclusion are structural constraints, not a measured allocation. Effect counts, capture storage and current draw do not establish pitch DSP cost.",
+              "source_urls": [
+                "https://res.diversitone.com/Uploads/wp/download/1787706039757.GP-50_Effect%20List_EN_Firmware%20V1.1.0.pdf",
+                "https://res.diversitone.com/Uploads/wp/download/1787705999178.GP-50_Online%C2%A0Manual_EN_Firmware%20V1.1.0.pdf"
+              ],
+              "measurements": [],
+              "notes": [
+                "Exact GP-50 1.1.0 manufacturer documents were previously completely read and selected pages visually checked; no GP-5 pitch claim transferred.",
+                "No hardware chord-tracking, latency or DSP measurement. Patch-specific expression settings do not establish global volume assignment or universal bypass/headphone/USB/looper attenuation."
+              ]
+            },
+            "sources": [
+              {
+                "url": "https://www.valeton.net/wpfd_file/gp-50-firmware-v1-1-0-zip%EF%BC%88compatible-with-computer-software-v2-1-0-and-mobile-software-v2-1-0%EF%BC%89/",
+                "title": "Official GP-50 firmware 1.1.0 package listing",
+                "access": "web page read",
+                "evidence": "1.19 MB; desktop/mobile 2.1.0 pairing; repository timestamps do not prove firmware release date."
+              },
+              {
+                "url": "https://www.youtube.com/watch?v=ctW1-go0z_I",
+                "title": "Valeton GP-50 official introduction",
+                "access": "indexed official video metadata and description",
+                "evidence": "Published 10 December 2025; announces arrival, not independently verified earliest shipment."
+              },
+              {
+                "url": "https://res.diversitone.com/Uploads/wp/download/1787706039757.GP-50_Effect%20List_EN_Firmware%20V1.1.0.pdf",
+                "title": "Manufacturer GP-50 firmware 1.1.0 effects list",
+                "access": "retained prior complete 23-page PDF read and selected visual inspection",
+                "evidence": "SHA256 37cd5336f8b857f5cf79a1aa5e4d5ed86446bc95f0b32fae843dd7b015031559; OCTA/Pitch polyphonic, Detune ±50 cents. PDF creation metadata not release date."
+              },
+              {
+                "url": "https://res.diversitone.com/Uploads/wp/download/1787705999178.GP-50_Online%C2%A0Manual_EN_Firmware%20V1.1.0.pdf",
+                "title": "Manufacturer GP-50 firmware 1.1.0 operating manual",
+                "access": "retained prior complete 31-page PDF read and selected visual inspection",
+                "evidence": "SHA256 f305a25b359bfa60bad56aa7b199591d1d8d1b53893b1f37abd9fafb282f7cea; nine simultaneous maximum,100 slots/55 factory; SnapTone disables AMP/CAB; no pitch CPU percentage."
+              }
+            ],
+            "duration": null,
+            "audit_format": "firmware-pitch-v1"
+          }
+        ],
+        "pitch_checked_date": "2026-11-22",
+        "firmware_checked_date": "2027-01-01",
+        "notes": [
+          "Firmware rechecked on 2027-01-01. The pitch evidence retains its 2026-11-22 review date and original revision limits.",
+          "Earlier firmware evidence as of 2026-11-22 · Highest numbered exact-model official package located, 1.19 MB, paired with desktop/mobile 2.1.0. Created/Updated 25 August 2026 are repository fields, not independently verified firmware release dates. Manual/PDF metadata are separate. Dynamic catalogue prevents exhaustive latest guarantee; package not run."
+        ]
       },
       "Valeton::Rushead Max Bass RH-101": {
         "model_key": "Valeton::Rushead Max Bass RH-101",
@@ -219423,8 +219584,8 @@
     "next_models": [],
     "status": "all_models_checked_with_explicit_gaps",
     "completed_model_count": 403,
-    "last_model": "Valeton::GP-5",
-    "last_commit_parent": "86bd7fe95ed96561dcdb6e06325f8864e3c873d8",
+    "last_model": "Valeton::GP-50",
+    "last_commit_parent": "7d1244dbc8149d802689af5306215fab6c16b058",
     "format_version": "firmware-pitch-v1",
     "pitch_next_models": [],
     "pitch_completed_model_count": 403,

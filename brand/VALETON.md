@@ -1401,18 +1401,23 @@ For both: working state,condition grade,variant,bundle/adapter,regional warranty
 | Field | Sourced finding |
 |---|---|
 | Firmware / first hardware release | 2025-12-10 (official public launch; earlier trade-show preview distinct). Official introduction says GP-50 has arrived, published 10 December 2025. Earlier Shanghai trade-show preview is distinct; first shipment not independently verified. [launch 1](https://www.youtube.com/watch?v=ctW1-go0z_I) |
-| Firmware / latest verification | 1.1.0 — Located; latest status unverified. Highest numbered exact-model official package located, 1.19 MB, paired with desktop/mobile 2.1.0. Created/Updated 25 August 2026 are repository fields, not independently verified firmware release dates. Manual/PDF metadata are separate. Dynamic catalogue prevents exhaustive latest guarantee; package not run. [firmware 1](https://www.valeton.net/wpfd_file/gp-50-firmware-v1-1-0-zip%EF%BC%88compatible-with-computer-software-v2-1-0-and-mobile-software-v2-1-0%EF%BC%89/) |
+| Firmware / latest verification | 1.1.0 — Latest verified. Valeton lists 1.1.0 as the latest GP-50 firmware, compatible with desktop and mobile software 2.1.0. The directory does not give a firmware release date. [firmware 1](https://www.valeton.net/firmware/#130-228-wpfd-gp-50-1765344576) |
 | Firmware / release date | Not verified (unknown precision) |
 | Firmware / release-to-update duration | Not calculable from verified dates; observed release span, not continuous support or promised future updates. |
-| Firmware / audit date | 2026-11-22; [firmware recap](../FIRMWARE-UPDATES.md). |
+| Firmware / audit date | 2027-01-01; [firmware recap](../FIRMWARE-UPDATES.md). |
 | Pitch / note handling | Documented polyphonic. Own firmware 1.1.0 effects list explicitly labels OCTA and Pitch polyphonic; Detune spans ±50 cents. OCTA mixes down/up octaves and dry; Pitch offers upper/lower semitone shifts and separate dry/shifted levels. Complete numeric endpoints and scale-intelligent harmony are not specified. [pitch 1](https://res.diversitone.com/Uploads/wp/download/1787706039757.GP-50_Effect%20List_EN_Firmware%20V1.1.0.pdf) [pitch 2](https://res.diversitone.com/Uploads/wp/download/1787705999178.GP-50_Online%C2%A0Manual_EN_Firmware%20V1.1.0.pdf) |
 | Pitch / preset recall | 100 patch locations, 55 factory-filled (00–54); nine simultaneous modules maximum. PRE menu alternatives are not independently duplicated pitch instances. SnapTone disables AMP/CAB rather than proving simultaneous capture/amp/cab processing. |
 | Pitch / DSP resources | No per-pitch CPU percentage published in inspected sources. Nine-module maximum and SnapTone AMP/CAB exclusion are structural constraints, not a measured allocation. Effect counts, capture storage and current draw do not establish pitch DSP cost. |
 | Pitch / qualifications | Exact GP-50 1.1.0 manufacturer documents were previously completely read and selected pages visually checked; no GP-5 pitch claim transferred. No hardware chord-tracking, latency or DSP measurement. Patch-specific expression settings do not establish global volume assignment or universal bypass/headphone/USB/looper attenuation. |
 | Pitch / comparison | [Polyphony, presets and DSP recap](../PITCH-SHIFTING.md). |
 
+Firmware rechecked on 2027-01-01. The pitch evidence retains its 2026-11-22 review date and original revision limits.
+
+Earlier firmware evidence as of 2026-11-22 · Highest numbered exact-model official package located, 1.19 MB, paired with desktop/mobile 2.1.0. Created/Updated 25 August 2026 are repository fields, not independently verified firmware release dates. Manual/PDF metadata are separate. Dynamic catalogue prevents exhaustive latest guarantee; package not run.
+
 Sources checked:
 
+- [Valeton GP-50 firmware directory](https://www.valeton.net/firmware/#130-228-wpfd-gp-50-1765344576) — The GP-50 folder lists 1.1.0 above 1.0.5 and specifies desktop and mobile software 2.1.0. (checked 2027-01-01).
 - [Official GP-50 firmware 1.1.0 package listing](https://www.valeton.net/wpfd_file/gp-50-firmware-v1-1-0-zip%EF%BC%88compatible-with-computer-software-v2-1-0-and-mobile-software-v2-1-0%EF%BC%89/) — 1.19 MB; desktop/mobile 2.1.0 pairing; repository timestamps do not prove firmware release date. (web page read).
 - [Valeton GP-50 official introduction](https://www.youtube.com/watch?v=ctW1-go0z_I) — Published 10 December 2025; announces arrival, not independently verified earliest shipment. (indexed official video metadata and description).
 - [Manufacturer GP-50 firmware 1.1.0 effects list](https://res.diversitone.com/Uploads/wp/download/1787706039757.GP-50_Effect%20List_EN_Firmware%20V1.1.0.pdf) — SHA256 37cd5336f8b857f5cf79a1aa5e4d5ed86446bc95f0b32fae843dd7b015031559; OCTA/Pitch polyphonic, Detune ±50 cents. PDF creation metadata not release date. (retained prior complete 23-page PDF read and selected visual inspection).
