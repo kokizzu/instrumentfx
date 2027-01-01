@@ -3265,15 +3265,17 @@ These are navigation and assignment behaviors, not proof of scenes, gapless swit
 | Field | Sourced finding |
 |---|---|
 | Firmware / first hardware release | 2022-10-10 (official public introduction; earliest retail shipment unresolved). Valeton official LITE is MIGHT introduction published 10 October 2022; not independently verified first retail shipment. [launch 1](https://www.youtube.com/watch?v=4xwIiCTLYeg) |
-| Firmware / latest verification | 1.8.0 — Located; latest status unverified. Highest numbered exact-LT official package located: 4.44 MB, paired with editor 1.8.0. Created 11 June 2025 / Updated 6 February 2026 are repository metadata, not verified firmware release dates. Full-size GP-200 1.8.2 and desktop 1.8.1 are not LT firmware evidence. Dynamic catalogue prevents exhaustive latest guarantee; package not run. [firmware 1](https://www.valeton.net/wpfd_file/gp-200lt-firmware-v1-8-0-zip%EF%BC%88compatible-software-v1-8-0%EF%BC%89/) |
+| Firmware / latest verification | 1.9.1 — Latest verified. Valeton lists 1.9.1 for GP-200LT with desktop software 1.9.0. The December 31, 2026 announcement covers native NAM A2 Lite in AMP and Global TAP. First package publication date unverified. The folder displays an anomalous size of 238 B. Archive contents and third-party patch compatibility untested. [firmware 1](https://www.valeton.net/firmware/#130-132-wpfd-gp-200lt-firmware) [firmware 2](https://guitarload.com.br/noticia/valeton-gp-200-nam-a2-lite-nativo-atualizacao/) |
 | Firmware / release date | Not verified (unknown precision) |
 | Firmware / release-to-update duration | Not calculable from verified dates; observed release span, not continuous support or promised future updates. |
-| Firmware / audit date | 2026-11-22; [firmware recap](../FIRMWARE-UPDATES.md). |
+| Firmware / audit date | 2027-01-01; [firmware recap](../FIRMWARE-UPDATES.md). |
 | Pitch / note handling | Documented polyphonic. Manufacturer LT firmware 1.4.0 manual explicitly labels OCTA, Pitch and P-Bend polyphonic; Hammy monophonic. OCTA mixes dry with octave-up/down; Pitch has low/high semitone voices and separate dry/voice levels. Complete numeric transposition endpoints are not supplied in inspected table. [pitch 1](https://device.report/m/def0a5f34326c395091b6a84d3795b00f9fdabbd877240a86ac256dfc3b2235c) [pitch 2](https://www.valeton.net/download/119/gp-200lt/22453/gp-200lt_online-manual_en_firmware-v1-8-0-pdf.pdf) [pitch 3](https://www.valeton.net/product/gp-200lt/) |
 | Pitch / preset recall | 256 locations, first 100 factory-filled plus 156 remaining; edit/save/copy documented. Two external EXP/FS connections and no built-in treadle. PRE alternatives are not arbitrary independently duplicated pitch instances. |
 | Pitch / DSP resources | No per-pitch CPU percentage published in inspected sources. Eleven movable category modules remain DSP-limited; demanding combinations can overload. Eleven modules does not imply 1/11 CPU per algorithm. |
 | Pitch / qualifications | Direct polyphony evidence is explicitly the manufacturer 1.4.0 manual reproduction, not a newly inspected current-firmware effect library. The retained 1.8.0 original manual supports the module/resource, storage and capture context. No tracking-quality, chord-latency or hardware DSP measurement performed. No sibling polyphony, firmware version or CPU percentage transferred. |
 | Pitch / comparison | [Polyphony, presets and DSP recap](../PITCH-SHIFTING.md). |
+
+Firmware rechecked on 2027-01-01. The pitch evidence retains its 2026-11-22 review date and original revision limits.
 
 Sources checked:
 
@@ -3282,6 +3284,8 @@ Sources checked:
 - [Manufacturer GP-200LT firmware 1.4.0 manual reproduction](https://device.report/m/def0a5f34326c395091b6a84d3795b00f9fdabbd877240a86ac256dfc3b2235c) — Printed25 OCTA/Pitch/P-Bend polyphonic; Hammy monophonic; low/high/dry parameters, no complete interval endpoints. (original manual text read, generated host content excluded).
 - [Manufacturer GP-200LT firmware 1.8.0 manual](https://www.valeton.net/download/119/gp-200lt/22453/gp-200lt_online-manual_en_firmware-v1-8-0-pdf.pdf) — Eleven category modules and resource limit; 256 slots/100 factory; exact-LT capture context. No successful PDF visual inspection claimed. (retained prior original text read; current direct web retrieval unavailable).
 - [Valeton official GP-200LT product](https://www.valeton.net/product/gp-200lt/) — Eleven movable modules,256 patches,100 factory and four footswitches; not a numerical CPU allocation. (official indexed product text read).
+- [Valeton firmware directory for GP-200LT](https://www.valeton.net/firmware/#130-132-wpfd-gp-200lt-firmware) — Multi Effects → GP-200LT lists firmware 1.9.1 with compatible editor 1.9.0, above the 1.8.0 package. Displayed size 238 B, which does not verify the actual archive size. (checked 2027-01-01).
+- [GuitarLoad, 2026-12-31](https://guitarload.com.br/noticia/valeton-gp-200-nam-a2-lite-nativo-atualizacao/) — Reports the new firmware announcement, native NAM A2 Lite in the AMP module, global tap tempo and desktop editor 1.9.0. The release announcement does not establish an earlier download date. (checked 2027-01-01).
 
 <!-- firmware-pitch:Valeton::GP-200LT ends -->
 
@@ -3318,7 +3322,7 @@ Guitar/bass/acoustic-instrument multi-effects; **medium** footprint; no built-in
 | Acoustic simulator | **Yes: AC Sim**,four modes, in PRE. Acoustic preamps and ten acoustic/instrument cabinet-body choices are separately documented; they are not the same algorithm. [M pp.29,52–56] |
 | Synth | Step Filter can produce synth-like sounds; no dedicated general synthesizer established by the inspected list. Pitch,ring modulation and swell effects alone are not synthesis. [M pp.29–31] |
 | IR | **20 user slots**,WAV,1024-sample processing. Appendix says44kHz, whereas processing/USB specifications say44.1kHz; source-file conversion/bit-depth requirements need the matching editor documentation. Do not treat the landing page's20 factory IR wording as the full factory cabinet count. [P,M p.56] |
-| NAM / captures | **SnapTone NAM import in AMP and DST is explicitly documented in the1.8.0 manual**,five slots in each module. The official regional compatibility notice specifies **NAM A2 conversion via desktop software1.8.1+**, not native unrestricted NAM. Exact supported architectures and simultaneous capture limits remain unverified. [M pp.39,53,70;N] |
+| NAM / captures | **Stock 1.9.1** pairs with [desktop 1.9.0](https://www.valeton.net/firmware/#130-132-wpfd-gp-200lt-firmware). The [December 31 announcement report](https://guitarload.com.br/noticia/valeton-gp-200-nam-a2-lite-nativo-atualizacao/) describes **native NAM A2 Lite** in AMP without SnapTone conversion and Global TAP across presets. Other NAM architectures, simultaneous limits and processing cost remain unverified. The earlier 1.8.0 manual documents five SnapTone slots each for AMP and DST. The regional notice covers NAM A2 conversion via desktop 1.8.1+. [M pp.39,53,70, N] |
 | Power | **9 V DC,1000 mA,center-negative** specified supply. Battery and USB-powered operation not documented; USB audio is not bus-power evidence. [M pp.1,78] |
 | Editing | **Windows/macOS full editor** for tone,patch,IR and firmware management; A2 conversion requires the software version above. iOS/Android USB audio compatibility is not a mobile editor. Linux full editor unverified. [P,M p.21,N] |
 

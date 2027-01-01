@@ -95633,7 +95633,7 @@
     "scope": "Explicit uncertainty signals in selected comparison field labels and values only; omissions, stale historical caveats and semantic conflicts need human review. Zero flags never means fully verified.",
     "model_count": 403,
     "models_with_signals": 403,
-    "flagged_field_count": 5461,
+    "flagged_field_count": 5464,
     "models": {
       "Alesis::MIDIverb 4": {
         "link": "brand/ALESIS.md#midiverb-4",
@@ -128703,10 +128703,31 @@
             ]
           },
           {
-            "field": "IDR qualified observations",
+            "field": "IDR observations and qualifications",
             "source": "brand/VALETON.md",
             "signals": [
               "unverified"
+            ]
+          },
+          {
+            "field": "Firmware / first hardware release",
+            "source": "brand/VALETON.md",
+            "signals": [
+              "unresolved"
+            ]
+          },
+          {
+            "field": "Firmware / latest verification",
+            "source": "brand/VALETON.md",
+            "signals": [
+              "unverified"
+            ]
+          },
+          {
+            "field": "Firmware / release date",
+            "source": "brand/VALETON.md",
+            "signals": [
+              "unknown"
             ]
           }
         ]
@@ -211708,7 +211729,7 @@
       },
       "Valeton::GP-200LT": {
         "model_key": "Valeton::GP-200LT",
-        "checked_date": "2026-11-22",
+        "checked_date": "2027-01-01",
         "first_release": {
           "date": "2022-10-10",
           "precision": "day",
@@ -211719,14 +211740,15 @@
           "note": "Valeton official LITE is MIGHT introduction published 10 October 2022; not independently verified first retail shipment."
         },
         "firmware": {
-          "version": "1.8.0",
+          "version": "1.9.1",
           "date": null,
           "precision": "unknown",
-          "status": "latest_located",
+          "status": "verified_latest",
           "source_urls": [
-            "https://www.valeton.net/wpfd_file/gp-200lt-firmware-v1-8-0-zip%EF%BC%88compatible-software-v1-8-0%EF%BC%89/"
+            "https://www.valeton.net/firmware/#130-132-wpfd-gp-200lt-firmware",
+            "https://guitarload.com.br/noticia/valeton-gp-200-nam-a2-lite-nativo-atualizacao/"
           ],
-          "note": "Highest numbered exact-LT official package located: 4.44 MB, paired with editor 1.8.0. Created 11 June 2025 / Updated 6 February 2026 are repository metadata, not verified firmware release dates. Full-size GP-200 1.8.2 and desktop 1.8.1 are not LT firmware evidence. Dynamic catalogue prevents exhaustive latest guarantee; package not run."
+          "note": "Valeton lists 1.9.1 for GP-200LT with desktop software 1.9.0. The December 31, 2026 announcement covers native NAM A2 Lite in AMP and Global TAP. First package publication date unverified. The folder displays an anomalous size of 238 B. Archive contents and third-party patch compatibility untested."
         },
         "pitch": {
           "status": "documented_polyphonic",
@@ -211774,10 +211796,102 @@
             "title": "Valeton official GP-200LT product",
             "access": "official indexed product text read",
             "evidence": "Eleven movable modules,256 patches,100 factory and four footswitches; not a numerical CPU allocation."
+          },
+          {
+            "url": "https://www.valeton.net/firmware/#130-132-wpfd-gp-200lt-firmware",
+            "title": "Valeton firmware directory for GP-200LT",
+            "evidence": "Multi Effects → GP-200LT lists firmware 1.9.1 with compatible editor 1.9.0, above the 1.8.0 package. Displayed size 238 B, which does not verify the actual archive size.",
+            "access": "checked 2027-01-01"
+          },
+          {
+            "url": "https://guitarload.com.br/noticia/valeton-gp-200-nam-a2-lite-nativo-atualizacao/",
+            "title": "GuitarLoad, 2026-12-31",
+            "evidence": "Reports the new firmware announcement, native NAM A2 Lite in the AMP module, global tap tempo and desktop editor 1.9.0. The release announcement does not establish an earlier download date.",
+            "access": "checked 2027-01-01"
           }
         ],
         "duration": null,
-        "audit_format": "firmware-pitch-v1"
+        "audit_format": "firmware-pitch-v1",
+        "prior_audits": [
+          {
+            "model_key": "Valeton::GP-200LT",
+            "checked_date": "2026-11-22",
+            "first_release": {
+              "date": "2022-10-10",
+              "precision": "day",
+              "kind": "official public introduction; earliest retail shipment unresolved",
+              "source_urls": [
+                "https://www.youtube.com/watch?v=4xwIiCTLYeg"
+              ],
+              "note": "Valeton official LITE is MIGHT introduction published 10 October 2022; not independently verified first retail shipment."
+            },
+            "firmware": {
+              "version": "1.8.0",
+              "date": null,
+              "precision": "unknown",
+              "status": "latest_located",
+              "source_urls": [
+                "https://www.valeton.net/wpfd_file/gp-200lt-firmware-v1-8-0-zip%EF%BC%88compatible-software-v1-8-0%EF%BC%89/"
+              ],
+              "note": "Highest numbered exact-LT official package located: 4.44 MB, paired with editor 1.8.0. Created 11 June 2025 / Updated 6 February 2026 are repository metadata, not verified firmware release dates. Full-size GP-200 1.8.2 and desktop 1.8.1 are not LT firmware evidence. Dynamic catalogue prevents exhaustive latest guarantee; package not run."
+            },
+            "pitch": {
+              "status": "documented_polyphonic",
+              "algorithms": "Manufacturer LT firmware 1.4.0 manual explicitly labels OCTA, Pitch and P-Bend polyphonic; Hammy monophonic. OCTA mixes dry with octave-up/down; Pitch has low/high semitone voices and separate dry/voice levels. Complete numeric transposition endpoints are not supplied in inspected table.",
+              "preset": "256 locations, first 100 factory-filled plus 156 remaining; edit/save/copy documented. Two external EXP/FS connections and no built-in treadle. PRE alternatives are not arbitrary independently duplicated pitch instances.",
+              "dsp": "No per-pitch CPU percentage published in inspected sources. Eleven movable category modules remain DSP-limited; demanding combinations can overload. Eleven modules does not imply 1/11 CPU per algorithm.",
+              "source_urls": [
+                "https://device.report/m/def0a5f34326c395091b6a84d3795b00f9fdabbd877240a86ac256dfc3b2235c",
+                "https://www.valeton.net/download/119/gp-200lt/22453/gp-200lt_online-manual_en_firmware-v1-8-0-pdf.pdf",
+                "https://www.valeton.net/product/gp-200lt/"
+              ],
+              "measurements": [],
+              "notes": [
+                "Direct polyphony evidence is explicitly the manufacturer 1.4.0 manual reproduction, not a newly inspected current-firmware effect library. The retained 1.8.0 original manual supports the module/resource, storage and capture context.",
+                "No tracking-quality, chord-latency or hardware DSP measurement performed. No sibling polyphony, firmware version or CPU percentage transferred."
+              ]
+            },
+            "sources": [
+              {
+                "url": "https://www.valeton.net/wpfd_file/gp-200lt-firmware-v1-8-0-zip%EF%BC%88compatible-software-v1-8-0%EF%BC%89/",
+                "title": "Official GP-200LT firmware 1.8.0 listing",
+                "access": "official indexed package page read",
+                "evidence": "4.44 MB; compatible software 1.8.0; Created/Updated timestamps are repository metadata."
+              },
+              {
+                "url": "https://www.youtube.com/watch?v=4xwIiCTLYeg",
+                "title": "Valeton GP-200LT official introduction",
+                "access": "indexed official video metadata and description",
+                "evidence": "Published 10 October 2022; public introduction, first shipment unresolved."
+              },
+              {
+                "url": "https://device.report/m/def0a5f34326c395091b6a84d3795b00f9fdabbd877240a86ac256dfc3b2235c",
+                "title": "Manufacturer GP-200LT firmware 1.4.0 manual reproduction",
+                "access": "original manual text read, generated host content excluded",
+                "evidence": "Printed25 OCTA/Pitch/P-Bend polyphonic; Hammy monophonic; low/high/dry parameters, no complete interval endpoints."
+              },
+              {
+                "url": "https://www.valeton.net/download/119/gp-200lt/22453/gp-200lt_online-manual_en_firmware-v1-8-0-pdf.pdf",
+                "title": "Manufacturer GP-200LT firmware 1.8.0 manual",
+                "access": "retained prior original text read; current direct web retrieval unavailable",
+                "evidence": "Eleven category modules and resource limit; 256 slots/100 factory; exact-LT capture context. No successful PDF visual inspection claimed."
+              },
+              {
+                "url": "https://www.valeton.net/product/gp-200lt/",
+                "title": "Valeton official GP-200LT product",
+                "access": "official indexed product text read",
+                "evidence": "Eleven movable modules,256 patches,100 factory and four footswitches; not a numerical CPU allocation."
+              }
+            ],
+            "duration": null,
+            "audit_format": "firmware-pitch-v1"
+          }
+        ],
+        "firmware_checked_date": "2027-01-01",
+        "pitch_checked_date": "2026-11-22",
+        "notes": [
+          "Firmware rechecked on 2027-01-01. The pitch evidence retains its 2026-11-22 review date and original revision limits."
+        ]
       },
       "Valeton::GP-5": {
         "model_key": "Valeton::GP-5",
@@ -218889,8 +219003,8 @@
     "next_models": [],
     "status": "all_models_checked_with_explicit_gaps",
     "completed_model_count": 403,
-    "last_model": "Valeton::GP-200JR",
-    "last_commit_parent": "9887ae41684de7ac1528a253a61dcaa723039081",
+    "last_model": "Valeton::GP-200LT",
+    "last_commit_parent": "56837ef83936a1e6d7aa5e4dc1df07a49c5b1f10",
     "format_version": "firmware-pitch-v1",
     "pitch_next_models": [],
     "pitch_completed_model_count": 403,
@@ -230864,6 +230978,19 @@
           "Global TAP"
         ],
         "patch_compatibility": "unverified on this release"
+      },
+      "Valeton::GP-200LT": {
+        "version": "1.9.1",
+        "checked": "2027-01-01",
+        "sources": [
+          "https://www.valeton.net/firmware/#130-132-wpfd-gp-200lt-firmware",
+          "https://guitarload.com.br/noticia/valeton-gp-200-nam-a2-lite-nativo-atualizacao/"
+        ],
+        "features": [
+          "Native NAM A2 Lite in AMP",
+          "Global TAP"
+        ],
+        "patch_compatibility": "unverified on this release"
       }
     }
   },
@@ -233006,9 +233133,10 @@
           "https://www.valeton.net/product/gp-200/",
           "https://www.valeton.net/firmware/#130-131-wpfd-gp-200-gp-200r-gp-200x",
           "https://guitarload.com.br/noticia/valeton-gp-200-nam-a2-lite-nativo-atualizacao/",
-          "https://www.valeton.net/firmware/#130-133-wpfd-gp-200jr-firmware"
+          "https://www.valeton.net/firmware/#130-133-wpfd-gp-200jr-firmware",
+          "https://www.valeton.net/firmware/#130-132-wpfd-gp-200lt-firmware"
         ],
-        "notes": "Desktop 1.9.0 for [GP-200/R/X 1.9.3](https://www.valeton.net/firmware/#130-131-wpfd-gp-200-gp-200r-gp-200x), [JR 1.9.1](https://www.valeton.net/firmware/#130-133-wpfd-gp-200jr-firmware).",
+        "notes": "Desktop 1.9.0 for [GP-200/R/X 1.9.3](https://www.valeton.net/firmware/#130-131-wpfd-gp-200-gp-200r-gp-200x), [JR 1.9.1](https://www.valeton.net/firmware/#130-133-wpfd-gp-200jr-firmware), [LT 1.9.1](https://www.valeton.net/firmware/#130-132-wpfd-gp-200lt-firmware).",
         "firmware_pairs": {
           "GP-200": {
             "device": "1.9.3",
@@ -233021,6 +233149,12 @@
             "editor": "1.9.0",
             "checked": "2027-01-01",
             "source": "https://www.valeton.net/firmware/#130-133-wpfd-gp-200jr-firmware"
+          },
+          "GP-200LT": {
+            "device": "1.9.1",
+            "editor": "1.9.0",
+            "checked": "2027-01-01",
+            "source": "https://www.valeton.net/firmware/#130-132-wpfd-gp-200lt-firmware"
           }
         }
       },

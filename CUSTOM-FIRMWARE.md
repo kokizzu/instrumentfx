@@ -376,7 +376,7 @@ A **patch** modifies a specific factory version. A **replacement** runs a differ
             1. Store up to eight scenes per preset, adjust gain and volume on NAM blocks and mix two parallel paths with their own pan, polarity and delay. Only the LT build of Estudio 2.18 carries tap tempo across presets.
         8. [GP-200 Firmware English Patch](https://github.com/lshug/valeton-gp200-english-patch) — patch for Chinese-market 1.8.0
             1. Display English text on units locked to Chinese by replacing the menu strings. The developer plans to retire this patch.
-    7. [GP-200LT](brand/VALETON.md#gp-200lt)
+    7. [GP-200LT](brand/VALETON.md#gp-200lt) · [Stock 1.9.1](https://www.valeton.net/firmware/#130-132-wpfd-gp-200lt-firmware) now [includes native NAM A2 Lite and Global TAP](https://guitarload.com.br/noticia/valeton-gp-200-nam-a2-lite-nativo-atualizacao/). Check each patch’s supported base version. Compatibility with 1.9.1 is unverified.
         1. [GP-200 Patcher](https://github.com/tntexplosivesltd/gp200-patcher) — patch for LT 1.8.0
             1. Add a strobe tuner, carry tap tempo across presets and shorten the fade-in after a preset change. The author cites testing by LT owners.
         2. [GP-Snap LT](https://github.com/GrooveGurus/gp-snap) — alpha patch for LT 1.8.0, tested only in the emulator
