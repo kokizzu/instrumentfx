@@ -261,7 +261,7 @@ def render_pitch_page(state):
             if pitch.get("notes"):
                 algorithm += " " + " ".join(clean(x) for x in pitch["notes"])
             scope = " (" + record["scope"] + ")" if key not in inventory(state) else ""
-            text += f"| [{clean(key.replace('::', ' '))}{scope}]({model_link(state, record)}) | {algorithm} | {clean(pitch['preset'])} | {clean(dsp)} | {links(pitch['source_urls'])}; checked {record['checked_date']} |\n"
+            text += f"| [{clean(key.replace('::', ' '))}{scope}]({model_link(state, record)}) | {algorithm} | {clean(pitch['preset'])} | {clean(dsp)} | {links(pitch['source_urls'])}; checked {record.get('pitch_checked_date', record['checked_date'])} |\n"
         text += "\n"
     pending = sorted(inventory(state) - {k for k, r in records.items() if "pitch" in r}, key=str.casefold)
     text += "## Remaining pitch checks\n\n" + ("; ".join(clean(k.replace("::", " ")) for k in pending) + ".\n" if pending else "Every active model has a pitch audit; unresolved classifications remain explicit.\n")
