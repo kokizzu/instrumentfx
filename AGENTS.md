@@ -36,9 +36,28 @@ Unknown is not No. Do not estimate screen diagonals from photos, borrow sibling 
 
 Prices must buy hardware, not an accessory or unresolved lowest-priced variation. Keep seller/item IDs, condition, variant, bundle, stock state, voucher, region, check date and direct/indexed access limitations. A cached or sold-out ask is not live stock or a completed sale. Do not invent used-price discounts or exchange rates.
 
+## Synchronize every finding
+
+For every new finding, correction, or change in support or availability, **update all affected files in the same commit**. This applies even when research starts in a category page or changes only one field.
+
+1. Record the evidence, source URL, check date, exact model or revision and any limitations in the relevant `brand/[BRAND].md` record and `research-state.json`. Keep stock capabilities separate from features that require custom firmware.
+2. Search the repository for the model, its aliases, related apps or firmware, and the old claim. Check where the finding belongs even if the model is missing from a view. Review the following groups and any future views. Respect each file’s scope and leave unaffected files unchanged.
+
+   | Area | Files to check |
+   |---|---|
+   | Instrument comparisons and specialist archives | `all-guitar.md`, `all-bass.md`, `all-vocal.md`, `single-guitar.md`, `single-bass.md`, `single-vocal.md` |
+   | Effects, controls and hardware | `MULTI-EFFECTS.md`, `CREATIVE-EFFECTS.md`, `PITCH-SHIFTING.md`, `EXPRESSION-VOLUME.md`, `FOOTSWITCH-DISPLAYS.md` |
+   | Firmware and editors | `FIRMWARE-UPDATES.md`, `CUSTOM-FIRMWARE.md`, `WEB-EDITOR.md`, `EDITOR-APP.md` |
+   | Coverage, photos and navigation | `RESEARCH-GAPS.md`, `PHOTOS.md`, `photos/*.md`, `README.md`, related brand records |
+
+3. Update the inputs for generated views, regenerate the affected outputs, and review the diff. Update hand-maintained lists and tables directly. Reconcile counts, links, platform checkboxes, version requirements, discontinued status and unresolved entries with the evidence. Remove resolved gaps while retaining historical sources. Only advance check dates for facts actually rechecked.
+4. Verify agreement across the saved records, rendered views and research state before committing. Check affected rows and links manually where automated checks do not cover them.
+
+For example, a newly verified browser editor belongs in `EDITOR-APP.md`. Remove the model from the unconfirmed list if applicable. Include it in `WEB-EDITOR.md` only when the unit itself serves the editor. If it requires custom firmware, link the required build and update `CUSTOM-FIRMWARE.md`. Keep app releases separate from device updates in `FIRMWARE-UPDATES.md`.
+
 ## Immediate commits and resumability
 
-Research one model, update its root brand document, commit the useful findings **before starting the next model**, and update affected category/instrument views and research-state.json. Verify saved contents and inventory counts. If interrupted, inspect commits and newer brand content before trusting an older cursor. Count each distinct active model once, exclude archives, and preserve unresolved fields. Never create a GitHub workflow to automate any of this.
+Research one model at a time. Commit its findings and all synchronized changes **before starting the next model**. If interrupted, inspect the latest commits, working tree and research state for incomplete synchronization before resuming. Count each distinct active model once, exclude archives, and preserve unresolved fields. Never create a GitHub workflow to automate any of this.
 
 ## Brand navigation order
 
