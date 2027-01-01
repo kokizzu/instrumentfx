@@ -17,18 +17,23 @@ Source-backed guitar multi-effects; all records retain verification gaps.
 | Field | Sourced finding |
 |---|---|
 | Firmware / first hardware release | 2024-12 (retailer availability month). Thomann reports available since December 2024. Retailer availability proxy, not a proven worldwide first shipment day or prototype date. [launch 1](https://www.thomann.nl/gfi_system_solis_ventus_reverb_delay.htm) |
-| Firmware / latest verification | 1.8.20 — Latest verified. Current exact-model manufacturer history lists 1.8.20 November 18, 2026: Firefly/Sweeper delays added; DSP-Y 3-Heads and LR Slapback timing fixed. Supersedes older 1.8.18/19 observations. Firmware 1.8.0+ requires SV Studio 1.6.0+; editor version is separate. No update installed. [firmware 1](https://gfisystem.com/downloads/solis-ventus) |
-| Firmware / release date | 2026-11-18 (day precision) |
-| Firmware / release-to-update duration | 1.88–1.96 years; observed release span, not continuous support or promised future updates. |
-| Firmware / audit date | 2026-11-21; [firmware recap](../FIRMWARE-UPDATES.md). |
+| Firmware / latest verification | 1.8.22 — Latest verified. Version 1.8.22 fixes incomplete saving of some settings before a restart and a 3-Heads Delay tone control bug. Version 1.8.21 added global switches for MIDI PC and CC, Dual Mono channel swapping and more stable MIDI clock reception. Firmware 1.8.0 and later requires SV Studio 1.6.0 or later. [firmware 1](https://gfisystem.com/downloads/solis-ventus) |
+| Firmware / release date | 2026-12-21 (day precision) |
+| Firmware / release-to-update duration | 1.97–2.05 years; observed release span, not continuous support or promised future updates. |
+| Firmware / audit date | 2027-01-01; [firmware recap](../FIRMWARE-UPDATES.md). |
 | Pitch / note handling | Pitch present; polyphony unverified. Dual (Digital/Pitch) combines pitched and digital delay; Ambiental and Spatium include pitched voices. Shimmer has two voice slots with upward/downward octave or other intervals. These are pitched delay/reverb processes; explicit polyphonic clean-transpose tracking guarantee not located. [pitch 1](https://storage.mixwave.co.jp/files/pro_audio/manual/gfi/SV-Algorithms-Reference-jp.pdf) [pitch 2](https://www.scribd.com/document/1072569196/Solis-Ventus-User-Manual-rev-J) [pitch 3](https://gfisystem.com/pedals/solis-ventus) [pitch 4](https://gfisystem.com/blog/solis-ventus-algorithm-faq) |
 | Pitch / preset recall | 96 writable locations, 32×3. Engine choices/settings and expression setups save per preset; first 24 factory-filled locations are overwriteable. No hardware recall test. |
 | Pitch / DSP resources | Two simultaneous delay/reverb algorithms in series, parallel or dual mono, plus separate dynamics/crossover. No pitch CPU percentage located; two engines do not imply 50% CPU per algorithm. Rev J memory allocation trades delay/looper time: 2.2s/40s, 4.4s/26s, 8.6s/disabled; this is audio-memory allocation, not pitch CPU cost. |
 | Pitch / qualifications | Algorithm specifics read in manufacturer/distributor Rev C December 2024 reference and current FAQ; Rev E is now listed but its full body not read. Manual Rev J is March 2026; newer Rev N listed separately. No tracking/latency/resource measurement. |
 | Pitch / comparison | [Polyphony, presets and DSP recap](../PITCH-SHIFTING.md). |
 
+Firmware rechecked on 2027-01-01. The pitch evidence retains its 2026-11-21 review date and original revision limits.
+
+Earlier firmware evidence as of 2026-11-21 · Current exact-model manufacturer history lists 1.8.20 November 18, 2026: Firefly/Sweeper delays added; DSP-Y 3-Heads and LR Slapback timing fixed. Supersedes older 1.8.18/19 observations. Firmware 1.8.0+ requires SV Studio 1.6.0+; editor version is separate. No update installed.
+
 Sources checked:
 
+- [GFI System Solis Ventus downloads and release history](https://gfisystem.com/downloads/solis-ventus) — Firmware 1.8.22 is dated December 21, 2026, above 1.8.21 on December 11 and 1.8.20 on November 18. The editor requirement and manual revision are separate. (checked 2027-01-01).
 - [Thomann Solis Ventus availability](https://www.thomann.nl/gfi_system_solis_ventus_reverb_delay.htm) — Available since December 2024; not exact worldwide shipment date. (Retailer exact-product page read).
 - [GFI Solis Ventus firmware history](https://gfisystem.com/downloads/solis-ventus) — 1.8.20 November 18, 2026; two added delays and two fixes; SV Studio compatibility boundary. (Current manufacturer page read).
 - [Solis Ventus Algorithms Reference Rev C, Japanese distributor edition](https://storage.mixwave.co.jp/files/pro_audio/manual/gfi/SV-Algorithms-Reference-jp.pdf) — Dual Digital/Pitch, Ambiental and Spatium pitch controls; no explicit polyphony guarantee. (Manufacturer-authored 27-page PDF read on official distributor).
@@ -73,7 +78,7 @@ Checked 2026-10-28; **partial active guitar multi-effects**, not fully verified.
 | I/O | Unbalanced¼-inchTS audio,stereo/mono processing;¼-inchTRS MIDIIn/Thru/Clock,USB-C;EXP1/Aux andEXP2/CV. Complete physical socket census,headphones andUSB audio roles unknown. |
 | Power / battery / USB | 9VDC centre-negative,2.1mm inner diameter; draw<350mA,manual supply capacity>340mA. Slow-ramp startup issue specifically names Pedal Power X8; no blanket compatibility claim. Supply excluded;outer barrel,battery/USB operation unknown. |
 | IR / NAM / capture | IR import,native/convertedNAM,amp/cab capture unverified. Infinity audio capture is an effect operation. |
-| Editor / software | SV Studio Windows/macOS;firmware1.8.0+ requires editor1.6.0+. CurrentOS/architecture/mobile/Linux anddrivers unknown. Visible history1.8.18 versus catalogue1.8.19 retained;current manualRevN body unread. |
+| Editor / software | SV Studio Windows/macOS;firmware1.8.0+ requires editor1.6.0+. CurrentOS/architecture/mobile/Linux anddrivers unknown. The earlier 1.8.18 and 1.8.19 listings and unread Rev N manual are historical. The [download page](https://gfisystem.com/downloads/solis-ventus) now lists firmware 1.8.22 and manual Rev O. The new manual body was not reviewed. |
 | Looper / drums / live | Rev J allocation:2.2sdelay/40sstereoloop,4.4s/26s,8.6s/looperdisabled. Pre/Post,exitSTOP/PLAY;global playback level1.0–10.0,notdB. Preset trail caps andbypass override below. Drums/scenes/poweroffretention,EXP output/tail/loop coverage unknown. Onboard bankupB+C/downA+B; independent single-preset foot down/up unknown. |
 | IDR verified used | Unknown. |
 | IDR verified new | Unknown. |

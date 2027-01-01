@@ -57,7 +57,7 @@
 | Fractal Audio | [FM3 MKII Turbo](brand/FRACTAL-AUDIO.md#fm3-mkii-turbo)<br>[FM3 original](brand/FRACTAL-AUDIO.md#fm3-original) | [FM3-Edit](https://www.fractalaudio.com/fm3-edit/) | ☑ | ☑ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ |  |
 | Fractal Audio | [FM9 MKII Turbo](brand/FRACTAL-AUDIO.md#fm9-mkii-turbo)<br>[FM9 original](brand/FRACTAL-AUDIO.md#fm9-original)<br>[FM9 Turbo](brand/FRACTAL-AUDIO.md#fm9-turbo) | [FM9-Edit](https://www.fractalaudio.com/fm9-edit/) | ☑ | ☑ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ |  |
 | Fractal Audio | [VP4](brand/FRACTAL-AUDIO.md#vp4) | [VP4-Edit](https://www.fractalaudio.com/vp4-edit/) | ☑ | ☑ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ |  |
-| GFI System | [Solis Ventus](brand/GFI-SYSTEM.md#solis-ventus) | [SV Studio](https://gfisystem.com/downloads/solis-ventus) | ☑ | ☑ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ |  |
+| GFI System | [Solis Ventus](brand/GFI-SYSTEM.md#solis-ventus) | [SV Studio](https://gfisystem.com/downloads/solis-ventus) | ☑ | ☑ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | Firmware 1.8.0 and later requires SV Studio 1.6.0 or later. |
 | GFI System | [Synesthesia](brand/GFI-SYSTEM.md#synesthesia) | [SymmLab](https://gfisystem.com/downloads/synesthesia) | ☑ | ☑ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ |  |
 | Harley Benton | [DNAfx GiT Core](brand/HARLEY-BENTON.md#dnafx-git-core) | [DNAfx GiT Core editor](https://harleybenton.com/product/dnafx-git-core/) | ☑ | ☑ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ |  |
 | HeadRush | [Core](brand/HEADRUSH.md#core)<br>[Flex Prime](brand/HEADRUSH.md#flex-prime)<br>[Prime](brand/HEADRUSH.md#prime) | [HeadRush Remote](https://support.headrushfx.com/en/support/solutions/articles/69000844140-is-revalver-5-a-software-editor-for-the-headrush-prime-hardware-) | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☑ | ☐ | Served by the pedal over Wi-Fi |
