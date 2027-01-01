@@ -1,6 +1,6 @@
 # M-VAVE multi-effects
 
-[Custom firmware](../CUSTOM-FIRMWARE.md) for ANN Blackbox, CUBE BABY AC, CUBE BABY BASS, CUBE BABY electric, Pocket Amp, TANK MINI, TANK-B, TANK-G.
+[Custom firmware](../CUSTOM-FIRMWARE.md) for ANN Blackbox, CUBE BABY AC, CUBE BABY BASS, CUBE BABY electric, Pocket Amp, TANK MINI, TANK-B, TANK-G, TANK-PRO.
 
 [All guitar](../all-guitar.md) · [All bass](../all-bass.md) · [Category](../MULTI-EFFECTS.md) · [Repository](../README.md)
 

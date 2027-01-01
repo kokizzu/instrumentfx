@@ -117,6 +117,13 @@ Each model links to its stock specifications. Each firmware name links to the pr
             1. Replace the fixed six-stage chain with editable parallel paths and NAM A2 Lite playback. Assign custom switch actions and recall four scenes per preset.
         2. [GHR AMBIENT](https://github.com/daneguitarist/ghr-ambient-tank-g) — replacement, tested on one v2 unit with 097
             1. Freeze or continuously sample the input into a granular effect, then add swelling repeats, tape warble and reverb. This repurposes the unit for ambient playing.
+    9. [TANK-PRO](brand/M-VAVE.md#tank-pro)
+        1. [Lumen OS (Tank Pro Edition)](https://github.com/28spawn/mvave-lumen-os) — replacement, [public alpha v0.2.3a](https://github.com/28spawn/mvave-lumen-os/releases/tag/v0.2.3a) for M-VAVE hardware only. Rebrands such as LEKATO are unsupported.
+            1. Recall four scenes per preset with the footswitches or [MIDI CC 81](https://github.com/28spawn/mvave-lumen-os/blob/v0.2.3a/MIDI.md) values 0–3. Preset capacity drops from [120 on stock firmware](https://www.m-vave.com/product?id=tank-pro) to 64.
+            2. Give FS1–FS4 different jobs in each preset. [Lumen Companion](https://github.com/28spawn/mvave-lumen-os/blob/v0.2.3a/USER_GUIDE.md) maps switches to individual effect parameters and supports press, hold and release actions.
+            3. Arrange 12 block positions across eight routing layouts, including parallel paths for a NAM amp and the Polyvoice Synth. The stock chain has ten modules.
+            4. Load stereo cabinet IRs up to 4,096 taps at 48 kHz. Stock firmware accepts 1,024 or 2,048 samples in mono at 44.1 kHz.
+            5. Match one or all presets to a target loudness using a five-second guitar recording. Check the result on the built-in LUFS meter.
 6. **MOOER**
     1. [Prime M2](brand/MOOER.md#prime-m2)
         1. [MIDI Clock BPM Sync](https://github.com/andymann/mooer-prime-m2-custom-firmware) — patch tested on V100
