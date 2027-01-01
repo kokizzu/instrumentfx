@@ -2,6 +2,8 @@
 
 [Custom firmware](../CUSTOM-FIRMWARE.md) for Gigboard, MX5, Pedalboard.
 
+[Web editors and local addresses](../WEB-EDITOR.md#multi-effects-pedals) for Core, Flex Prime and Prime on stock firmware, plus MX5 with [ReNexus](https://github.com/SiulGalvan/ReNexus).
+
 <!-- brand-index begins -->
 **Model and section index — A–Z, natural numeric order**
 

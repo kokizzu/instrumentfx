@@ -230039,5 +230039,110 @@
         "open_question": "The project lists G3X but users report an invalid firmware file. Verify exact model and release."
       }
     ]
+  },
+  "web_editor": {
+    "path": "WEB-EDITOR.md",
+    "checked": "2027-01-01",
+    "scope": "Browser editors served by the hardware that processes the audio. Stock and custom firmware are identified separately. Kits and DIY builds are listed separately. Documentation reviewed without testing devices.",
+    "sources_by_model": {
+      "HeadRush::Core": [
+        "https://support.headrushfx.com/en/support/solutions/articles/69000844140-is-revalver-5-a-software-editor-for-the-headrush-prime-hardware-",
+        "https://cdn.inmusicbrands.com/Software/SGEE/5/READ%20ME%20-%20HeadRush%20Core%20Firmware%20Update%20Instructions%20v5.0.0.pdf#page=5",
+        "https://support.headrushfx.com/en/support/solutions/articles/69000865767-headrush-fx-cannot-connect-to-the-headrush-remote"
+      ],
+      "HeadRush::Flex Prime": [
+        "https://cdn.inmusicbrands.com/Software/SGEE/52/HeadRush%20Flex%20Prime%20-%20User%20Guide%20-%20v5.2.0.pdf#page=68",
+        "https://support.headrushfx.com/en/support/solutions/articles/69000862403-headrush-flex-prime-frequently-asked-questions",
+        "https://support.headrushfx.com/en/support/solutions/articles/69000865767-headrush-fx-cannot-connect-to-the-headrush-remote"
+      ],
+      "HeadRush::MX5": [
+        "https://cdn.inmusicbrands.com/Software/SGEE/5/HeadRush%20Flex%20Prime%20-%20User%20Guide%20-%20v5.0.0.pdf#page=58",
+        "https://github.com/SiulGalvan/ReNexus",
+        "https://github.com/SiulGalvan/ReNexus#connectivity-modes",
+        "https://github.com/SiulGalvan/ReNexus/blob/main/docs/README_nexusnet.md",
+        "https://github.com/SiulGalvan/ReNexus/releases/tag/MX5"
+      ],
+      "HeadRush::Prime": [
+        "https://cdn.inmusicbrands.com/HeadRush/FW/4/Finalized%20User%20Guides/HeadRush%20Prime%20-%20User%20Guide%20-%20v4.0.0.pdf#page=65",
+        "https://cdn.inmusicbrands.com/HeadRush/FW/4/Finalized%20Update%20Guide%20and%20Change%20Notes%20PDFs/READ%20ME%20-%20HeadRush%20Prime%20Firmware%20Update%20Instructions%20v4.0.0.pdf#page=3",
+        "https://support.headrushfx.com/en/support/solutions/articles/69000865767-headrush-fx-cannot-connect-to-the-headrush-remote"
+      ],
+      "MOD Audio::Duo": [
+        "https://wiki.mod.audio/wiki/MOD_Web_GUI_User_Guide",
+        "https://wiki.mod.audio/wiki/MOD_Duo_User_Guide",
+        "https://wiki.mod.audio/wiki/Bluetooth"
+      ]
+    },
+    "additional_hardware_and_builds": {
+      "MOD Audio::Duo X": [
+        "https://wiki.mod.audio/wiki/MOD_Duo_X_User_Guide",
+        "https://wiki.mod.audio/wiki/MOD_Web_GUI_User_Guide",
+        "https://wiki.mod.audio/wiki/Bluetooth"
+      ],
+      "MOD Audio::Dwarf": [
+        "https://wiki.mod.audio/wiki/MOD_Dwarf_User_Guide",
+        "https://wiki.mod.audio/wiki/MOD_Web_GUI_User_Guide",
+        "https://wiki.mod.audio/wiki/Bluetooth"
+      ],
+      "Blokas::Pisound with Raspberry Pi": [
+        "https://blokas.io/modep/docs/modep-and-pisound/",
+        "https://blokas.io/modep/",
+        "https://blokas.io/modep/docs/setup/",
+        "https://blokas.io/modep/docs/running-modep/"
+      ],
+      "Raspberry Pi::Pi 4 Model B with Codec Zero": [
+        "https://balazsbencs.github.io/ardor/docs/hardware/",
+        "https://balazsbencs.github.io/ardor/docs/manager/",
+        "https://github.com/balazsbencs/ardor"
+      ],
+      "Raspberry Pi::Pi 4 or Pi 5 with an audio interface": [
+        "https://rerdavies.github.io/pipedal/",
+        "https://rerdavies.github.io/pipedal/Configuring.html",
+        "https://rerdavies.github.io/pipedal/download",
+        "https://rerdavies.github.io/pipedal/BuildingPresets.html"
+      ],
+      "Raspberry Pi::Pi 5 with an audio interface": [
+        "https://www.raspberrypi.com/products/raspberry-pi-5/",
+        "https://github.com/teopost/alice",
+        "https://docs.openrig.eu/setup/remote/",
+        "https://openrig.eu/download",
+        "https://github.com/MegaNoob75/Pi-MFX",
+        "https://github.com/MegaNoob75/Pi-MFX/blob/main/docs/INSTALL.md",
+        "https://github.com/xurihouse/xupedal"
+      ],
+      "Tree Fall Sound::pi-Stomp v2 and v3": [
+        "https://treefallsound.github.io/pistomp-manual/product-overview/",
+        "https://treefallsound.github.io/pistomp-manual/using/mod-ui/",
+        "https://treefallsound.github.io/pistomp-manual/building/software-install/",
+        "https://treefallsound.github.io/pistomp-manual/using/quick-start/",
+        "https://github.com/TTeuber/PistompPedalboard",
+        "https://github.com/TTeuber/PistompPedalboard#raspberry-pi",
+        "https://github.com/TTeuber/PistompPedalboard/blob/main/pedalboard.cpp#L19"
+      ],
+      "Zynthian::Zynthian effects unit": [
+        "https://www.zynthian.org/",
+        "https://wiki.zynthian.org/MOD-UI_User_Guide",
+        "https://wiki.zynthian.org/index.php/Zynthian_Software",
+        "https://wiki.zynthian.org/Accessing_Zynthian_from_your_computer",
+        "https://discourse.zynthian.org/t/mod-ui-on-vangelis-2610/13779",
+        "https://discourse.zynthian.org/t/deprecating-mod-ui/13912"
+      ]
+    },
+    "scope_example": {
+      "Valeton::GP-200": {
+        "reason": "GP200 Studio is a separate Web MIDI site.",
+        "source": "https://gp200studio.com/guide/overview"
+      }
+    },
+    "open_questions": {
+      "HeadRush::MX5": "ReNexus lists 192.168.7.2 offline. The NexusNET 0.9.0 guide lists 192.168.7.1. Confirm the installed build before relying on either address.",
+      "Zynthian::Zynthian effects unit": "MOD-UI depends on the installed OS image. Removal was proposed, with a startup failure reported on Vangelis 2610."
+    },
+    "manual_evidence": {
+      "HeadRush::Core": {
+        "url": "https://cdn.inmusicbrands.com/HeadRush/FW/4/Finalized%20User%20Guides/HeadRush%20Core%20-%20User%20Guide%20-%20v4.0.0.pdf#page=63",
+        "note": "HeadRush Core user guide 4.0, Remote Editor Web UI and Hardware Assign. Read from the indexed manufacturer PDF. The editor link uses the live support article because the direct PDF fetch was unavailable."
+      }
+    }
   }
 }

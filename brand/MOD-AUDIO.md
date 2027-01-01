@@ -1,6 +1,6 @@
 # MOD Audio — multi-effects discovery
 
-[Repository](../README.md) · [Footswitch displays](../FOOTSWITCH-DISPLAYS.md)
+[Repository](../README.md) · [Footswitch displays](../FOOTSWITCH-DISPLAYS.md) · [Web editors](../WEB-EDITOR.md#multi-effects-pedals)
 
 <!-- brand-index begins -->
 **Model and section index — A–Z, natural numeric order**
@@ -10,6 +10,8 @@
 <!-- brand-index ends -->
 
 ## Duo
+
+Open the [MOD Web GUI](https://wiki.mod.audio/wiki/MOD_Duo_User_Guide) at `http://modduo.local` or `http://192.168.51.1` over USB to edit pedalboards and map controls. The [web editor comparison](../WEB-EDITOR.md#multi-effects-pedals) also covers Duo X and Dwarf.
 
 <!-- firmware-pitch:MOD Audio::Duo begins -->
 ### Firmware and pitch audit — MOD Audio Duo

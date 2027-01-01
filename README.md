@@ -18,6 +18,7 @@ Source-backed comparisons prioritize **Shopee Indonesia hardware** and every eli
 | **[EXPRESSION-VOLUME.md](EXPRESSION-VOLUME.md)** |Partial audit of direct analog expression volume across presets on processors without built-in treadles |
 | **[FIRMWARE-UPDATES.md](FIRMWARE-UPDATES.md)** | Device firmware, first hardware release dates and longest release-to-update spans; date precision and source gaps retained |
 | **[CUSTOM-FIRMWARE.md](CUSTOM-FIRMWARE.md)** | Community firmware and patches by brand and model, with project links, improvements over stock and compatibility limits |
+| **[WEB-EDITOR.md](WEB-EDITOR.md)** | Browser editors hosted by the effects unit, with local addresses, editing features and links to any required custom firmware |
 | **[PITCH-SHIFTING.md](PITCH-SHIFTING.md)** | Pitch algorithms, polyphony, preset recall and documented DSP constraints; manufacturer claims and observations distinguished |
 | **[MULTI-EFFECTS.md](MULTI-EFFECTS.md)** |Short expression/footprint/display comparison of 14 selected profiles; 402 detailed models are root-canonical |
 | **[single-guitar.md](single-guitar.md)** |Dedicated synth, acoustic-simulation, vocoder and pitch pedals; separate from active multi-effects |
