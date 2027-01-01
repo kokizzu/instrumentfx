@@ -1,8 +1,8 @@
 # Custom firmware for multi-effects processors
 
-[InstrumentFX](README.md) · [Official firmware updates](FIRMWARE-UPDATES.md)
+[InstrumentFX](README.md) · [Official firmware updates](FIRMWARE-UPDATES.md) · [Discontinued firmware](#discontinued-firmware)
 
-Choose a model to see its stock specifications. The numbered entries under each firmware describe what changes, including any features you lose. Firmware links lead to project pages, release notes or demonstrations. Some builds are experimental, discontinued or available only to their creators.
+Choose a model to see its stock specifications. The numbered entries under each firmware describe what changes, including any features you lose. Firmware links lead to project pages, release notes or demonstrations. Some builds are experimental or available only to their creators.
 
 A **patch** modifies a specific factory version. A **replacement** runs a different program on the pedal. Later factory releases may include some of the same features.
 
@@ -72,11 +72,9 @@ A **patch** modifies a specific factory version. A **replacement** runs a differ
         2. [Stack Six](https://github.com/rclaycock/unstock/tree/main/stack-six) — experimental full-size IK129 build. The project publishes components and test notes.
             1. Choose among six stereo tremolo sounds at 48 kHz, including harmonic and optical tremolo. The developer tested the standalone signal path on the full-size pedal.
 4. **Line 6**
-    1. [Helix Floor](brand/LINE6.md#helix-floor)
+    1. [Helix Floor](brand/LINE6.md#helix-floor) · [Discontinued port](#discontinued-firmware)
         1. [HX Unbound Floor](https://github.com/Suddl3/hx-unbound-floor) — experimental patch for 3.80.0
             1. Run Neural Amp Modeler (NAM) A2 Lite captures as amp blocks on the Floor. The optional interface adds input and output meters and a QWERTY keyboard for naming presets.
-        2. [Helix Floor NAM Lite](https://github.com/savedadodo/helix-floor-nam-lite/tree/helix-floor) — experimental 3.80.0 patch, tested on one Floor
-            1. Select NAM A2 Lite captures from user IR slots in an amp block, with tone, presence and channel volume controls. The author measured about 35% of one DSP per NAM block.
     2. [Helix LT](brand/LINE6.md#helix-lt)
         1. [Helix LT NAM](https://github.com/andreidevs/helix-lt-nam) — experimental patch for 3.80.0
             1. Select a NAM A2 Lite capture as an amp block. The author confirmed playback on one LT. Two NAM blocks on the same path remain unverified.
@@ -126,7 +124,7 @@ A **patch** modifies a specific factory version. A **replacement** runs a differ
         1. [NAM A2 Lite for POD Go](https://github.com/tavishrox/pod-go-nam-lite) — experimental patch for 2.50
             1. Select NAM captures by name and use six snapshots instead of four. The project reports testing six snapshots and mixed stomp/snapshot controls on the Wireless.
 5. **M-VAVE**
-    1. [ANN Blackbox](brand/M-VAVE.md#ann-blackbox)
+    1. [ANN Blackbox](brand/M-VAVE.md#ann-blackbox) · [Discontinued patch](#discontinued-firmware)
         1. [UltraRig](https://github.com/manuaguirre9/ultrarig) — replacement, alpha 15 for 016, 017, 019, 020, 022 or 023. The author marks 022 as still in testing.
             1. Branch the signal into parallel paths, load NAM A2 Lite captures and recall four scenes within each of 32 presets.
         2. [COMPUTE](https://github.com/alexknip-volgastimme/compute-blackbox) — replacement
@@ -162,9 +160,7 @@ A **patch** modifies a specific factory version. A **replacement** runs a differ
             1. Turn the Blackbox into a hardware synthesizer with a remote control panel. The developer verified BLE MIDI communication on Linux. Audio performance with BLE active remains unmeasured.
         17. [BluesBox](https://github.com/Testing7B/BluesBoxSeed) — experimental OpenPocket fork
             1. Assign two groups of effects to the footswitches and set separate guitar and USB playback levels. The blues presets place compression after the cabinet to preserve the guitar volume knob’s control over breakup.
-        18. [blackbox-nam-poc](https://github.com/seallegg/blackbox-nam-poc) — proof of concept for V20, known to crash
-            1. Run an approximation of NAM A2 Lite inside a patched factory build. This disables factory amp models, and slots without a NAM capture play no amp.
-        19. [ettorebox](https://github.com/steponme82/ettorebox-site) — OpenPocket beta for V20 or earlier. The author’s editor remains available. The original firmware repository was unavailable at review.
+        18. [ettorebox](https://github.com/steponme82/ettorebox-site) — OpenPocket beta for V20 or earlier. The author’s editor remains available. The original firmware repository was unavailable at review.
             1. Save scenes with presets and edit the pedal in a browser over USB or Bluetooth. The editor can back up presets, scenes, captures and settings together.
     2. [CUBE BABY AC](brand/M-VAVE.md#cube-baby-ac)
         1. [UltraRig for Cube Baby](https://ultrarig.app/cube) — acoustic test build
@@ -175,7 +171,7 @@ A **patch** modifies a specific factory version. A **replacement** runs a differ
     4. [CUBE BABY (electric guitar)](brand/M-VAVE.md#cube-baby-electric)
         1. [UltraRig for Cube Baby](https://ultrarig.app/cube) — U39.20 test build
             1. Use the same 46-effect library as the bass edition, including Bass Driver and B7K on the guitar unit.
-    5. [Pocket Amp](brand/M-VAVE.md#pocket-amp)
+    5. [Pocket Amp](brand/M-VAVE.md#pocket-amp) · [Discontinued builds](#discontinued-firmware)
         1. [Pendel](https://github.com/hugelton/Pendel) — replacement
             1. Record and overdub a nine-second tape loop with the volume buttons. The loop sets the tempo for a metronome with adjustable meter.
             2. Choose freely among pitch, modulation, delay and drive effects in three slots before the amp.
@@ -188,12 +184,6 @@ A **patch** modifies a specific factory version. A **replacement** runs a differ
             1. Use one wheel to scratch a recorded loop, then freeze, slice, echo or pitch-bend the recording.
         5. [SKRATCH // WOB](https://github.com/mhellar/wobblelooperpocketamp) — Pendel fork
             1. Combine a wobble bass synthesizer with a scratch looper and trigger 36 temporary effects while playing.
-        6. [Onyx](https://github.com/keremimo/melodee-fx) — [discontinued](https://mmmerle.com/pocket-units/pocket-amp-onyx-discontinued/), source fork
-            1. Run neural amp captures in an eight-slot reorderable chain with 2,048-tap cabinet IRs and a 12-voice drum machine.
-        7. [Andromeda](https://www.reddit.com/r/NAM_NeuralAmpModeler/comments/1xqu31q/pocket_amp_firmware_ecosystem_onyx_andromeda/) — discontinued development preview, documented in the [retirement notice](https://mmmerle.com/pocket-units/pocket-amp-onyx-discontinued/)
-            1. Turn the pedal into an ambient processor with resonators, granular pitch shifting, a tape-style looper and a 16-step generative sequencer.
-        8. [Icarus](https://www.reddit.com/r/NAM_NeuralAmpModeler/comments/1xqu31q/pocket_amp_firmware_ecosystem_onyx_andromeda/) — discontinued development preview
-            1. Control a two-oscillator synth with single guitar notes and play through a NAM model.
     6. [TANK MINI](brand/M-VAVE.md#tank-mini)
         1. [HyperRig](https://github.com/danmigdev/hyperrig) — replacement for 011
             1. Store verse, chorus and solo sounds as scenes and switch between them while playing. The project’s simultaneous guitar and vocal setup requires its separate Raspberry Pi platform.
@@ -465,3 +455,21 @@ A **patch** modifies a specific factory version. A **replacement** runs a differ
             2. Assign live controls in Perform mode, loop in sync with MIDI clock and check levels with a spectrum display or loudness meter.
         2. [Zoom Firmware Editor custom build](https://github.com/Barsik-Barbosik/Zoom-Firmware-Editor) — firmware builder for the original ZDL model
             1. Add compatible guitar or bass modules alongside chorus, delay and reverb. [User reports](https://github.com/Barsik-Barbosik/Zoom-Firmware-Editor/issues/11) describe freezes with some combinations.
+
+## Discontinued firmware
+
+1. **Line 6**
+    1. [Helix Floor](brand/LINE6.md#helix-floor)
+        1. [Helix Floor NAM Lite](https://github.com/savedadodo/helix-floor-nam-lite/tree/helix-floor) — **DISCONTINUED**. Development moved to [HX Unbound Floor](https://github.com/Suddl3/hx-unbound-floor). The original experimental patch for 3.80.0 was tested on one Floor and lacks later fixes.
+            1. Select NAM A2 Lite captures from user IR slots in an amp block, with tone, presence and channel volume controls. The author measured about 35% of one DSP per NAM block.
+2. **M-VAVE**
+    1. [ANN Blackbox](brand/M-VAVE.md#ann-blackbox)
+        1. [blackbox-nam-poc](https://github.com/seallegg/blackbox-nam-poc) — **DISCONTINUED**. The author archived this V20 proof of concept and reports crashes.
+            1. Run an approximation of NAM A2 Lite inside a patched factory build. This disables factory amp models, and slots without a NAM capture play no amp.
+    2. [Pocket Amp](brand/M-VAVE.md#pocket-amp) — The developer [retired all three builds](https://mmmerle.com/pocket-units/pocket-amp-onyx-discontinued/) and moved development to [Lumen OS](https://github.com/28spawn/mvave-lumen-os/releases/tag/v0.2.2).
+        1. [Onyx](https://github.com/keremimo/melodee-fx) — **DISCONTINUED**. The link points to a source fork.
+            1. Run neural amp captures in an eight-slot reorderable chain with 2,048-tap cabinet IRs and a 12-voice drum machine.
+        2. [Andromeda](https://www.reddit.com/r/NAM_NeuralAmpModeler/comments/1xqu31q/pocket_amp_firmware_ecosystem_onyx_andromeda/) — **DISCONTINUED**. Development preview.
+            1. Turn the pedal into an ambient processor with resonators, granular pitch shifting, a tape-style looper and a 16-step generative sequencer.
+        3. [Icarus](https://www.reddit.com/r/NAM_NeuralAmpModeler/comments/1xqu31q/pocket_amp_firmware_ecosystem_onyx_andromeda/) — **DISCONTINUED**. Development preview.
+            1. Control a two-oscillator synth with single guitar notes and play through a NAM model.
