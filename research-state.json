@@ -95633,7 +95633,7 @@
     "scope": "Explicit uncertainty signals in selected comparison field labels and values only; omissions, stale historical caveats and semantic conflicts need human review. Zero flags never means fully verified.",
     "model_count": 403,
     "models_with_signals": 403,
-    "flagged_field_count": 5517,
+    "flagged_field_count": 5530,
     "models": {
       "Alesis::MIDIverb 4": {
         "link": "brand/ALESIS.md#midiverb-4",
@@ -115573,13 +115573,6 @@
         "link": "brand/MOOER.md#ge100-pro",
         "flagged_fields": [
           {
-            "field": "Expression",
-            "source": "brand/MOOER.md",
-            "signals": [
-              "question_mark"
-            ]
-          },
-          {
             "field": "Screen",
             "source": "brand/MOOER.md",
             "signals": [
@@ -115605,7 +115598,7 @@
             "field": "Categories / choices",
             "source": "brand/MOOER.md",
             "signals": [
-              "question_mark"
+              "unverified"
             ]
           },
           {
@@ -115619,8 +115612,14 @@
             "field": "Synth / acoustic sim",
             "source": "brand/MOOER.md",
             "signals": [
-              "not_established",
-              "question_mark"
+              "unverified"
+            ]
+          },
+          {
+            "field": "Footswitches / CTRL",
+            "source": "brand/MOOER.md",
+            "signals": [
+              "unverified"
             ]
           },
           {
@@ -115634,7 +115633,7 @@
             "field": "IR",
             "source": "brand/MOOER.md",
             "signals": [
-              "question_mark"
+              "unverified"
             ]
           },
           {
@@ -115679,6 +115678,97 @@
             "source": "brand/MOOER.md",
             "signals": [
               "question_mark"
+            ]
+          },
+          {
+            "field": "Loading / A2 release scope",
+            "source": "brand/MOOER.md",
+            "signals": [
+              "not_established"
+            ]
+          },
+          {
+            "field": "Price / conditional exact Shopee recheck",
+            "source": "brand/MOOER.md",
+            "signals": [
+              "unknown"
+            ]
+          },
+          {
+            "field": "Expression / toe and volume",
+            "source": "brand/MOOER.md",
+            "signals": [
+              "unverified"
+            ]
+          },
+          {
+            "field": "USB / routing",
+            "source": "brand/MOOER.md",
+            "signals": [
+              "unverified"
+            ]
+          },
+          {
+            "field": "Synth / pitch and special",
+            "source": "brand/MOOER.md",
+            "signals": [
+              "unverified"
+            ]
+          },
+          {
+            "field": "Audio connections / specification conflict",
+            "source": "brand/MOOER.md",
+            "signals": [
+              "conflict"
+            ]
+          },
+          {
+            "field": "IR / proprietary loading workflow",
+            "source": "brand/MOOER.md",
+            "signals": [
+              "not_established"
+            ]
+          },
+          {
+            "field": "Editor / mobile revision",
+            "source": "brand/MOOER.md",
+            "signals": [
+              "unverified"
+            ]
+          },
+          {
+            "field": "GE100 Pro — full-manual volume and output-routing qualifications",
+            "source": "brand/MOOER.md",
+            "signals": [
+              "unresolved"
+            ]
+          },
+          {
+            "field": "Firmware / latest verification",
+            "source": "brand/MOOER.md",
+            "signals": [
+              "unresolved"
+            ]
+          },
+          {
+            "field": "Pitch / note handling",
+            "source": "brand/MOOER.md",
+            "signals": [
+              "unverified"
+            ]
+          },
+          {
+            "field": "Pitch / preset recall",
+            "source": "brand/MOOER.md",
+            "signals": [
+              "unverified"
+            ]
+          },
+          {
+            "field": "Pitch / DSP resources",
+            "source": "brand/MOOER.md",
+            "signals": [
+              "not_established"
             ]
           }
         ]
@@ -179363,6 +179453,11 @@
             6
           ],
           "original_plus_two_use_case": "Earlier functional confirmation retained; no new quality result at +2 inferred"
+        },
+        "firmware_followup_20270101": {
+          "version": "2.0.0",
+          "source": "https://www.mooeraudio.com/news/32.html",
+          "assessment": "MOOER reports less distortion and fewer phase artifacts in Pitch Shift. The November 20 listening report predates this update. Sound at −6 and +6 semitones on 2.0.0 remains untested."
         }
       },
       "Zoom::G6": {
@@ -199381,7 +199476,7 @@
       },
       "MOOER::GE100 Pro": {
         "model_key": "MOOER::GE100 Pro",
-        "checked_date": "2026-11-22",
+        "checked_date": "2027-01-01",
         "first_release": {
           "date": "2026-05-26",
           "precision": "day",
@@ -199393,22 +199488,24 @@
           "note": "Official Legacy Meets Innovation presentation dated May 26, 2026; introduction proxy, not verified first shipment. Earlier May 7/18 teasers and later June 2 overview are separately indexed; September database page date is not launch."
         },
         "firmware": {
-          "version": "1.3.3 Studio/update bundle",
-          "date": null,
-          "precision": "unknown",
-          "status": "latest_located",
+          "version": "2.0.0",
+          "date": "2026-12",
+          "precision": "month",
+          "status": "verified_latest",
           "source_urls": [
             "https://www.mooeraudio.com/Downloads_xq/12.html",
-            "https://cn.mooeraudio.com/Downloads_xq/10.html"
+            "https://cn.mooeraudio.com/Downloads_xq/10.html",
+            "https://www.mooeraudio.com/news/32.html"
           ],
-          "note": "Current manufacturer package MS_For_GE100_Pro 1.3.3 has changelog date 2026-08-20. Device firmware payload/version not independently inspected, so that associated software date is not assigned as verified device-firmware release. English notes say disabling expression resets its assigned parameter to default; Chinese notes broadly describe sensitivity/smoothing. Both mention NAM A2, Chinese explicitly conversion. Cloud 1.7.0 Transpose & Speed is song-stem playback/export, not live-guitar pitch proof. Driver and September upload dates are separate."
+          "note": "The GE100 Pro firmware is explicitly 2.0.0. The English changelog dates the update December 18 and the Chinese one December 21, 2026. The exact day is unresolved. MOOER Cloud 2.0.0 is a separate app release. Back up presets using the previous desktop editor before updating."
         },
         "pitch": {
           "status": "pitch_present_polyphony_unverified",
-          "algorithms": "V02 manual printed pp75–76 lists MODULATION 9 Pitch Shift, 10 Detune and 26 Octave. Descriptions do not specify polyphonic/monophonic handling, interval endpoints or fully wet transposition. User listening report retained separately below.",
+          "algorithms": "V02 manual printed pp75–76 lists MODULATION 9 Pitch Shift, 10 Detune and 26 Octave. Descriptions do not specify polyphonic/monophonic handling, interval endpoints or fully wet transposition. User listening report retained separately below. Firmware 2.0.0 revises Pitch Shift in the Mod category. MOOER reports less distortion and fewer phase artifacts in Pitch Shift. The November 20 listening report predates this update. Sound at −6 and +6 semitones on 2.0.0 remains untested.",
           "preset": "150 slots. Rendered SAVE instructions retain edited parameters to a chosen slot/name. Preset pitch use functionally confirmed by user; exact saved settings and held-pedal recall unverified.",
           "dsp": "Rendered V02 printed p18 distinguishes nine effect module categories from ten available chain blocks. Modules can be placed in those blocks; exact repeat/overload limits and isolated Pitch Shift DSP percentage not established. Nine categories are not a measured CPU load or a nine-position ceiling.",
           "source_urls": [
+            "https://www.mooeraudio.com/news/32.html",
             "https://cdn.rockboard.de/nos/data/erp/Artikell_PDF/Manual_PDF/Mooer/EN/ME_GE_100_Pro___Pro_Li_Manual_EN.pdf",
             "https://www.mooeraudio.com/products/244.html"
           ],
@@ -199419,6 +199516,24 @@
           ]
         },
         "sources": [
+          {
+            "url": "https://www.mooeraudio.com/Downloads_xq/12.html",
+            "title": "MOOER GE100 Pro firmware and editor downloads",
+            "access": "checked 2027-01-01",
+            "evidence": "The December 18 Studio entry explicitly identifies firmware 2.0.0. The Cloud entry is dated December 21. Windows 10 and macOS 13 are the listed minima."
+          },
+          {
+            "url": "https://cn.mooeraudio.com/Downloads_xq/10.html",
+            "title": "MOOER GE100 Pro Chinese firmware history",
+            "access": "checked 2027-01-01",
+            "evidence": "The December 21 entry explicitly names device firmware 2.0.0 and the Studio package. The date differs from the English notes."
+          },
+          {
+            "url": "https://www.mooeraudio.com/news/32.html",
+            "title": "MOOER GE100 Pro 2.0.0 feature guide",
+            "access": "checked 2027-01-01",
+            "evidence": "Pitch Shift processing, CTRL, EXP limits and direction, mobile NAM conversion, computer import levels and the backup procedure. No exact Pro Li version is specified."
+          },
           {
             "url": "https://www.effectsdatabase.com/model/mooer/ge100/pro",
             "title": "GE100 Pro official-video publication index",
@@ -199456,8 +199571,100 @@
             "evidence": "150 preset slots and separate hardware editions."
           }
         ],
-        "duration": null,
-        "audit_format": "firmware-pitch-v1"
+        "duration": {
+          "minimum_days": 189,
+          "maximum_days": 219,
+          "label": "0.52–0.60 years"
+        },
+        "audit_format": "firmware-pitch-v1",
+        "prior_audits": [
+          {
+            "model_key": "MOOER::GE100 Pro",
+            "checked_date": "2026-11-22",
+            "first_release": {
+              "date": "2026-05-26",
+              "precision": "day",
+              "kind": "manufacturer_presentation_index_proxy",
+              "source_urls": [
+                "https://www.effectsdatabase.com/model/mooer/ge100/pro",
+                "https://www.youtube.com/watch?v=hrhdq3RxxAA"
+              ],
+              "note": "Official Legacy Meets Innovation presentation dated May 26, 2026; introduction proxy, not verified first shipment. Earlier May 7/18 teasers and later June 2 overview are separately indexed; September database page date is not launch."
+            },
+            "firmware": {
+              "version": "1.3.3 Studio/update bundle",
+              "date": null,
+              "precision": "unknown",
+              "status": "latest_located",
+              "source_urls": [
+                "https://www.mooeraudio.com/Downloads_xq/12.html",
+                "https://cn.mooeraudio.com/Downloads_xq/10.html"
+              ],
+              "note": "Current manufacturer package MS_For_GE100_Pro 1.3.3 has changelog date 2026-08-20. Device firmware payload/version not independently inspected, so that associated software date is not assigned as verified device-firmware release. English notes say disabling expression resets its assigned parameter to default; Chinese notes broadly describe sensitivity/smoothing. Both mention NAM A2, Chinese explicitly conversion. Cloud 1.7.0 Transpose & Speed is song-stem playback/export, not live-guitar pitch proof. Driver and September upload dates are separate."
+            },
+            "pitch": {
+              "status": "pitch_present_polyphony_unverified",
+              "algorithms": "V02 manual printed pp75–76 lists MODULATION 9 Pitch Shift, 10 Detune and 26 Octave. Descriptions do not specify polyphonic/monophonic handling, interval endpoints or fully wet transposition. User listening report retained separately below.",
+              "preset": "150 slots. Rendered SAVE instructions retain edited parameters to a chosen slot/name. Preset pitch use functionally confirmed by user; exact saved settings and held-pedal recall unverified.",
+              "dsp": "Rendered V02 printed p18 distinguishes nine effect module categories from ten available chain blocks. Modules can be placed in those blocks; exact repeat/overload limits and isolated Pitch Shift DSP percentage not established. Nine categories are not a measured CPU load or a nine-position ceiling.",
+              "source_urls": [
+                "https://cdn.rockboard.de/nos/data/erp/Artikell_PDF/Manual_PDF/Mooer/EN/ME_GE_100_Pro___Pro_Li_Manual_EN.pdf",
+                "https://www.mooeraudio.com/products/244.html"
+              ],
+              "measurements": [],
+              "notes": [
+                "User report 2026-11-20: transposition works, but sound at −6/+6 semitones is unacceptable compared with XS-100; firmware/settings/test method unspecified. Earlier +2-use-case confirmation remains history, not a new quality endorsement. No ownership inferred.",
+                "Manufacturer V02 PDF SHA256 83e40742d0f19002b94c7bd9c676f707445270926faecf655af53672b1d5fb5d; rendered processing/SAVE/pitch pages inspected because extracted text is garbled. No independent hardware measurements."
+              ]
+            },
+            "sources": [
+              {
+                "url": "https://www.effectsdatabase.com/model/mooer/ge100/pro",
+                "title": "GE100 Pro official-video publication index",
+                "access": "Exact-model official-channel rows read",
+                "evidence": "May 7/18 teasers, May 26 presentation and June 2 overview; page creation is later."
+              },
+              {
+                "url": "https://www.youtube.com/watch?v=hrhdq3RxxAA",
+                "title": "MOOER GE100 Pro Legacy Meets Innovation",
+                "access": "Official-channel indexed publication and description read",
+                "evidence": "May 26, 2026 presentation; first shipment unknown."
+              },
+              {
+                "url": "https://www.mooeraudio.com/Downloads_xq/12.html",
+                "title": "GE100 Pro English support downloads",
+                "access": "Manufacturer current package list and changelog read",
+                "evidence": "1.3.3 bundle associated August 20; expression default-return; Cloud pitch is separate."
+              },
+              {
+                "url": "https://cn.mooeraudio.com/Downloads_xq/10.html",
+                "title": "GE100 Pro Chinese support downloads",
+                "access": "Manufacturer current package list and changelog read",
+                "evidence": "1.3.3 August 20 software entry, NAM A2 conversion and expression changes."
+              },
+              {
+                "url": "https://cdn.rockboard.de/nos/data/erp/Artikell_PDF/Manual_PDF/Mooer/EN/ME_GE_100_Pro___Pro_Li_Manual_EN.pdf",
+                "title": "GE100 Pro/Pro Li Owner’s Manual V02 September 9, 2026",
+                "access": "Original PDF fetched and selected pages rendered/visually read; text garbling noted",
+                "evidence": "Printed p18 ten chain blocks/nine categories; p22 SAVE; pp75–76 pitch inventory."
+              },
+              {
+                "url": "https://www.mooeraudio.com/products/244.html",
+                "title": "GE100 Pro/Pro Li manufacturer product",
+                "access": "Manufacturer product/specification body read",
+                "evidence": "150 preset slots and separate hardware editions."
+              }
+            ],
+            "duration": null,
+            "audit_format": "firmware-pitch-v1"
+          }
+        ],
+        "pitch_checked_date": "2027-01-01",
+        "firmware_checked_date": "2027-01-01",
+        "notes": [
+          "Firmware and Pitch Shift release notes checked 2027-01-01. Preset and resource evidence retains its earlier scope. No new listening test or hardware measurement was performed.",
+          "Earlier firmware evidence as of 2026-11-22 · Current manufacturer package MS_For_GE100_Pro 1.3.3 has changelog date 2026-08-20. Device firmware payload/version not independently inspected, so that associated software date is not assigned as verified device-firmware release. English notes say disabling expression resets its assigned parameter to default; Chinese notes broadly describe sensitivity/smoothing. Both mention NAM A2, Chinese explicitly conversion. Cloud 1.7.0 Transpose & Speed is song-stem playback/export, not live-guitar pitch proof. Driver and September upload dates are separate."
+        ]
       },
       "MOOER::GE100 Pro Li": {
         "model_key": "MOOER::GE100 Pro Li",
@@ -220106,8 +220313,8 @@
     "next_models": [],
     "status": "all_models_checked_with_explicit_gaps",
     "completed_model_count": 403,
-    "last_model": "Neural DSP::Quad Cortex",
-    "last_commit_parent": "556e70909e3f6a63a8b2ab2792a206bb7e9086f6",
+    "last_model": "MOOER::GE100 Pro",
+    "last_commit_parent": "f863141abfd0b3edf857680175f7b9f6572f5eb7",
     "format_version": "firmware-pitch-v1",
     "pitch_next_models": [],
     "pitch_completed_model_count": 403,
@@ -233583,9 +233790,12 @@
         "sources": [
           "https://apps.apple.com/id/app/mooer-cloud/id6471785934",
           "https://media.rockboard.de/Artikell_PDF/Manual_PDF/Mooer/EN/ME_GE_100_Pro___Pro_Li_Manual_EN.pdf#page=57",
-          "https://www.mooeraudio.com/products/244.html"
+          "https://www.mooeraudio.com/products/244.html",
+          "https://www.mooeraudio.com/Downloads_xq/12.html",
+          "https://cn.mooeraudio.com/Downloads_xq/10.html",
+          "https://www.mooeraudio.com/news/32.html"
         ],
-        "notes": "Bluetooth parameter editing"
+        "notes": "Bluetooth parameter editing. [GE100 Pro 2.0.0](https://www.mooeraudio.com/news/32.html) adds in-app NAM conversion. Li release unverified."
       },
       {
         "tier": "Official",
@@ -233600,9 +233810,11 @@
           "Mac"
         ],
         "sources": [
-          "https://www.mooeraudio.com/Downloads_xq/12.html"
+          "https://www.mooeraudio.com/Downloads_xq/12.html",
+          "https://cn.mooeraudio.com/Downloads_xq/10.html",
+          "https://www.mooeraudio.com/news/32.html"
         ],
-        "notes": ""
+        "notes": "[GE100 Pro 2.0.0](https://www.mooeraudio.com/news/32.html) adds CTRL settings and improves NAM import levels. Li release unverified."
       },
       {
         "tier": "Official",
