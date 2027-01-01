@@ -95633,7 +95633,7 @@
     "scope": "Explicit uncertainty signals in selected comparison field labels and values only; omissions, stale historical caveats and semantic conflicts need human review. Zero flags never means fully verified.",
     "model_count": 403,
     "models_with_signals": 403,
-    "flagged_field_count": 5477,
+    "flagged_field_count": 5485,
     "models": {
       "Alesis::MIDIverb 4": {
         "link": "brand/ALESIS.md#midiverb-4",
@@ -128928,6 +128928,63 @@
             "source": "brand/VALETON.md",
             "signals": [
               "not_established"
+            ]
+          },
+          {
+            "field": "Processing / loader boundary",
+            "source": "brand/VALETON.md",
+            "signals": [
+              "not_established"
+            ]
+          },
+          {
+            "field": "USB / independent mix controls",
+            "source": "brand/VALETON.md",
+            "signals": [
+              "not_established"
+            ]
+          },
+          {
+            "field": "Software / revision conflict",
+            "source": "brand/VALETON.md",
+            "signals": [
+              "unresolved",
+              "conflict"
+            ]
+          },
+          {
+            "field": "IDR observations and qualifications",
+            "source": "brand/VALETON.md",
+            "signals": [
+              "unverified"
+            ]
+          },
+          {
+            "field": "Firmware / first hardware release",
+            "source": "brand/VALETON.md",
+            "signals": [
+              "unresolved"
+            ]
+          },
+          {
+            "field": "Firmware / release date",
+            "source": "brand/VALETON.md",
+            "signals": [
+              "unknown"
+            ]
+          },
+          {
+            "field": "Pitch / note handling",
+            "source": "brand/VALETON.md",
+            "signals": [
+              "not_established"
+            ]
+          },
+          {
+            "field": "Pitch / qualifications",
+            "source": "brand/VALETON.md",
+            "signals": [
+              "conflict"
             ]
           }
         ]
@@ -212178,7 +212235,7 @@
       },
       "Valeton::GP-5": {
         "model_key": "Valeton::GP-5",
-        "checked_date": "2026-11-22",
+        "checked_date": "2027-01-01",
         "first_release": {
           "date": "2025-05-26",
           "precision": "day",
@@ -212192,11 +212249,11 @@
           "version": "1.0.6",
           "date": null,
           "precision": "unknown",
-          "status": "latest_located",
+          "status": "verified_latest",
           "source_urls": [
-            "https://www.valeton.net/wpfd_file/gp-5-firmware-v1-0-6-zip%EF%BC%88compatible-with-mobile-phone-software-v1-0-4%EF%BC%89/"
+            "https://www.valeton.net/firmware/#130-165-wpfd-gp-5"
           ],
-          "note": "Highest numbered exact-model official package located, 1.05 MB, paired with mobile software 1.0.4. Created 11 July 2025 / Updated 27 November 2025 are repository metadata, not independently verified firmware release dates. App 2.1.0 NAM-A2 support is a separate version track. Dynamic catalogue prevents exhaustive latest guarantee; package not run."
+          "note": "Valeton lists 1.0.6 as the latest GP-5 package, paired with mobile software 1.0.4. The folder gives no firmware release date. Valeton Suite 2.1.0 is a separate app release."
         },
         "pitch": {
           "status": "documented_polyphonic",
@@ -212214,6 +212271,12 @@
           ]
         },
         "sources": [
+          {
+            "url": "https://www.valeton.net/firmware/#130-165-wpfd-gp-5",
+            "title": "Valeton GP-5 firmware directory",
+            "access": "checked 2027-01-01",
+            "evidence": "The GP-5 folder lists 1.0.6 above 1.0.3 and identifies mobile software 1.0.4 as compatible with 1.0.6."
+          },
           {
             "url": "https://www.valeton.net/wpfd_file/gp-5-firmware-v1-0-6-zip%EF%BC%88compatible-with-mobile-phone-software-v1-0-4%EF%BC%89/",
             "title": "Official GP-5 firmware 1.0.6 listing",
@@ -212240,7 +212303,81 @@
           }
         ],
         "duration": null,
-        "audit_format": "firmware-pitch-v1"
+        "audit_format": "firmware-pitch-v1",
+        "prior_audits": [
+          {
+            "model_key": "Valeton::GP-5",
+            "checked_date": "2026-11-22",
+            "first_release": {
+              "date": "2025-05-26",
+              "precision": "day",
+              "kind": "official public introduction; earliest shipment unresolved",
+              "source_urls": [
+                "https://www.youtube.com/watch?v=t_R4j0kO81E"
+              ],
+              "note": "Valeton Introducing the GP-5 video published 26 May 2025; not independently verified first retail shipment."
+            },
+            "firmware": {
+              "version": "1.0.6",
+              "date": null,
+              "precision": "unknown",
+              "status": "latest_located",
+              "source_urls": [
+                "https://www.valeton.net/wpfd_file/gp-5-firmware-v1-0-6-zip%EF%BC%88compatible-with-mobile-phone-software-v1-0-4%EF%BC%89/"
+              ],
+              "note": "Highest numbered exact-model official package located, 1.05 MB, paired with mobile software 1.0.4. Created 11 July 2025 / Updated 27 November 2025 are repository metadata, not independently verified firmware release dates. App 2.1.0 NAM-A2 support is a separate version track. Dynamic catalogue prevents exhaustive latest guarantee; package not run."
+            },
+            "pitch": {
+              "status": "documented_polyphonic",
+              "algorithms": "Exact GP-5 firmware 1.0.3 manual labels OCTA and Pitch polyphonic. OCTA mixes dry and octave-up/down; Pitch has high/low semitone shifts, dry level and separate voice levels. Detune spans ±50 cents. Complete pitch endpoints and scale-aware harmony are not established.",
+              "preset": "100 patch slots, 50 factory-filled; up to nine modules, with some order customization. PRE alternatives do not establish simultaneous independent OCTA and Pitch blocks. Firmware 1.0.3 manual describes mobile-app patch editing.",
+              "dsp": "No per-pitch CPU percentage published in inspected sources. Nine-module concurrency is a structural limit, not 1/9 CPU per algorithm. SnapTone storage and effect-menu counts are not DSP measurements.",
+              "source_urls": [
+                "https://www.hotone.jp/manuals/valeton/GP-5.pdf",
+                "https://shop.valeton.net/products/gp-5"
+              ],
+              "measurements": [],
+              "notes": [
+                "Polyphony and parameters are explicitly firmware 1.0.3 documentation, not a newly inspected 1.0.6 algorithm library or hardware chord-tracking test.",
+                "Manual analog bypass is mono with no right-channel output; USB audio also bypassed. Desktop editing scope conflicts between regional and global descriptions remain preserved."
+              ]
+            },
+            "sources": [
+              {
+                "url": "https://www.valeton.net/wpfd_file/gp-5-firmware-v1-0-6-zip%EF%BC%88compatible-with-mobile-phone-software-v1-0-4%EF%BC%89/",
+                "title": "Official GP-5 firmware 1.0.6 listing",
+                "access": "web page read",
+                "evidence": "1.05 MB; mobile software 1.0.4 pairing. Repository timestamps are not verified release dates."
+              },
+              {
+                "url": "https://www.youtube.com/watch?v=t_R4j0kO81E",
+                "title": "Valeton GP-5 official introduction",
+                "access": "indexed official video metadata and description",
+                "evidence": "Published 26 May 2025; public introduction, first shipment unknown."
+              },
+              {
+                "url": "https://www.hotone.jp/manuals/valeton/GP-5.pdf",
+                "title": "Manufacturer GP-5 firmware 1.0.3 Japanese manual",
+                "access": "original PDF pitch table and cover read; retained prior complete algorithm audit",
+                "evidence": "Printed21 OCTA/Pitch explicitly polyphonic, separate low/high/dry controls and Detune ±50 cents; printed10 mono analog bypass and USB bypass restriction."
+              },
+              {
+                "url": "https://shop.valeton.net/products/gp-5",
+                "title": "Valeton official GP-5 shop",
+                "access": "web page read",
+                "evidence": "100 slots/50 factory, nine modules with limited order changes, 80 converted capture slots; not per-pitch CPU cost."
+              }
+            ],
+            "duration": null,
+            "audit_format": "firmware-pitch-v1"
+          }
+        ],
+        "pitch_checked_date": "2026-11-22",
+        "firmware_checked_date": "2027-01-01",
+        "notes": [
+          "Firmware rechecked on 2027-01-01. The pitch evidence retains its 2026-11-22 review date and original revision limits.",
+          "Earlier firmware evidence as of 2026-11-22 · Highest numbered exact-model official package located, 1.05 MB, paired with mobile software 1.0.4. Created 11 July 2025 / Updated 27 November 2025 are repository metadata, not independently verified firmware release dates. App 2.1.0 NAM-A2 support is a separate version track. Dynamic catalogue prevents exhaustive latest guarantee; package not run."
+        ]
       },
       "Valeton::GP-50": {
         "model_key": "Valeton::GP-50",
@@ -219286,8 +219423,8 @@
     "next_models": [],
     "status": "all_models_checked_with_explicit_gaps",
     "completed_model_count": 403,
-    "last_model": "M-VAVE::MK-300",
-    "last_commit_parent": "0b547196e32cb22197007a7dbd9ef0111626f7ee",
+    "last_model": "Valeton::GP-5",
+    "last_commit_parent": "86bd7fe95ed96561dcdb6e06325f8864e3c873d8",
     "format_version": "firmware-pitch-v1",
     "pitch_next_models": [],
     "pitch_completed_model_count": 403,
