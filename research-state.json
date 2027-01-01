@@ -95633,7 +95633,7 @@
     "scope": "Explicit uncertainty signals in selected comparison field labels and values only; omissions, stale historical caveats and semantic conflicts need human review. Zero flags never means fully verified.",
     "model_count": 403,
     "models_with_signals": 403,
-    "flagged_field_count": 5443,
+    "flagged_field_count": 5461,
     "models": {
       "Alesis::MIDIverb 4": {
         "link": "brand/ALESIS.md#midiverb-4",
@@ -128455,14 +128455,14 @@
         "link": "brand/VALETON.md#gp-200jr",
         "flagged_fields": [
           {
-            "field": "Screen",
+            "field": "Expression / copied prose conflict",
             "source": "brand/VALETON.md",
             "signals": [
-              "unverified"
+              "conflict"
             ]
           },
           {
-            "field": "Choices per category",
+            "field": "Screen",
             "source": "brand/VALETON.md",
             "signals": [
               "unverified"
@@ -128476,9 +128476,17 @@
             ]
           },
           {
+            "field": "Processing / special-delay and Trail scope",
+            "source": "brand/VALETON.md",
+            "signals": [
+              "unverified"
+            ]
+          },
+          {
             "field": "IR / capture",
             "source": "brand/VALETON.md",
             "signals": [
+              "unverified",
               "unresolved"
             ]
           },
@@ -128498,6 +128506,35 @@
             ]
           },
           {
+            "field": "Controls / switch-mode reset",
+            "source": "brand/VALETON.md",
+            "signals": [
+              "unverified"
+            ]
+          },
+          {
+            "field": "I/O / global cabinet bypass scope",
+            "source": "brand/VALETON.md",
+            "signals": [
+              "not_established"
+            ]
+          },
+          {
+            "field": "Editor / Global EQ source conflict",
+            "source": "brand/VALETON.md",
+            "signals": [
+              "conflict"
+            ]
+          },
+          {
+            "field": "I/O / gain and headphone-control qualification",
+            "source": "brand/VALETON.md",
+            "signals": [
+              "unknown",
+              "unverified"
+            ]
+          },
+          {
             "field": "IDR Retail ask, condition unverified",
             "source": "brand/VALETON.md",
             "signals": [
@@ -128512,6 +128549,56 @@
             ]
           },
           {
+            "field": "IDR Additional indexed hardware ask,checked2026-11-03",
+            "source": "brand/VALETON.md",
+            "signals": [
+              "unknown"
+            ]
+          },
+          {
+            "field": "IDR Separate sold-out hardware ask, checked2026-11-03",
+            "source": "brand/VALETON.md",
+            "signals": [
+              "unknown"
+            ]
+          },
+          {
+            "field": "IDR Separate 30-day preorder ask, checked2026-11-03",
+            "source": "brand/VALETON.md",
+            "signals": [
+              "unverified"
+            ]
+          },
+          {
+            "field": "IDR Exact aliska hardware lead,checked2026-11-03",
+            "source": "brand/VALETON.md",
+            "signals": [
+              "unknown",
+              "conflict"
+            ]
+          },
+          {
+            "field": "IDR Additional sold-out hardware ask, checked2026-11-04",
+            "source": "brand/VALETON.md",
+            "signals": [
+              "unknown"
+            ]
+          },
+          {
+            "field": "IDR Additional hardware/bonus title, checked2026-11-04",
+            "source": "brand/VALETON.md",
+            "signals": [
+              "unverified"
+            ]
+          },
+          {
+            "field": "IDR Sold-out bundle-range ask, checked2026-11-04",
+            "source": "brand/VALETON.md",
+            "signals": [
+              "unknown"
+            ]
+          },
+          {
             "field": "IDR Condition-verified used / new",
             "source": "brand/VALETON.md",
             "signals": [
@@ -128519,17 +128606,32 @@
             ]
           },
           {
-            "field": "Categories / PRE",
+            "field": "I/O / headphone electrical boundary",
             "source": "brand/VALETON.md",
             "signals": [
-              "unresolved"
+              "unverified"
             ]
           },
           {
-            "field": "Expression / copied prose conflict",
+            "field": "I/O / contradictory main-output prose",
             "source": "brand/VALETON.md",
             "signals": [
               "conflict"
+            ]
+          },
+          {
+            "field": "Synth / instrument distinctions",
+            "source": "brand/VALETON.md",
+            "signals": [
+              "unverified",
+              "not_established"
+            ]
+          },
+          {
+            "field": "Processing / Hold and Freeze timing",
+            "source": "brand/VALETON.md",
+            "signals": [
+              "not_established"
             ]
           },
           {
@@ -128537,6 +128639,34 @@
             "source": "brand/VALETON.md",
             "signals": [
               "not_established"
+            ]
+          },
+          {
+            "field": "Firmware / first hardware release",
+            "source": "brand/VALETON.md",
+            "signals": [
+              "unresolved"
+            ]
+          },
+          {
+            "field": "Firmware / latest verification",
+            "source": "brand/VALETON.md",
+            "signals": [
+              "unverified"
+            ]
+          },
+          {
+            "field": "Firmware / release date",
+            "source": "brand/VALETON.md",
+            "signals": [
+              "unknown"
+            ]
+          },
+          {
+            "field": "Pitch / qualifications",
+            "source": "brand/VALETON.md",
+            "signals": [
+              "conflict"
             ]
           }
         ]
@@ -211412,7 +211542,7 @@
       },
       "Valeton::GP-200JR": {
         "model_key": "Valeton::GP-200JR",
-        "checked_date": "2026-11-22",
+        "checked_date": "2027-01-01",
         "first_release": {
           "date": "2023-05-22",
           "precision": "day",
@@ -211423,14 +211553,15 @@
           "note": "Valeton Like Father, Like Son official launch video published 22 May 2023; not independent first-shipment proof."
         },
         "firmware": {
-          "version": "1.8.0",
+          "version": "1.9.1",
           "date": null,
           "precision": "unknown",
-          "status": "latest_located",
+          "status": "verified_latest",
           "source_urls": [
-            "https://www.valeton.net/wpfd_file/gp-200jr-firmware-v1-8-0-zip%EF%BC%88compatible-software-v1-8-0%EF%BC%89/"
+            "https://www.valeton.net/firmware/#130-133-wpfd-gp-200jr-firmware",
+            "https://guitarload.com.br/noticia/valeton-gp-200-nam-a2-lite-nativo-atualizacao/"
           ],
-          "note": "Highest numbered exact-JR official package located, 4.41 MB, paired with editor 1.8.0. Created 11 June 2025 / Updated 6 February 2026 are repository metadata, not verified release chronology. No package run. Full-size GP-200 firmware 1.8.2 and desktop editor 1.8.1 do not establish JR firmware versions; dynamic catalogue prevents exhaustive latest guarantee."
+          "note": "Valeton lists 1.9.1 for GP-200JR with desktop software 1.9.0. The December 31, 2026 announcement covers native NAM A2 Lite in AMP and Global TAP. First package publication date unverified. The folder displays an anomalous size of 238 B. Archive contents and third-party patch compatibility untested."
         },
         "pitch": {
           "status": "documented_polyphonic",
@@ -211478,10 +211609,102 @@
             "title": "Valeton GP-200JR official product",
             "access": "web page read",
             "evidence": "255 patches/99 factory, eleven movable modules and three footswitches; stray VPS-6 prose and balanced/unbalanced output wording conflict retained."
+          },
+          {
+            "url": "https://www.valeton.net/firmware/#130-133-wpfd-gp-200jr-firmware",
+            "title": "Valeton firmware directory for GP-200JR",
+            "evidence": "Multi Effects → GP-200JR lists firmware 1.9.1 with compatible editor 1.9.0, above the 1.8.0 package. Displayed size 238 B, which does not verify the actual archive size.",
+            "access": "checked 2027-01-01"
+          },
+          {
+            "url": "https://guitarload.com.br/noticia/valeton-gp-200-nam-a2-lite-nativo-atualizacao/",
+            "title": "GuitarLoad, 2026-12-31",
+            "evidence": "Reports the new firmware announcement, native NAM A2 Lite in the AMP module, global tap tempo and desktop editor 1.9.0. The release announcement does not establish an earlier download date.",
+            "access": "checked 2027-01-01"
           }
         ],
         "duration": null,
-        "audit_format": "firmware-pitch-v1"
+        "audit_format": "firmware-pitch-v1",
+        "prior_audits": [
+          {
+            "model_key": "Valeton::GP-200JR",
+            "checked_date": "2026-11-22",
+            "first_release": {
+              "date": "2023-05-22",
+              "precision": "day",
+              "kind": "official public launch; earliest retail shipment unresolved",
+              "source_urls": [
+                "https://www.youtube.com/watch?v=pmW16RNvuU8"
+              ],
+              "note": "Valeton Like Father, Like Son official launch video published 22 May 2023; not independent first-shipment proof."
+            },
+            "firmware": {
+              "version": "1.8.0",
+              "date": null,
+              "precision": "unknown",
+              "status": "latest_located",
+              "source_urls": [
+                "https://www.valeton.net/wpfd_file/gp-200jr-firmware-v1-8-0-zip%EF%BC%88compatible-software-v1-8-0%EF%BC%89/"
+              ],
+              "note": "Highest numbered exact-JR official package located, 4.41 MB, paired with editor 1.8.0. Created 11 June 2025 / Updated 6 February 2026 are repository metadata, not verified release chronology. No package run. Full-size GP-200 firmware 1.8.2 and desktop editor 1.8.1 do not establish JR firmware versions; dynamic catalogue prevents exhaustive latest guarantee."
+            },
+            "pitch": {
+              "status": "documented_polyphonic",
+              "algorithms": "JR manual explicitly labels Pitch and P-Bend polyphonic, Hammy and Harmonizer 1/2 monophonic. OCTA is explicitly polyphonic in the manufacturer 1.5.0 body. Harmonizer 1/2 generate one/two voices with maximum one-octave range; voice count is not input-note polyphony.",
+              "preset": "255 editable locations, 99 factory-filled plus 156 remaining. Pitch has separate low/high semitone voices and dry/voice levels; P-Bend lists Low/Hi Pitch, Wet, Dry and Range without numerical endpoints. Eleven category modules do not permit arbitrary duplicate pitch blocks.",
+              "dsp": "No pitch-specific CPU percentage found in inspected sources. Eleven movable modules remain subject to DSP overload; module count is not a per-effect allocation. JR manual Global EQ prose repeatedly names GP-200LT, so its USB-EQ routing statement remains qualified rather than silently transferred.",
+              "source_urls": [
+                "https://www.valeton.net/download/121/gp-200jr/22452/gp-200jr_online-manual_en_firmware-v1-8-0-pdf.pdf",
+                "https://manuals.plus/m/7898605c67b93c388ac95c61a2362863c1d324fd63b2fdfb7d4c78851af0f149",
+                "https://www.valeton.net/product/gp-2oojr/"
+              ],
+              "measurements": [],
+              "notes": [
+                "Exact-JR manual evidence is preserved separately by revision; older 1.5.0 parameter detail does not certify every 1.8.0 endpoint or installed content.",
+                "No chord-tracking, latency or DSP measurement performed. Retain manual reset-count/model-name conflicts; no sibling firmware claim inherited."
+              ]
+            },
+            "sources": [
+              {
+                "url": "https://www.valeton.net/wpfd_file/gp-200jr-firmware-v1-8-0-zip%EF%BC%88compatible-software-v1-8-0%EF%BC%89/",
+                "title": "Official GP-200JR firmware 1.8.0 listing",
+                "access": "web page read",
+                "evidence": "4.41 MB, editor 1.8.0; repository Created/Updated fields do not prove firmware release date."
+              },
+              {
+                "url": "https://www.youtube.com/watch?v=pmW16RNvuU8",
+                "title": "Valeton GP-200JR official launch",
+                "access": "indexed official video metadata and description",
+                "evidence": "Published 22 May 2023; public launch, first shipment unknown."
+              },
+              {
+                "url": "https://www.valeton.net/download/121/gp-200jr/22452/gp-200jr_online-manual_en_firmware-v1-8-0-pdf.pdf",
+                "title": "Manufacturer GP-200JR firmware 1.8.0 manual",
+                "access": "retained prior original manual read and panel inspection",
+                "evidence": "Exact-JR pitch polyphony distinctions; 255/99/156 storage, eleven modules and DSP limits; copied LT wording retained."
+              },
+              {
+                "url": "https://manuals.plus/m/7898605c67b93c388ac95c61a2362863c1d324fd63b2fdfb7d4c78851af0f149",
+                "title": "Manufacturer GP-200JR firmware 1.5.0 manual reproduction",
+                "access": "retained original manual-body read; host title 1.4.0 conflicts with body 1.5.0",
+                "evidence": "Printed24 OCTA polyphonic; separate Pitch/P-Bend parameters, no numeric endpoints supplied."
+              },
+              {
+                "url": "https://www.valeton.net/product/gp-2oojr/",
+                "title": "Valeton GP-200JR official product",
+                "access": "web page read",
+                "evidence": "255 patches/99 factory, eleven movable modules and three footswitches; stray VPS-6 prose and balanced/unbalanced output wording conflict retained."
+              }
+            ],
+            "duration": null,
+            "audit_format": "firmware-pitch-v1"
+          }
+        ],
+        "firmware_checked_date": "2027-01-01",
+        "pitch_checked_date": "2026-11-22",
+        "notes": [
+          "Firmware rechecked on 2027-01-01. The pitch evidence retains its 2026-11-22 review date and original revision limits."
+        ]
       },
       "Valeton::GP-200LT": {
         "model_key": "Valeton::GP-200LT",
@@ -218666,8 +218889,8 @@
     "next_models": [],
     "status": "all_models_checked_with_explicit_gaps",
     "completed_model_count": 403,
-    "last_model": "Valeton::GP-200",
-    "last_commit_parent": "fc04847f0f857494e1bc77d32fa7f0880e277551",
+    "last_model": "Valeton::GP-200JR",
+    "last_commit_parent": "9887ae41684de7ac1528a253a61dcaa723039081",
     "format_version": "firmware-pitch-v1",
     "pitch_next_models": [],
     "pitch_completed_model_count": 403,
@@ -232782,15 +233005,22 @@
         "sources": [
           "https://www.valeton.net/product/gp-200/",
           "https://www.valeton.net/firmware/#130-131-wpfd-gp-200-gp-200r-gp-200x",
-          "https://guitarload.com.br/noticia/valeton-gp-200-nam-a2-lite-nativo-atualizacao/"
+          "https://guitarload.com.br/noticia/valeton-gp-200-nam-a2-lite-nativo-atualizacao/",
+          "https://www.valeton.net/firmware/#130-133-wpfd-gp-200jr-firmware"
         ],
-        "notes": "Desktop 1.9.0 for [GP-200/R/X 1.9.3](https://www.valeton.net/firmware/#130-131-wpfd-gp-200-gp-200r-gp-200x).",
+        "notes": "Desktop 1.9.0 for [GP-200/R/X 1.9.3](https://www.valeton.net/firmware/#130-131-wpfd-gp-200-gp-200r-gp-200x), [JR 1.9.1](https://www.valeton.net/firmware/#130-133-wpfd-gp-200jr-firmware).",
         "firmware_pairs": {
           "GP-200": {
             "device": "1.9.3",
             "editor": "1.9.0",
             "checked": "2027-01-01",
             "source": "https://www.valeton.net/firmware/#130-131-wpfd-gp-200-gp-200r-gp-200x"
+          },
+          "GP-200JR": {
+            "device": "1.9.1",
+            "editor": "1.9.0",
+            "checked": "2027-01-01",
+            "source": "https://www.valeton.net/firmware/#130-133-wpfd-gp-200jr-firmware"
           }
         }
       },
