@@ -3513,18 +3513,24 @@ Historical2026-10-15 source wording. Current firmware-qualified findings retain 
 | Field | Sourced finding |
 |---|---|
 | Firmware / first hardware release | 2025-01-16 (manufacturer overview index proxy). Official MOOER overview indexed 2025-01-16. Public launch proxy; first retail shipment unresolved. Index page creation in April is separate. [launch 1](https://www.effectsdatabase.com/model/mooer/gs1000) [launch 2](https://www.youtube.com/watch?v=xWFxq2uiq1k) |
-| Firmware / latest verification | 1.3.0 — Located; latest status unverified. English exact-model firmware changelog dates GS1000 1.3.0 and adds native NAM A2 Lite loading; A1 requires conversion. Chinese page lists the matching package/date. Payload not independently inspected. Uniform September upload times and Cloud/USB-driver versions are separate. Earlier 1.2.7 dates conflict: English July 14 versus Chinese June 20, 2026; latest 1.3.0 date agrees. [firmware 1](https://www.mooeraudio.com/Downloads_xq/7.html) [firmware 2](https://cn.mooeraudio.com/Downloads_xq/5.html) |
+| Firmware / latest verification | 1.3.0 — Located; latest status unverified. Both GS1000 firmware histories list the Studio 1.3.0 update dated July 28, 2026. The device payload was not independently checked. Cloud 2.0.0 is a mobile release dated December 21, and the December 23 listing timestamps do not establish a newer firmware version. The July 14 versus June 20 discrepancy concerns the older 1.2.7 release. [firmware 1](https://www.mooeraudio.com/Downloads_xq/7.html) [firmware 2](https://cn.mooeraudio.com/Downloads_xq/5.html) |
 | Firmware / release date | 2026-07-28 (day precision) |
 | Firmware / release-to-update duration | 1.53 years; observed release span, not continuous support or promised future updates. |
-| Firmware / audit date | 2026-11-22; [firmware recap](../FIRMWARE-UPDATES.md). |
+| Firmware / audit date | 2027-01-01; [firmware recap](../FIRMWARE-UPDATES.md). |
 | Pitch / note handling | Documented polyphonic. Manual explicitly identifies Poly Shift as poly pitch shifting, ±1 octave; also Detune, Octave and Harmony. Poly classification applies to Poly Shift. Chinese 1.2.5 firmware notes fix transition noise and stepped pitch-pedal response; effectiveness not hardware-tested. [pitch 1](https://device.report/m/20328f54c51d8337935d5fb4a2ad9307be9c4b2c8e9326dd00493c888879eac6) [pitch 2](https://cn.mooeraudio.com/Downloads_xq/5.html) |
 | Pitch / preset recall | 200 slots. SAVE stores the chain, on/off states, parameters, I/O and expression settings. Sub-Patch grouping documented; exact held-pedal recall untested. |
 | Pitch / DSP resources | Fourteen chain positions allow repeated modules within DSP limits. Module presence reserves DSP regardless of bypass or settings; unavailable additions gray out. Total meter updates lag; near 100% risks transient clipping. No isolated Poly Shift percentage located. |
 | Pitch / qualifications | Joint manufacturer GS1000/GS1000 Li manual body read on mirror. No hardware quality, latency or DSP measurements. |
 | Pitch / comparison | [Polyphony, presets and DSP recap](../PITCH-SHIFTING.md). |
 
+Firmware rechecked on 2027-01-01. The pitch evidence retains its 2026-11-22 review date and original revision limits.
+
+Earlier firmware evidence as of 2026-11-22 · English exact-model firmware changelog dates GS1000 1.3.0 and adds native NAM A2 Lite loading; A1 requires conversion. Chinese page lists the matching package/date. Payload not independently inspected. Uniform September upload times and Cloud/USB-driver versions are separate. Earlier 1.2.7 dates conflict: English July 14 versus Chinese June 20, 2026; latest 1.3.0 date agrees.
+
 Sources checked:
 
+- [GS1000 firmware and application downloads](https://www.mooeraudio.com/Downloads_xq/7.html) — MOOER Studio 1.3.0 adds native NAM A2 Lite and requires conversion for A1. The English page lists macOS 10.13+ and Windows 10+. Mobile Cloud 2.0.0 adds AI Preset 3.0. (checked 2027-01-01).
+- [GS1000 regional firmware and app records](https://cn.mooeraudio.com/Downloads_xq/5.html) — Same firmware package and date, Windows 10+, but macOS 12.0+. December Cloud update listed separately. (checked 2027-01-01).
 - [GS1000 official-video publication index](https://www.effectsdatabase.com/model/mooer/gs1000) — Official overview indexed 2025-01-16; page creation is later. (Exact-model index read).
 - [MOOER GS1000 Official Overview Video](https://www.youtube.com/watch?v=xWFxq2uiq1k) — Exact overview linked from dated index. (Official-channel indexed identity and description read).
 - [GS1000 English firmware downloads and notes](https://www.mooeraudio.com/Downloads_xq/7.html) — Device 1.3.0 dated 2026-07-28; native A2 Lite, converted A1. (Manufacturer exact-model changelog read).
@@ -3608,11 +3614,11 @@ The specification says 350 models while the feature prose says more than 350; th
 | User IR |**50 slots**, third-party WAV, 44.1kHz24bit, up to2048points in original specs. Broader source-rate/bit-depth conversion and simultaneous IR ceiling unknown |
 | Proprietary samples |**120 MNRS positions**, 30 each for drive/preamp/full amp/cabinet. Onboard capture, desktop/cloud exchange; .GNR fordrive/preamp/fullamp and.GIR forcabinet. These are separate from 50 third-party IR slots |
 | NAM |v1.3.0 dated 2026-07-28: **native A2 Lite**, **A1 converted**; AMP module only. Do not expand Lite to all A2 architectures. Pedal/head samples recommended in PREAMP SAMPLE, amp+cab in ENTIRE SAMPLE. Concurrency, fidelity and architecture-size restrictions unknown |
-| Desktop editor |**MOOER Studio Windows 10+ and macOS 10.13+** in current exact-model download page; original manual says macOS 10.11+, retained as dated conflict. Full parameter/chain editing, preset management, IR/GNR/GIR transfer, backup, loop audio import/export and firmware updates |
-| Mobile software |Original MOOER Cloud supports iOS 11+/Android 5.0+ over Bluetooth for preset/sample upload/download; these are historical app requirements, not confirmed current minima. Do not equate cloud exchange with a full mobile parameter editor |
+| Desktop editor |**MOOER Studio Windows 10+ and macOS 10.13+** on the English page. The Chinese page gives macOS 12.0+ and Windows 10+. The earlier manual specifies macOS 10.11+. Full parameter/chain editing, preset management, IR/GNR/GIR transfer, backup, loop audio import/export and firmware updates |
+| Mobile software |Original MOOER Cloud supports iOS 11+/Android 5.0+ over Bluetooth for preset/sample upload/download; these are historical app requirements, not confirmed current minima. Cloud 2.0.0 (2026-12-21) adds AI Preset 3.0. Full mobile parameter editing remains unverified |
 | Drivers / USB audio |Separate Windows ASIO driver; original Mac audio plug-and-play. **2in/2out, 24bit44.1–192kHz USB**, wet/dry channel selection, hardware/software monitor mix and reamp.192kHz USB support is separate from44.1kHz internal ADC and IR specs |
 
-[Original manual][GS-M], [current GS1000 firmware/editor page][GS-F] and [Chinese regional version notes][GS-C]. No editor, firmware, driver or dependency was installed. The global and Chinese v1.2.7 dates differ (July 14 versus June 20); v1.3.0 native/converted distinction agrees. Current page container September 1 is not the firmware's July 28 release date.
+[Original manual][GS-M], [current GS1000 firmware/editor page][GS-F] and [Chinese regional version notes][GS-C]. No editor, firmware, driver or dependency was installed. The global and Chinese v1.2.7 dates differ (July 14 versus June 20); v1.3.0 native/converted distinction agrees. The earlier September 1 and newer December 23 listing timestamps are separate from the July 28 update.
 
 ### GS1000 — complete connections
 

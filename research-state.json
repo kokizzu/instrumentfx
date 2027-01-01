@@ -95635,7 +95635,7 @@
     "scope": "Explicit uncertainty signals in selected comparison field labels and values only; omissions, stale historical caveats and semantic conflicts need human review. Zero flags never means fully verified.",
     "model_count": 403,
     "models_with_signals": 403,
-    "flagged_field_count": 5618,
+    "flagged_field_count": 5620,
     "models": {
       "Alesis::MIDIverb 4": {
         "link": "brand/ALESIS.md#midiverb-4",
@@ -117865,10 +117865,10 @@
             ]
           },
           {
-            "field": "Desktop editor",
+            "field": "Mobile software",
             "source": "brand/MOOER.md",
             "signals": [
-              "conflict"
+              "unverified"
             ]
           },
           {
@@ -117921,18 +117921,32 @@
             ]
           },
           {
-            "field": "IDR qualified observations",
+            "field": "IDR observations and qualifications",
             "source": "brand/MOOER.md",
             "signals": [
               "unverified"
             ]
           },
           {
-            "field": "IDR qualified observations",
+            "field": "IDR observations and qualifications",
             "source": "brand/MOOER.md",
             "signals": [
               "unknown",
               "unresolved"
+            ]
+          },
+          {
+            "field": "Firmware / first hardware release",
+            "source": "brand/MOOER.md",
+            "signals": [
+              "unresolved"
+            ]
+          },
+          {
+            "field": "Firmware / latest verification",
+            "source": "brand/MOOER.md",
+            "signals": [
+              "unverified"
             ]
           }
         ]
@@ -199842,7 +199856,7 @@
       },
       "MOOER::GS1000": {
         "model_key": "MOOER::GS1000",
-        "checked_date": "2026-11-22",
+        "checked_date": "2027-01-01",
         "first_release": {
           "date": "2025-01-16",
           "precision": "day",
@@ -199862,7 +199876,7 @@
             "https://www.mooeraudio.com/Downloads_xq/7.html",
             "https://cn.mooeraudio.com/Downloads_xq/5.html"
           ],
-          "note": "English exact-model firmware changelog dates GS1000 1.3.0 and adds native NAM A2 Lite loading; A1 requires conversion. Chinese page lists the matching package/date. Payload not independently inspected. Uniform September upload times and Cloud/USB-driver versions are separate. Earlier 1.2.7 dates conflict: English July 14 versus Chinese June 20, 2026; latest 1.3.0 date agrees."
+          "note": "Both GS1000 firmware histories list the Studio 1.3.0 update dated July 28, 2026. The device payload was not independently checked. Cloud 2.0.0 is a mobile release dated December 21, and the December 23 listing timestamps do not establish a newer firmware version. The July 14 versus June 20 discrepancy concerns the older 1.2.7 release."
         },
         "pitch": {
           "status": "documented_polyphonic",
@@ -199879,6 +199893,18 @@
           ]
         },
         "sources": [
+          {
+            "url": "https://www.mooeraudio.com/Downloads_xq/7.html",
+            "title": "GS1000 firmware and application downloads",
+            "access": "checked 2027-01-01",
+            "evidence": "MOOER Studio 1.3.0 adds native NAM A2 Lite and requires conversion for A1. The English page lists macOS 10.13+ and Windows 10+. Mobile Cloud 2.0.0 adds AI Preset 3.0."
+          },
+          {
+            "url": "https://cn.mooeraudio.com/Downloads_xq/5.html",
+            "title": "GS1000 regional firmware and app records",
+            "access": "checked 2027-01-01",
+            "evidence": "Same firmware package and date, Windows 10+, but macOS 12.0+. December Cloud update listed separately."
+          },
           {
             "url": "https://www.effectsdatabase.com/model/mooer/gs1000",
             "title": "GS1000 official-video publication index",
@@ -199915,7 +199941,92 @@
           "maximum_days": 558,
           "label": "1.53 years"
         },
-        "audit_format": "firmware-pitch-v1"
+        "audit_format": "firmware-pitch-v1",
+        "prior_audits": [
+          {
+            "model_key": "MOOER::GS1000",
+            "checked_date": "2026-11-22",
+            "first_release": {
+              "date": "2025-01-16",
+              "precision": "day",
+              "kind": "manufacturer_overview_index_proxy",
+              "source_urls": [
+                "https://www.effectsdatabase.com/model/mooer/gs1000",
+                "https://www.youtube.com/watch?v=xWFxq2uiq1k"
+              ],
+              "note": "Official MOOER overview indexed 2025-01-16. Public launch proxy; first retail shipment unresolved. Index page creation in April is separate."
+            },
+            "firmware": {
+              "version": "1.3.0",
+              "date": "2026-07-28",
+              "precision": "day",
+              "status": "latest_located",
+              "source_urls": [
+                "https://www.mooeraudio.com/Downloads_xq/7.html",
+                "https://cn.mooeraudio.com/Downloads_xq/5.html"
+              ],
+              "note": "English exact-model firmware changelog dates GS1000 1.3.0 and adds native NAM A2 Lite loading; A1 requires conversion. Chinese page lists the matching package/date. Payload not independently inspected. Uniform September upload times and Cloud/USB-driver versions are separate. Earlier 1.2.7 dates conflict: English July 14 versus Chinese June 20, 2026; latest 1.3.0 date agrees."
+            },
+            "pitch": {
+              "status": "documented_polyphonic",
+              "algorithms": "Manual explicitly identifies Poly Shift as poly pitch shifting, ±1 octave; also Detune, Octave and Harmony. Poly classification applies to Poly Shift. Chinese 1.2.5 firmware notes fix transition noise and stepped pitch-pedal response; effectiveness not hardware-tested.",
+              "preset": "200 slots. SAVE stores the chain, on/off states, parameters, I/O and expression settings. Sub-Patch grouping documented; exact held-pedal recall untested.",
+              "dsp": "Fourteen chain positions allow repeated modules within DSP limits. Module presence reserves DSP regardless of bypass or settings; unavailable additions gray out. Total meter updates lag; near 100% risks transient clipping. No isolated Poly Shift percentage located.",
+              "source_urls": [
+                "https://device.report/m/20328f54c51d8337935d5fb4a2ad9307be9c4b2c8e9326dd00493c888879eac6",
+                "https://cn.mooeraudio.com/Downloads_xq/5.html"
+              ],
+              "measurements": [],
+              "notes": [
+                "Joint manufacturer GS1000/GS1000 Li manual body read on mirror. No hardware quality, latency or DSP measurements."
+              ]
+            },
+            "sources": [
+              {
+                "url": "https://www.effectsdatabase.com/model/mooer/gs1000",
+                "title": "GS1000 official-video publication index",
+                "access": "Exact-model index read",
+                "evidence": "Official overview indexed 2025-01-16; page creation is later."
+              },
+              {
+                "url": "https://www.youtube.com/watch?v=xWFxq2uiq1k",
+                "title": "MOOER GS1000 Official Overview Video",
+                "access": "Official-channel indexed identity and description read",
+                "evidence": "Exact overview linked from dated index."
+              },
+              {
+                "url": "https://www.mooeraudio.com/Downloads_xq/7.html",
+                "title": "GS1000 English firmware downloads and notes",
+                "access": "Manufacturer exact-model changelog read",
+                "evidence": "Device 1.3.0 dated 2026-07-28; native A2 Lite, converted A1."
+              },
+              {
+                "url": "https://cn.mooeraudio.com/Downloads_xq/5.html",
+                "title": "GS1000 Chinese firmware downloads and notes",
+                "access": "Manufacturer exact-model page read",
+                "evidence": "1.3.0 date agrees; 1.2.5 device section includes Poly Shift fixes; 1.2.7 date differs."
+              },
+              {
+                "url": "https://device.report/m/20328f54c51d8337935d5fb4a2ad9307be9c4b2c8e9326dd00493c888879eac6",
+                "title": "GS1000/GS1000 Li Owner’s Manual",
+                "access": "Manufacturer-authored extracted body read on mirror",
+                "evidence": "Poly Shift range; 200 slots; SAVE; 14 positions; DSP reservation and Sub-Patch."
+              }
+            ],
+            "duration": {
+              "minimum_days": 558,
+              "maximum_days": 558,
+              "label": "1.53 years"
+            },
+            "audit_format": "firmware-pitch-v1"
+          }
+        ],
+        "pitch_checked_date": "2026-11-22",
+        "firmware_checked_date": "2027-01-01",
+        "notes": [
+          "Firmware rechecked on 2027-01-01. The pitch evidence retains its 2026-11-22 review date and original revision limits.",
+          "Earlier firmware evidence as of 2026-11-22 · English exact-model firmware changelog dates GS1000 1.3.0 and adds native NAM A2 Lite loading; A1 requires conversion. Chinese page lists the matching package/date. Payload not independently inspected. Uniform September upload times and Cloud/USB-driver versions are separate. Earlier 1.2.7 dates conflict: English July 14 versus Chinese June 20, 2026; latest 1.3.0 date agrees."
+        ]
       },
       "MOOER::GS1000 Li": {
         "model_key": "MOOER::GS1000 Li",
@@ -222886,8 +222997,8 @@
     "next_models": [],
     "status": "all_models_checked_with_explicit_gaps",
     "completed_model_count": 403,
-    "last_model": "MOOER::GE1000 Li",
-    "last_commit_parent": "35f1db7eb2a1defb7c8684978dcd0ee3e854f111",
+    "last_model": "MOOER::GS1000",
+    "last_commit_parent": "6b6cc9956afd8d01fce87fb30aa642fb3fd3a588",
     "format_version": "firmware-pitch-v1",
     "pitch_next_models": [],
     "pitch_completed_model_count": 403,
@@ -236556,9 +236667,10 @@
           "Mac"
         ],
         "sources": [
-          "https://www.mooeraudio.com/Downloads_xq/7.html"
+          "https://www.mooeraudio.com/Downloads_xq/7.html",
+          "https://cn.mooeraudio.com/Downloads_xq/5.html"
         ],
-        "notes": ""
+        "notes": "GS1000 Studio 1.3.0 requires Windows 10+. The [English](https://www.mooeraudio.com/Downloads_xq/7.html) and [Chinese](https://cn.mooeraudio.com/Downloads_xq/5.html) pages list macOS 10.13+ and 12.0+ respectively."
       },
       {
         "tier": "Official",
