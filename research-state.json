@@ -95633,7 +95633,7 @@
     "scope": "Explicit uncertainty signals in selected comparison field labels and values only; omissions, stale historical caveats and semantic conflicts need human review. Zero flags never means fully verified.",
     "model_count": 403,
     "models_with_signals": 403,
-    "flagged_field_count": 5530,
+    "flagged_field_count": 5539,
     "models": {
       "Alesis::MIDIverb 4": {
         "link": "brand/ALESIS.md#midiverb-4",
@@ -115777,13 +115777,6 @@
         "link": "brand/MOOER.md#ge100-pro-li",
         "flagged_fields": [
           {
-            "field": "Expression / controls",
-            "source": "brand/MOOER.md",
-            "signals": [
-              "question_mark"
-            ]
-          },
-          {
             "field": "Display",
             "source": "brand/MOOER.md",
             "signals": [
@@ -115822,7 +115815,7 @@
             "field": "IR loading",
             "source": "brand/MOOER.md",
             "signals": [
-              "question_mark"
+              "unverified"
             ]
           },
           {
@@ -115869,6 +115862,76 @@
           },
           {
             "field": "Dimensions / weight",
+            "source": "brand/MOOER.md",
+            "signals": [
+              "unverified"
+            ]
+          },
+          {
+            "field": "Categories / historical appendix",
+            "source": "brand/MOOER.md",
+            "signals": [
+              "unverified"
+            ]
+          },
+          {
+            "field": "Synth / pitch and special",
+            "source": "brand/MOOER.md",
+            "signals": [
+              "unverified"
+            ]
+          },
+          {
+            "field": "IDR / separate exact Shopee cache",
+            "source": "brand/MOOER.md",
+            "signals": [
+              "unverified"
+            ]
+          },
+          {
+            "field": "Practice / conditional trails",
+            "source": "brand/MOOER.md",
+            "signals": [
+              "unverified"
+            ]
+          },
+          {
+            "field": "Firmware / first hardware release",
+            "source": "brand/MOOER.md",
+            "signals": [
+              "unresolved"
+            ]
+          },
+          {
+            "field": "Firmware / latest verification",
+            "source": "brand/MOOER.md",
+            "signals": [
+              "unverified"
+            ]
+          },
+          {
+            "field": "Firmware / release date",
+            "source": "brand/MOOER.md",
+            "signals": [
+              "unknown"
+            ]
+          },
+          {
+            "field": "Pitch / note handling",
+            "source": "brand/MOOER.md",
+            "signals": [
+              "unverified"
+            ]
+          },
+          {
+            "field": "Pitch / preset recall",
+            "source": "brand/MOOER.md",
+            "signals": [
+              "unverified"
+            ]
+          },
+          {
+            "field": "Pitch / DSP resources",
             "source": "brand/MOOER.md",
             "signals": [
               "unverified"
@@ -199668,7 +199731,7 @@
       },
       "MOOER::GE100 Pro Li": {
         "model_key": "MOOER::GE100 Pro Li",
-        "checked_date": "2026-11-22",
+        "checked_date": "2027-01-01",
         "first_release": {
           "date": "2026-05-26",
           "precision": "day",
@@ -199687,11 +199750,11 @@
           "precision": "unknown",
           "status": "unverified",
           "source_urls": [
+            "https://www.mooeraudio.com/news/32.html",
             "https://www.mooeraudio.com/Downloads_xq/12.html",
-            "https://cn.mooeraudio.com/Downloads_xq/10.html",
-            "https://cdn.rockboard.de/nos/data/erp/Artikell_PDF/Manual_PDF/Mooer/EN/ME_GE_100_Pro___Pro_Li_Manual_EN.pdf"
+            "https://cn.mooeraudio.com/Downloads_xq/10.html"
           ],
-          "note": "Current support package MS_For_GE100_Pro 1.3.3 is associated with 2026-08-20, but current support page names GE100 Pro, not explicitly Li. Exact Li device payload/version/date remain unverified. Joint manual documents firmware updates, not current package interchangeability. English expression-off default-return differs in emphasis from Chinese sensitivity/smoothing note; Chinese specifies NAM A2 conversion. These are package/family leads. Cloud 1.7.0 stem transposition and September upload timestamps are separate; no first-release span calculated."
+          "note": "The current GE100 Pro package is 2.0.0. Its update guide mentions rechargeable units but does not name the GE100 Pro Li. The Li firmware version, date and compatibility with the Pro package remain unverified. The earlier shared manual documents the update process only."
         },
         "pitch": {
           "status": "pitch_present_polyphony_unverified",
@@ -199708,6 +199771,24 @@
           ]
         },
         "sources": [
+          {
+            "url": "https://www.mooeraudio.com/news/32.html",
+            "title": "MOOER GE100 Pro 2.0.0 installation guide",
+            "access": "checked 2027-01-01",
+            "evidence": "The rechargeable-unit battery instruction does not explicitly identify a Li build."
+          },
+          {
+            "url": "https://www.mooeraudio.com/Downloads_xq/12.html",
+            "title": "MOOER GE100 Pro English package list",
+            "access": "checked 2027-01-01",
+            "evidence": "The December update lists the Pro without a separate Li designation."
+          },
+          {
+            "url": "https://cn.mooeraudio.com/Downloads_xq/10.html",
+            "title": "MOOER GE100 Pro Chinese package list",
+            "access": "checked 2027-01-01",
+            "evidence": "The 2.0.0 heading names GE100 Pro. No explicit Li version was located."
+          },
           {
             "url": "https://www.mooeraudio.com/products/244.html",
             "title": "GE100 Pro/Pro Li manufacturer product",
@@ -199827,7 +199908,101 @@
             ],
             "duration": null,
             "audit_format": "firmware-pitch-v1"
+          },
+          {
+            "model_key": "MOOER::GE100 Pro Li",
+            "checked_date": "2026-11-22",
+            "first_release": {
+              "date": "2026-05-26",
+              "precision": "day",
+              "kind": "dated regional distributor availability-report proxy; first worldwide Li shipment unresolved",
+              "source_urls": [
+                "https://www.mooeraudio.com/products/244.html",
+                "https://www.effectsdatabase.com/model/mooer/ge100/pro",
+                "https://www.adagiodistribucion.es/ge100pro/",
+                "https://www.w-distribution.de/en/news/2026-05-13/Mooer-GE100-Pro"
+              ],
+              "note": "Adagio’s May26,2026 announcement explicitly names GE100 PRO Li and describes the range as available in standard and rechargeable versions. This is a regional distributor availability-report proxy, not exact first worldwide shipment. Warwick’s May13 news URL/index is an earlier Li lead but its opened page returned no readable body; it is not accepted as a verified first sale. Later June overview/reviews and standard GE100 Pro presentation dates are not transferred to Li. Latest exact Li firmware remains unresolved, so no duration calculated."
+            },
+            "firmware": {
+              "version": null,
+              "date": null,
+              "precision": "unknown",
+              "status": "unverified",
+              "source_urls": [
+                "https://www.mooeraudio.com/Downloads_xq/12.html",
+                "https://cn.mooeraudio.com/Downloads_xq/10.html",
+                "https://cdn.rockboard.de/nos/data/erp/Artikell_PDF/Manual_PDF/Mooer/EN/ME_GE_100_Pro___Pro_Li_Manual_EN.pdf"
+              ],
+              "note": "Current support package MS_For_GE100_Pro 1.3.3 is associated with 2026-08-20, but current support page names GE100 Pro, not explicitly Li. Exact Li device payload/version/date remain unverified. Joint manual documents firmware updates, not current package interchangeability. English expression-off default-return differs in emphasis from Chinese sensitivity/smoothing note; Chinese specifies NAM A2 conversion. These are package/family leads. Cloud 1.7.0 stem transposition and September upload timestamps are separate; no first-release span calculated."
+            },
+            "pitch": {
+              "status": "pitch_present_polyphony_unverified",
+              "algorithms": "Shared manufacturer V02 manual printed pp75–76 lists MODULATION Pitch Shift, Detune and Octave. No explicit simultaneous-note/polyphonic classification, interval endpoints or fully wet control specification located.",
+              "preset": "150 editable slots; SAVE stores edited parameters to the chosen slot/name. Factory-filled subset and held-pedal recall unverified. Standard GE100 Pro user listening report is not an independent Li hardware test.",
+              "dsp": "Rendered V02 printed p18 distinguishes nine effect categories from ten available chain positions. Exact repeated-module/overload limits and isolated Pitch Shift DSP percentage remain unverified. Category count is not CPU usage.",
+              "source_urls": [
+                "https://cdn.rockboard.de/nos/data/erp/Artikell_PDF/Manual_PDF/Mooer/EN/ME_GE_100_Pro___Pro_Li_Manual_EN.pdf",
+                "https://www.mooeraudio.com/products/244.html"
+              ],
+              "measurements": [],
+              "notes": [
+                "Shared V02 PDF SHA256 83e40742d0f19002b94c7bd9c676f707445270926faecf655af53672b1d5fb5d; processing, SAVE and pitch pages visually inspected after garbled text extraction. No independent Li quality/latency/DSP measurement."
+              ]
+            },
+            "sources": [
+              {
+                "url": "https://www.mooeraudio.com/products/244.html",
+                "title": "GE100 Pro/Pro Li manufacturer product",
+                "access": "Manufacturer joint product/specification body read",
+                "evidence": "Explicit Li battery edition; 150 presets and separate power/mass."
+              },
+              {
+                "url": "https://www.effectsdatabase.com/model/mooer/ge100/pro",
+                "title": "GE100 Pro family video index",
+                "access": "Dated official and Li review rows read",
+                "evidence": "Earlier teasers and May/June Li reviews distinguished from September index publication; exact Li launch unresolved."
+              },
+              {
+                "url": "https://www.mooeraudio.com/Downloads_xq/12.html",
+                "title": "GE100 Pro English support downloads",
+                "access": "Manufacturer current package list and changelog read",
+                "evidence": "1.3.3 package associated August 20; exact Li payload compatibility not explicit."
+              },
+              {
+                "url": "https://cn.mooeraudio.com/Downloads_xq/10.html",
+                "title": "GE100 Pro Chinese support downloads",
+                "access": "Manufacturer current package list and changelog read",
+                "evidence": "1.3.3 August 20 package entry, expression changes and A2 conversion."
+              },
+              {
+                "url": "https://cdn.rockboard.de/nos/data/erp/Artikell_PDF/Manual_PDF/Mooer/EN/ME_GE_100_Pro___Pro_Li_Manual_EN.pdf",
+                "title": "GE100 Pro/Pro Li Owner’s Manual V02 September 9, 2026",
+                "access": "Original joint PDF retrieved; selected processing/SAVE/pitch pages rendered and visually read",
+                "evidence": "Nine categories, ten positions, SAVE and pitch inventory; text extraction garbled."
+              },
+              {
+                "url": "https://www.adagiodistribucion.es/ge100pro/",
+                "title": "Adagio GE100 PRO y GE100 PRO Li announcement",
+                "access": "Distributor-authored dated May26,2026 article read2026-11-22",
+                "evidence": "Explicit Li section and available-in-two-versions statement establish a regional availability-report proxy, not first worldwide shipment."
+              },
+              {
+                "url": "https://www.w-distribution.de/en/news/2026-05-13/Mooer-GE100-Pro",
+                "title": "Warwick GE100 Pro distributor news lead",
+                "access": "Indexed Li text found; opened page returned no readable lines2026-11-22",
+                "evidence": "May13 date appears in news URL and index names Li. Earlier announcement lead only; full body and first-sale assertion unverified."
+              }
+            ],
+            "duration": null,
+            "audit_format": "firmware-pitch-v1"
           }
+        ],
+        "pitch_checked_date": "2026-11-22",
+        "firmware_checked_date": "2027-01-01",
+        "notes": [
+          "Firmware rechecked on 2027-01-01. The pitch evidence retains its 2026-11-22 review date and original revision limits.",
+          "Earlier firmware evidence as of 2026-11-22 · Current support package MS_For_GE100_Pro 1.3.3 is associated with 2026-08-20, but current support page names GE100 Pro, not explicitly Li. Exact Li device payload/version/date remain unverified. Joint manual documents firmware updates, not current package interchangeability. English expression-off default-return differs in emphasis from Chinese sensitivity/smoothing note; Chinese specifies NAM A2 conversion. These are package/family leads. Cloud 1.7.0 stem transposition and September upload timestamps are separate; no first-release span calculated."
         ]
       },
       "MOOER::PE100": {
@@ -220313,8 +220488,8 @@
     "next_models": [],
     "status": "all_models_checked_with_explicit_gaps",
     "completed_model_count": 403,
-    "last_model": "MOOER::GE100 Pro",
-    "last_commit_parent": "f863141abfd0b3edf857680175f7b9f6572f5eb7",
+    "last_model": "MOOER::GE100 Pro Li",
+    "last_commit_parent": "ed29dc584c44bf94b204f0ee45c0a0439281fafd",
     "format_version": "firmware-pitch-v1",
     "pitch_next_models": [],
     "pitch_completed_model_count": 403,
