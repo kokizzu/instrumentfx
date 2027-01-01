@@ -1,5 +1,7 @@
 # Sonicake multi-effects
 
+[Custom firmware](../CUSTOM-FIRMWARE.md) for Pocket Master QME-10, Smart Box QME-20.
+
 [All guitar](../all-guitar.md) · [All bass](../all-bass.md) · [Category](../MULTI-EFFECTS.md) · [Repository](../README.md)
 
 **Eleven active partial profiles** are currently recorded. **Historical checkpoint (2026-10-15), six profiles:** five existing Matribox/Smart Box/Pocket Master records consolidated with their original **2026-10-14** evidence, plus **Sonic Wood newly researched2026-10-15**. All retain explicit verification gaps. The official [digital multi-effects collection](https://www.sonicake.com/collections/multi-effects) and separate [Sonicbar collection](https://www.sonicake.com/collections/multi-effects-pedal) cover different families; searching only one collection misses eligible products.

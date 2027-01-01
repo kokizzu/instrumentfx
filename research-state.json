@@ -229700,5 +229700,168 @@
     "hover": "GitHub strips CSS/JS; use expandable pictures and direct image links",
     "hover_source": "https://github.com/github/markup#github-markup",
     "last_model": "Kemper::PROFILER Rack MK2"
+  },
+  "custom_firmware": {
+    "path": "CUSTOM-FIRMWARE.md",
+    "checked": "2027-01-01",
+    "scope": "Selected third-party firmware and patches. Project documentation only. Stock specifications and hardware membership unchanged.",
+    "sources_by_model": {
+      "HeadRush::Gigboard": [
+        "https://github.com/lolgab/mods-for-legacy-headrush",
+        "https://github.com/iosumurillo/Gigboard_NAM_Source"
+      ],
+      "HeadRush::MX5": [
+        "https://github.com/lolgab/mods-for-legacy-headrush",
+        "https://github.com/SiulGalvan/Headrush-Forge-Patcher",
+        "https://github.com/japes98/mx5-flex"
+      ],
+      "HeadRush::Pedalboard": [
+        "https://github.com/lolgab/mods-for-legacy-headrush",
+        "https://github.com/SiulGalvan/Headrush-Forge-Patcher"
+      ],
+      "Hotone::Ampero II Stomp MP-300": [
+        "https://dubshift.dev/patch",
+        "https://dubshift.dev/stomp"
+      ],
+      "Hotone::Ampero Mini MP-50": [
+        "https://dubshift.dev/patch",
+        "https://dubshift.dev/groovebox"
+      ],
+      "IK Multimedia::TONEX ONE": [
+        "https://github.com/askitcommv-bit/openrig-tonex-one",
+        "https://github.com/johnborillo/tonex-one-cfw"
+      ],
+      "IK Multimedia::TONEX Pedal": [
+        "https://github.com/askitcommv-bit/openrig-tonex-one"
+      ],
+      "Line 6::Helix Floor": [
+        "https://github.com/Suddl3/hx-unbound-floor"
+      ],
+      "Line 6::Helix LT": [
+        "https://github.com/andreidevs/helix-lt-nam"
+      ],
+      "Line 6::HX Effects": [
+        "https://github.com/scottlynn73/hx-effects-nam-lite",
+        "https://github.com/nocaseguy/hx-stomp-nam-lite"
+      ],
+      "Line 6::HX Stomp": [
+        "https://github.com/wisemandenny/hxtra",
+        "https://github.com/nocaseguy/hx-stomp-nam-lite"
+      ],
+      "Line 6::HX Stomp XL": [
+        "https://github.com/FredBend/stomp-dxl",
+        "https://github.com/nocaseguy/hx-stomp-nam-lite"
+      ],
+      "Line 6::POD Go": [
+        "https://github.com/tavishrox/pod-go-nam-lite"
+      ],
+      "Line 6::POD Go Wireless": [
+        "https://github.com/tavishrox/pod-go-nam-lite"
+      ],
+      "M-VAVE::ANN Blackbox": [
+        "https://github.com/manuaguirre9/ultrarig",
+        "https://github.com/alexknip-volgastimme/compute-blackbox",
+        "https://github.com/daverage/yafx",
+        "https://github.com/JPMViana/juicebox-nam-player",
+        "https://github.com/isod89/openpocket"
+      ],
+      "M-VAVE::CUBE BABY AC": [
+        "https://ultrarig.app/cube"
+      ],
+      "M-VAVE::CUBE BABY BASS": [
+        "https://ultrarig.app/cube"
+      ],
+      "M-VAVE::CUBE BABY electric": [
+        "https://ultrarig.app/cube"
+      ],
+      "M-VAVE::Pocket Amp": [
+        "https://github.com/hugelton/Pendel"
+      ],
+      "M-VAVE::TANK MINI": [
+        "https://github.com/danmigdev/hyperrig",
+        "https://github.com/manuaguirre9/ultrarig"
+      ],
+      "M-VAVE::TANK-B": [
+        "https://github.com/manuaguirre9/ultrarig"
+      ],
+      "M-VAVE::TANK-G": [
+        "https://github.com/manuaguirre9/ultrarig",
+        "https://github.com/daneguitarist/ghr-ambient-tank-g"
+      ],
+      "MOOER::Prime M2": [
+        "https://github.com/andymann/mooer-prime-m2-custom-firmware"
+      ],
+      "NUX::MG-30": [
+        "https://github.com/P13r00/scissors"
+      ],
+      "NUX::Mighty Plug MP-2": [
+        "https://github.com/tuntorius/nux-ir-patcher"
+      ],
+      "Sonicake::Pocket Master QME-10": [
+        "https://pocketmaster-cfw.guitar-training-generator.com/",
+        "https://github.com/ricardojlrufino/vfx-firmware/releases/tag/PocketMaster_CFW1.5.1_vfx_v0.1.0-alpha1",
+        "https://github.com/ksdev28/Pocket-Master-CFW--KS-Mod--CustomFirmware",
+        "https://github.com/0TheRain0/pmaudio",
+        "https://github.com/TateKim/pocket-master-custom-firmware",
+        "https://github.com/hitriy/pm-patch",
+        "https://github.com/2ononen/Pleroma"
+      ],
+      "Sonicake::Smart Box QME-20": [
+        "https://smartbox-cfw.guitar-training-generator.com/"
+      ],
+      "Valeton::GP-5": [
+        "https://github.com/freelender/frost-gp5",
+        "https://github.com/OpenGP5/NAM-Loader",
+        "https://github.com/OpenGP5/Dreamcatcher",
+        "https://stratumaudio.github.io/zenith-gp5.html"
+      ],
+      "Valeton::GP-50": [
+        "https://github.com/kosmo-sys/valeton-english-patch"
+      ],
+      "Valeton::GP-100": [
+        "https://github.com/JonSnow1337/gp100-mods"
+      ],
+      "Valeton::GP-150": [
+        "https://github.com/GalangKangin/OpenGP150",
+        "https://simonas.uk/valeton",
+        "https://github.com/ricardojlrufino/vfx-firmware/releases/tag/v0.1.0-alpha.2"
+      ],
+      "Valeton::GP-180": [
+        "https://simonas.uk/valeton",
+        "https://github.com/ricardojlrufino/vfx-firmware/releases/tag/v0.1.0-alpha.2"
+      ],
+      "Valeton::GP-200": [
+        "https://github.com/Goaltoday/GP-200-FIRMWARE-MODS",
+        "https://github.com/tntexplosivesltd/gp200-patcher",
+        "https://github.com/GrooveGurus/gp-snap",
+        "https://github.com/dkzT/gp200-tap-tempo-global",
+        "https://github.com/macdonald-davidg/AnalogRefactored"
+      ],
+      "Valeton::GP-200LT": [
+        "https://github.com/tntexplosivesltd/gp200-patcher",
+        "https://github.com/GrooveGurus/gp-snap"
+      ],
+      "Zoom::B1on": [
+        "https://github.com/Barsik-Barbosik/Zoom-Firmware-Editor"
+      ],
+      "Zoom::B1Xon": [
+        "https://github.com/Barsik-Barbosik/Zoom-Firmware-Editor"
+      ],
+      "Zoom::G1on": [
+        "https://github.com/Barsik-Barbosik/Zoom-Firmware-Editor"
+      ],
+      "Zoom::G1Xon": [
+        "https://github.com/Barsik-Barbosik/Zoom-Firmware-Editor"
+      ],
+      "Zoom::MS-50G": [
+        "https://github.com/matujuice/zoom-ms-midistomp"
+      ],
+      "Zoom::MS-60B": [
+        "https://github.com/matujuice/zoom-ms-midistomp"
+      ],
+      "Zoom::MS-70CDR": [
+        "https://github.com/matujuice/zoom-ms-midistomp"
+      ]
+    }
   }
 }

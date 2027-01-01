@@ -1,5 +1,7 @@
 # HeadRush multi-effects
 
+[Custom firmware](../CUSTOM-FIRMWARE.md) for Gigboard, MX5, Pedalboard.
+
 <!-- brand-index begins -->
 **Model and section index — A–Z, natural numeric order**
 

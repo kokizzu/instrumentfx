@@ -1,5 +1,7 @@
 # ZOOM multi-effects
 
+[Custom firmware](../CUSTOM-FIRMWARE.md) for B1on, B1Xon, G1on, G1Xon, MS-50G, MS-60B, MS-70CDR.
+
 Canonical root-level brand document. New research is added here, not to dated findings or progress-part Markdown files. **Checked 2026-10-15.** Existing ZOOM records in the legacy comparison pages still require a complete, lossless merge; the G11 entry below is new and does not certify that the brand migration is finished. Never create GitHub Actions workflows for this research.
 
 <!-- brand-index begins -->

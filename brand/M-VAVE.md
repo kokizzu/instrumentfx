@@ -1,5 +1,7 @@
 # M-VAVE multi-effects
 
+[Custom firmware](../CUSTOM-FIRMWARE.md) for ANN Blackbox, CUBE BABY AC, CUBE BABY BASS, CUBE BABY electric, Pocket Amp, TANK MINI, TANK-B, TANK-G.
+
 [All guitar](../all-guitar.md) · [All bass](../all-bass.md) · [Category](../MULTI-EFFECTS.md) · [Repository](../README.md)
 
 **Twelve existing active profiles consolidated; no duplicate model added.** M-VAVE/CUVAVE's [catalogue](https://www.cuvave.com/products) and [alternate official catalogue](https://www.m-vave.com/products) distinguish TANK, MK, Pocket Amp, MINI-X and three Cube Baby variants. CUVAVE H8 is a separately inventoried processor, not a thirteenth M-VAVE record inferred from branding. The owner's older2025 BlackBox revision is not automatically this ANN Blackbox. Controllers such as Chocolate, expression pedals and standalone utility products are not added as audio multi-effects.

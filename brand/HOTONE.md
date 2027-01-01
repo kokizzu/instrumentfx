@@ -1,5 +1,7 @@
 # Hotone multi-effects
 
+[Custom firmware](../CUSTOM-FIRMWARE.md) for Ampero II Stomp MP-300, Ampero Mini MP-50.
+
 Root-level canonical brand document. **Checked2026-10-15.** Ampero One MP-80 is a new record. All six recorded Hotone models are consolidated below; technical verification remains partial. No GitHub workflows are used.
 
 <!-- brand-index begins -->

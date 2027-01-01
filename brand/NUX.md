@@ -1,5 +1,7 @@
 # NUX multi-effects
 
+[Custom firmware](../CUSTOM-FIRMWARE.md) for MG-30, Mighty Plug MP-2.
+
 [All guitar](../all-guitar.md) · [All bass](../all-bass.md) · [Category](../MULTI-EFFECTS.md) · [Repository](../README.md)
 
 **Ten active profiles:** nine previously researched MG/TRIDENT models consolidated below, plus **Cerberus NME-3 newly researched2026-10-15**. Older records retain their original observation dates. Every record remains partial. MG-300 and MG-300 MKII are different hardware; **MG-30 GEN2 is a firmware generation**,not an automatically separate hardware model. Controller-only products,power supplies and single-purpose stompboxes are not added simply because NUX sells them.

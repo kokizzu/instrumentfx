@@ -1,5 +1,7 @@
 # Valeton multi-effects
 
+[Custom firmware](../CUSTOM-FIRMWARE.md) for GP-5, GP-50, GP-100, GP-150, GP-180, GP-200, GP-200LT.
+
 Root-level brand records. Evidence retains model-specific dates below. All eight recorded Valeton models are consolidated below, with GP-200X retained as a GP-200 anniversary variant. Technical verification and market discovery remain incomplete; original sources are retained.
 
 Discovery routing checked2026-11-03: earlier “identity pending” leads for Dapper Bass VES-2,Dapper Mini MES-1 andDapper Acoustic Mini point tothe existing records below. Their exact Shopee shop/item pairs were already retained here;this resolves duplicate queue work,not pending model-code corroboration,physical revision,condition orstock. Historical lead status andoffers remain inresearch-state.json.

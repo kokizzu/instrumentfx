@@ -1,5 +1,7 @@
 # Line 6 multi-effects
 
+[Custom firmware](../CUSTOM-FIRMWARE.md) for Helix Floor, Helix LT, HX Effects, HX Stomp, HX Stomp XL, POD Go, POD Go Wireless.
+
 Root-level brand comparison. **Checked 2026-10-15.** POD Go Wireless and POD Express Guitar/Bass are newly researched here; the standard POD Go profile is consolidated from its existing source-backed record without adding another model to the inventory. All eight recorded Line 6 models now have root records; specification checks and market discovery remain incomplete. No GitHub Actions workflows are used.
 
 <!-- brand-index begins -->

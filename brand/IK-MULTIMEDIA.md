@@ -1,5 +1,7 @@
 # IK Multimedia multi-effects
 
+[Custom firmware](../CUSTOM-FIRMWARE.md) for TONEX ONE, TONEX Pedal.
+
 Root brand records with individual observation dates. Both recorded TONEX ONE and TONEX Pedal profiles are consolidated below; original sources remain available. Verification and market coverage remain incomplete.
 
 <!-- brand-index begins -->
