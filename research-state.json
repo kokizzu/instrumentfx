@@ -229838,11 +229838,13 @@
         "https://github.com/tntexplosivesltd/gp200-patcher",
         "https://github.com/GrooveGurus/gp-snap",
         "https://github.com/dkzT/gp200-tap-tempo-global",
-        "https://github.com/macdonald-davidg/AnalogRefactored"
+        "https://github.com/macdonald-davidg/AnalogRefactored",
+        "https://github.com/gpforge2026-svg/gpforge"
       ],
       "Valeton::GP-200LT": [
         "https://github.com/tntexplosivesltd/gp200-patcher",
-        "https://github.com/GrooveGurus/gp-snap"
+        "https://github.com/GrooveGurus/gp-snap",
+        "https://github.com/gpforge2026-svg/gpforge"
       ],
       "Zoom::B1on": [
         "https://github.com/Barsik-Barbosik/Zoom-Firmware-Editor"

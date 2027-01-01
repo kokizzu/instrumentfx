@@ -207,11 +207,18 @@ Each model links to its stock specifications. Each firmware name links to the pr
         5. [AnalogRefactored](https://github.com/macdonald-davidg/AnalogRefactored) — replacement, beta for the GP-200 only
             1. Edit component values such as clipping diodes and capacitors in modeled circuits, and preview an effect’s CPU cost before adding it.
             2. Recall four scenes per patch and store ten user NAM A2 Lite captures for native playback. Unsupported stock effects drop out of imported patches.
+        6. [GP Forge](https://github.com/gpforge2026-svg/gpforge) — separate from Goaltoday’s mod. [Firmware v65](https://github.com/gpforge2026-svg/gpforge/blob/9562f15a74b78fd915eba0f685c8197a17cf7538/versoes.json) requires GP Forge Editor v12 or later.
+            1. Recall eight scenes per preset, run two effects in a slot and load up to 32 NAM A2 Lite captures with three-band EQ. [Live Studio](https://github.com/copperchain-labs/Live-Studio) documents these additions for v53 compared with stock 1.8.2.
+            2. Program tremolo patterns of up to eight steps with individual volume levels. In v65, PULSES mode lets you set how many pulses each step plays.
+            3. Above 90% DSP usage, v65 cuts lingering audio from the previous scene or preset first. If that is insufficient, it temporarily mutes one effect and displays MAX.
     7. [GP-200LT](brand/VALETON.md#gp-200lt)
         1. [GP-200 Patcher](https://github.com/tntexplosivesltd/gp200-patcher) — patch for LT 1.8.0
             1. Add a strobe tuner, carry tap tempo across presets and shorten the fade-in after a preset change. The author cites testing by LT owners.
         2. [GP-Snap LT](https://github.com/GrooveGurus/gp-snap) — alpha patch for LT 1.8.0, tested only in the emulator
             1. Recall four variations of a preset from an external MIDI controller using CC 80–83. The LT lacks the full-size unit’s A–D switches.
+        3. [GP Forge](https://github.com/gpforge2026-svg/gpforge) — dedicated LT build. The [release notes](https://github.com/gpforge2026-svg/gpforge/blob/9562f15a74b78fd915eba0f685c8197a17cf7538/versoes.json) report emulator testing only for lt0.41.
+            1. Recall eight scenes over MIDI and select a different amp for each scene in lt0.33.
+            2. Add a second effect in each slot and split the signal into paths C and D in lt0.33.
 10. **Zoom**
     1. [B1on](brand/ZOOM.md#b1on)
         1. [Zoom Firmware Editor custom build](https://github.com/Barsik-Barbosik/Zoom-Firmware-Editor) — firmware builder for compatible ZDL effects only
