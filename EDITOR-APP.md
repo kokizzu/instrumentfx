@@ -6,7 +6,7 @@
 | ☐ | Support is unconfirmed. Drivers, updaters and file transfers alone do not count as editing. |
 | Web | Browser editor. OS columns cover installed apps only. [Pedal-hosted editors](WEB-EDITOR.md) open at the device’s own address. |
 | Links | Product names link to hardware details. App names link to documentation or downloads. See also [custom firmware](CUSTOM-FIRMWARE.md). |
-| 2027-01-01 | Editors identified for 242 of 402 catalog models, plus MOD Duo X and Dwarf. Based on published documentation. |
+| 2027-01-01 | Editors identified for 242 of 403 catalog models, plus MOD Duo X and Dwarf. Based on published documentation. |
 
 ## Official editors
 
@@ -274,6 +274,7 @@
 | Valeton | [Dapper Acoustic Mini](brand/VALETON.md#dapper-acoustic-mini), [Dapper Amp Mini](brand/VALETON.md#dapper-amp-mini), [Dapper Bass Mini MES-2](brand/VALETON.md#dapper-bass-mini-mes-2), [Dapper Bass VES-2](brand/VALETON.md#dapper-bass-ves-2), [Dapper Dark Mini](brand/VALETON.md#dapper-dark-mini), [Dapper Dark VES-3](brand/VALETON.md#dapper-dark-ves-3), [Dapper Indie](brand/VALETON.md#dapper-indie), [Dapper MDR](brand/VALETON.md#dapper-mdr) |
 | Valeton | [Dapper Mini MES-1](brand/VALETON.md#dapper-mini-mes-1), [Dapper VES-1](brand/VALETON.md#dapper-ves-1), [Rushead Max Bass RH-101](brand/VALETON.md#rushead-max-bass-rh-101), [Rushead Max RH-100](brand/VALETON.md#rushead-max-rh-100) |
 | VOX | [StompLab 1B](brand/VOX.md#stomplab-1b), [StompLab 1G](brand/VOX.md#stomplab-1g), [StompLab 2B](brand/VOX.md#stomplab-2b), [StompLab 2G](brand/VOX.md#stomplab-2g), [ToneLab EX](brand/VOX.md#tonelab-ex), [ToneLab ST](brand/VOX.md#tonelab-st) |
+| XRecer | [XR1](brand/XRECER.md#xr1) · [XRecer Control](https://www.xrecer.com/pages/faq) desktop editor planned for early 2027. Release and platforms unconfirmed. |
 | Yamaha | [AG-Stomp](brand/YAMAHA.md#ag-stomp), [DG-Stomp](brand/YAMAHA.md#dg-stomp), [REV500](brand/YAMAHA.md#rev500), [SPX900](brand/YAMAHA.md#spx900), [SPX990](brand/YAMAHA.md#spx990), [SPX1000](brand/YAMAHA.md#spx1000) |
 | Zoom | [505 original](brand/ZOOM.md#505-original), [505II](brand/ZOOM.md#505ii), [506II](brand/ZOOM.md#506ii), [606](brand/ZOOM.md#606), [607](brand/ZOOM.md#607), [707II](brand/ZOOM.md#707ii), [708II](brand/ZOOM.md#708ii), [1201](brand/ZOOM.md#1201) |
 | Zoom | [A2](brand/ZOOM.md#a2), [A3](brand/ZOOM.md#a3), [B1X original](brand/ZOOM.md#b1x-original), [B2](brand/ZOOM.md#b2), [B2.1u](brand/ZOOM.md#b21u), [G1 original](brand/ZOOM.md#g1-original), [G1Xnext](brand/ZOOM.md#g1xnext), [G2.1u](brand/ZOOM.md#g21u) |

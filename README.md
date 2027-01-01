@@ -2,7 +2,7 @@
 
 [Photo galleries](PHOTOS.md) · [Verification gaps](RESEARCH-GAPS.md)
 
-**402 active model records · 49 brands · 6 excluded archival models.** All records retain explicit verification gaps; this is not exhaustive market coverage or a current-stock guarantee.
+**403 active model records · 50 brands · 6 excluded archival models.** All records retain explicit verification gaps; this is not exhaustive market coverage or a current-stock guarantee.
 
 Source-backed comparisons prioritize **Shopee Indonesia hardware** and every eligible multi-effects unit the owner has ever owned. Work belongs only in **kokizzu/instrumentfx**. No GitHub Actions workflows,scheduled jobs or background research are part of this project.
 
@@ -10,9 +10,9 @@ Source-backed comparisons prioritize **Shopee Indonesia hardware** and every eli
 
 | View | Contents |
 |---|---|
-| **[all-guitar.md](all-guitar.md)** |337 guitar/acoustic multi-effects, including **Line 6 HX Effects**, compared across hardware, processing, I/O/power/software and separate IDR tables |
-| **[all-bass.md](all-bass.md)** |178 documented bass-capable models: 40 bass-focused plus 138 shared processors, with full comparison tables and explicit capability evidence |
-| **[all-vocal.md](all-vocal.md)** |72 vocal/live mic-path processors across the same four comparison tables; harmony, pitch correction and guitar paths remain distinct |
+| **[all-guitar.md](all-guitar.md)** |338 guitar/acoustic multi-effects, including **Line 6 HX Effects**, compared across hardware, processing, I/O/power/software and separate IDR tables |
+| **[all-bass.md](all-bass.md)** |179 documented bass-capable models: 40 bass-focused plus 139 shared processors, with full comparison tables and explicit capability evidence |
+| **[all-vocal.md](all-vocal.md)** |73 vocal/live mic-path processors across the same four comparison tables; harmony, pitch correction and guitar paths remain distinct |
 | **[CREATIVE-EFFECTS.md](CREATIVE-EFFECTS.md)** | Synth, pitch, instrument simulation and special-effects comparison, with exact algorithms, polyphony limits and separate unverified capabilities |
 | **[FOOTSWITCH-DISPLAYS.md](FOOTSWITCH-DISPLAYS.md)** |Requested individual footswitch screens first, including LCD andOLED scribble strips; shared-screen andcontroller layouts distinguished. HeadRush, Line 6, Fractal Audio, Fender, Zoom, TC Electronic, Morningstar, Quad Cortex and MELOFTY, with shared-screen and pending layouts separated |
 | **[EXPRESSION-VOLUME.md](EXPRESSION-VOLUME.md)** |Partial audit of direct analog expression volume across presets on processors without built-in treadles |
@@ -21,7 +21,7 @@ Source-backed comparisons prioritize **Shopee Indonesia hardware** and every eli
 | **[WEB-EDITOR.md](WEB-EDITOR.md)** | Browser editors hosted by the effects unit, with local addresses, editing features and links to any required custom firmware |
 | **[EDITOR-APP.md](EDITOR-APP.md)** | Official and community editors by product, with desktop, mobile and web support and links to required firmware |
 | **[PITCH-SHIFTING.md](PITCH-SHIFTING.md)** | Pitch algorithms, polyphony, preset recall and documented DSP constraints; manufacturer claims and observations distinguished |
-| **[MULTI-EFFECTS.md](MULTI-EFFECTS.md)** |Short expression/footprint/display comparison of 14 selected profiles; 402 detailed models are root-canonical |
+| **[MULTI-EFFECTS.md](MULTI-EFFECTS.md)** |Short expression/footprint/display comparison of 14 selected profiles; 403 detailed models are root-canonical |
 | **[single-guitar.md](single-guitar.md)** |Dedicated synth, acoustic-simulation, vocoder and pitch pedals; separate from active multi-effects |
 | **[single-bass.md](single-bass.md)** |Bass-related dedicated effects, linked to their complete shared archive |
 | **[single-vocal.md](single-vocal.md)** |Explicitly excluded FV01 and dedicated-vocoder cross-reference, outside vocal multi-effects counts |
@@ -81,10 +81,11 @@ Root navigation links directly to canonical root documents. Historical link spel
 | [brand/VALETON.md](brand/VALETON.md) | Dapper Acoustic Mini, Dapper Amp Mini, Dapper Bass Mini MES-2, Dapper Bass VES-2, Dapper Dark Mini, Dapper Dark VES-3, Dapper Indie, Dapper MDR, Dapper Mini MES-1, Dapper VES-1, GP-5, GP-50, GP-100, GP-150, GP-180, GP-200 (GP-200X variant), GP-200JR, GP-200LT, Rushead Max Bass RH-101, Rushead Max RH-100 |
 | [brand/VING.md](brand/VING.md) | Flybro FB-100 |
 | [brand/VOX.md](brand/VOX.md) | StompLab 1B, StompLab 1G, StompLab 2B, StompLab 2G, ToneLab EX, ToneLab LE, ToneLab SE, ToneLab ST |
+| [brand/XRECER.md](brand/XRECER.md) | XR1 |
 | [brand/YAMAHA.md](brand/YAMAHA.md) | AG-Stomp, DG-Stomp, Magicstomp Acoustic, Magicstomp Bass, Magicstomp Guitar MK2, Magicstomp original Guitar, REV500, SPX900, SPX990, SPX1000, SPX2000 |
 | [brand/ZOOM.md](brand/ZOOM.md) | 505 original, 505II, 506II, 606, 607, 707II, 708II, 1201, A1 FOUR, A1X FOUR, A2, A3, B1 FOUR, B1on, B1X FOUR, B1X original, B1Xon, B2, B2 FOUR, B2.1u, B3, B3n, B6, G1 FOUR, G1 original, G1on, G1X FOUR, G1Xnext, G1Xon, G2 FOUR, G2.1Nu, G2.1u, G2Nu, G2X FOUR, G3, G3n, G3X, G3Xn, G5, G5n, G6, G7.1ut, G11, GFX-3, GFX-4, GFX-5, GFX-707, MS-50G, MS-50G Plus, MS-60B, MS-60B Plus, MS-70CDR, MS-70CDR Plus, MS-80IR Plus, MS-100BT, NEURIG, RFX-1000, RFX-1100, RFX-2000, RFX-2200, V3, V6-SP |
 
-All recorded models are compared in their applicable instrument pages, with full-record links. All 402 recorded models have root brand sections. Legacy content preservation and local navigation checks have passed; technical/market verification is incomplete. Migration verification covers source preservation and local navigation; it does not certify unresolved model fields or live stock. Do not create a new dated finding, progress part or document under `effects/`.
+All recorded models are compared in their applicable instrument pages, with full-record links. All 403 recorded models have root brand sections. Legacy content preservation and local navigation checks have passed; technical/market verification is incomplete. Migration verification covers source preservation and local navigation; it does not certify unresolved model fields or live stock. Do not create a new dated finding, progress part or document under `effects/`.
 
 ## Research ledger
 
@@ -94,7 +95,7 @@ The [research ledger](research-state.json) records source provenance, model comm
 
 Technical verification and Shopee discovery remain incomplete. The ledger’s current cursor identifies the next task; a missing field means unverified, not No. Cached asking prices do not establish live stock.
 
-**Organization migration is verified:** 402 detailed models are root-canonical; 0 still rely on legacy source records. Historical source paths and anchors remain recorded in Git-backed provenance. Preservation checks do not certify technical specifications, current stock or exhaustive market coverage. See the ledger for preservation manifests, rollback metadata and remaining research.
+**Organization migration is verified:** 403 detailed models are root-canonical; 0 still rely on legacy source records. Historical source paths and anchors remain recorded in Git-backed provenance. Preservation checks do not certify technical specifications, current stock or exhaustive market coverage. See the ledger for preservation manifests, rollback metadata and remaining research.
 
 ## Scope and ownership
 

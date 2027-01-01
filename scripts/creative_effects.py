@@ -19,7 +19,9 @@ def main():
         expected = {'Line 6::HX Effects', 'BOSS::GT-1000CORE', 'Eventide::H90',
                     'MOOER::GE300', 'Zoom::B1on', 'BOSS::GM-800', 'NUX::MG-300 MKII'}
         assert set(audit['models']) == expected
-        assert state['active_model_count'] == audit['inventory_count_unchanged'] == 402
+        inventory = {brand + '::' + model for brand, models in state['inventory_by_brand'].items() for model in models}
+        assert len(inventory) == state['active_model_count']
+        assert inventory == set(state['comparison_model_sources']), 'Creative comparison inventory is stale'
         doc = (ROOT/'CREATIVE-EFFECTS.md').read_text()
         selected = doc.split('## Selected exact-model comparison', 1)[1].split('## Limits', 1)[0]
         assert len([line for line in selected.splitlines() if line.startswith('| [')]) == 7
@@ -34,6 +36,7 @@ def main():
             assert audit['models'][key]['label'] in published
         additional = audit['additional_catalogue_matches']
         keys = [item['key'] for item in additional]
+        assert set(keys) <= inventory, 'Missing canonical creative record'
         assert len(keys) == len(set(keys)), 'Duplicate additional creative model'
         additional_doc = doc.split('## Additional matches already recorded in the catalogue', 1)[1].split('## Separately recorded partial leads', 1)[0]
         rows = [line for line in additional_doc.splitlines() if line.startswith('| [')]
@@ -41,7 +44,7 @@ def main():
         assert f'**{len(keys)} records' in additional_doc, 'Additional index heading count differs'
         previous = json.loads(git('show','HEAD:research-state.json'))
         assert {k:v for k,v in state.items() if k != 'creative_effects_comparison'} == {k:v for k,v in previous.items() if k != 'creative_effects_comparison'}, 'Unrelated queue changed'
-        print('PASS: seven selected rows, explicit ownership, published model commits, 402 inventory and independent queues')
+        print(f'PASS: seven selected rows, explicit ownership, published model commits, {len(inventory)} active models and independent queues')
     if sys.argv[1] == 'verify':
         print(git('status','--short'))
         print('HEAD '+git('rev-parse','HEAD').strip())

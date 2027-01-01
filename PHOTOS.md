@@ -55,5 +55,6 @@ Verified image bytes are archived under brand/images when available; original im
 | [Valeton](photos/valeton.md) | 20 | 7 | 0 | 20 |
 | [VING](photos/ving.md) | 1 | 0 | 0 | 1 |
 | [VOX](photos/vox.md) | 8 | 5 | 0 | 8 |
+| [XRecer](photos/xrecer.md) | 1 | 0 | 0 | 1 |
 | [Yamaha](photos/yamaha.md) | 11 | 10 | 0 | 11 |
 | [Zoom](photos/zoom.md) | 62 | 52 | 24 | 62 |

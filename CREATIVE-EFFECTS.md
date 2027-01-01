@@ -37,7 +37,7 @@ Focused check **2026-11-20**: one guitar multi-effects processor should shift th
 
 ## Selected exact-model comparison
 
-Source checks: **2026-11-03**. Each linked canonical brand record contains exact algorithms, revisions, sources and limitations. This is a selected capability comparison, not a fresh certification of every one of the catalogue's 402 active models, current stock, installed firmware or tracking quality.
+Source checks: **2026-11-03**. Each linked canonical brand record contains exact algorithms, revisions, sources and limitations. This is a selected capability comparison, not a fresh certification of every one of the catalogue's 403 active models, current stock, installed firmware or tracking quality.
 
 Owner-confirmed: **HX Effects, GT-1000CORE, GM-800, B1on and MG-300 MKII**. Ownership of H90 and GE300 is not inferred. MG-300 MKII Harmonist andDetune were visually verified2026-11-06;input-note polyphony andcomplete ranges remain unverified.
 
@@ -65,7 +65,7 @@ The tables describe available algorithms, not a claim that every listed effect r
 
 ## Additional matches already recorded in the catalogue
 
-This index reuses existing canonical evidence and its original revision/date qualifications. These **119 records have not received a complete fresh four-category audit**; it is neither an exhaustive catalogue search nor a promise of current-firmware equivalence. Follow each link for sources and algorithm-specific limits. A blank capability is not inferred from a sibling model.
+This index reuses existing canonical evidence and its original revision/date qualifications. These **120 records have not received a complete fresh four-category audit**; it is neither an exhaustive catalogue search nor a promise of current-firmware equivalence. Follow each link for sources and algorithm-specific limits. A blank capability is not inferred from a sibling model.
 
 | Existing record | Recorded synth / synth-like distinction | Recorded pitch | Recorded instrument simulation / tones | Qualification / special processing |
 |---|---|---|---|---|
@@ -188,6 +188,7 @@ This index reuses existing canonical evidence and its original revision/date qua
 | [BOSS GT-1000](brand/BOSS.md#gt-1000--revision12-creative-effects-and-bass-pitch-mode) | Harmonic/vowel/modulation processing; synth unverified | Poly octave; algorithm-specific single-note limits | Acoustic/sitar/defret | Revision12; four FX slots; held sound/looper distinct; bass pitch mode |
 | [BOSS GT-100](brand/BOSS.md#gt-100--original-creative-effects-and-single-note-synth) | Saw/Square WAVE SYNTH,single-note | ±24 pitch;algorithm-specific restrictions;[retained parameter record](brand/BOSS.md#gt-100) | AC.GUITAR SIM;separate AC.PROCESSOR;pickup/body/sitar/defret | Original/version2 boundaries;USB harmony limitation;held sound andACCEL FX distinct. Earlier index didnot freshly check note handling;focused follow-up isnot acomplete current audit. |
 | [Zoom V6-SP](brand/ZOOM.md#v6-sp--named-choices-and-patch-memory-scope) | Vocal ROBOT/TALKBOX/VOCODER/BASS VOCODER; input-note polyphony unverified | Key/chromatic correction; octave up/down; WHISTLE+2/+3; key harmony | Vocal formant/character changes; acoustic simulation unverified | Telephone lo-fi, Beat Box, voice doubling and210s looper; one VOICE plus one EFFECT choice; vocal-only membership; SP support-linked ©2020 manual, not full current audit |
+| [XRecer XR1](brand/XRECER.md#xr1) | Tracking synth unverified | Wham, Octaver, Pitch Shifter, Drop Tuner. Chord tracking unverified | Acoustic simulation unverified. Acoustic Room is a reverb | 1.1 adds the vocal suite including Harmoniser. Native NAM and CapX playback |
 
 ## Separately recorded partial leads
 

@@ -4,12 +4,12 @@
   "branch": "main",
   "checked_date": "2026-11-20",
   "research_complete": false,
-  "active_model_count": 402,
+  "active_model_count": 403,
   "fully_verified_model_count": 0,
   "excluded_model_count": 6,
-  "canonical_root_model_count": 402,
+  "canonical_root_model_count": 403,
   "legacy_only_model_count": 0,
-  "count_reconciliation": "402 unique active/root-canonical;0 legacy-only;49 brands;six excluded;all partial.",
+  "count_reconciliation": "403 unique active/root-canonical models, 0 legacy-only, 50 active brands, six excluded models. All active records remain partial.",
   "recovered_from_commit": "0fcec3177d55d58922998805ac58ab08b49c648d",
   "read_first": [
     "AGENTS.md",
@@ -26500,6 +26500,9 @@
       "MIDIverb III",
       "NanoVerb"
     ],
+    "XRecer": [
+      "XR1"
+    ],
     "Yamaha": [
       "SPX900",
       "SPX990",
@@ -27002,6 +27005,9 @@
       "MIDIverb III",
       "NanoVerb"
     ],
+    "brand/XRECER.md": [
+      "XR1"
+    ],
     "brand/YAMAHA.md": [
       "SPX900",
       "SPX990",
@@ -27101,21 +27107,21 @@
   },
   "instrument_views": {
     "all-guitar.md": {
-      "record_count": 337,
+      "record_count": 338,
       "scope": "All recorded eligible guitar/acoustic multi-effects; four complete comparison tables, not navigation only",
       "technical_refresh": false
     },
     "all-bass.md": {
-      "record_count": 178,
+      "record_count": 179,
       "bass_focused_record_count": 40,
-      "shared_bass_capable_count": 138,
+      "shared_bass_capable_count": 139,
       "scope": "All positively documented bass-capable records in current classification, compared across four tables; remaining guitar classification explicitly unresolved",
       "technical_refresh": false
     },
     "all-vocal.md": {
-      "record_count": 72,
+      "record_count": 73,
       "vocal_only_count": 25,
-      "combined_instrument_count": 47,
+      "combined_instrument_count": 48,
       "scope": "All retained vocal/live-mic records across four comparison tables",
       "technical_refresh": false
     },
@@ -27131,10 +27137,10 @@
     "legacy_effects_directory_present": true,
     "new_progress_markdown_created": false,
     "new_effects_directory_documents_created": false,
-    "root_category_and_instrument_views": "Four-table comparisons: 337 guitar, 178 documented bass-capable, 72 vocal; technical and market verification remain incomplete.",
+    "root_category_and_instrument_views": "Four-table comparisons: 338 guitar, 179 documented bass-capable, 73 vocal; technical and market verification remain incomplete.",
     "headrush_saved_models_consolidated": true,
     "old_sources_deleted_this_session": true,
-    "warning": "402 root-canonical models;0 legacy-only. Specification and market research remain incomplete.",
+    "warning": "403 root-canonical models;0 legacy-only. Specification and market research remain incomplete.",
     "legacy_reference_files": [],
     "stale_cursors_not_to_repeat": [
       "Audota AME-100",
@@ -58153,18 +58159,18 @@
     "BOSS XS-100"
   ],
   "validation": {
-    "unique_brand_model_pairs": 402,
-    "canonical_root_models": 402,
+    "unique_brand_model_pairs": 403,
+    "canonical_root_models": 403,
     "legacy_only_models": 0,
-    "guitar_view_models": 337,
+    "guitar_view_models": 338,
     "bass_focused_models": 40,
     "vocal_only_models": 25,
-    "vocal_view_models": 72,
+    "vocal_view_models": 73,
     "excluded_overlap": 0,
     "count_method": "Locally checked sum of inventory list lengths, unique pairs and instrument partition; consolidation does not add models",
-    "date": "2026-10-17",
-    "bass_view_models": 178,
-    "bass_shared_models": 138,
+    "date": "2027-01-01",
+    "bass_view_models": 179,
+    "bass_shared_models": 139,
     "comparison_tables_per_instrument": 4,
     "specialists_segregated": true,
     "workflow_files": 0,
@@ -58537,6 +58543,7 @@
       "Alesis::MIDIverb 4",
       "Alesis::MIDIverb III",
       "Alesis::NanoVerb",
+      "XRecer::XR1",
       "Yamaha::SPX900",
       "Yamaha::SPX990",
       "Yamaha::SPX2000",
@@ -58742,6 +58749,7 @@
       "Lexicon::MX200",
       "Lexicon::MX300",
       "Lexicon::MX400",
+      "XRecer::XR1",
       "Yamaha::SPX990",
       "Yamaha::Magicstomp original Guitar",
       "Yamaha::Magicstomp Bass",
@@ -58836,6 +58844,7 @@
       "Alesis::MIDIverb 4",
       "Alesis::MIDIverb III",
       "Alesis::NanoVerb",
+      "XRecer::XR1",
       "Yamaha::SPX900",
       "Yamaha::SPX990",
       "Yamaha::SPX2000",
@@ -58986,6 +58995,7 @@
     "Valeton::GP-200": "Explicit guitar/bass/acoustic amp/cab library.",
     "Valeton::GP-200LT": "Root record explicitly identifies guitar/bass/acoustic processing.",
     "Valeton::GP-200JR": "Root record explicitly identifies guitar/bass/acoustic processing; manual copy errors retained.",
+    "XRecer::XR1": "The [XR1 FAQ](https://www.xrecer.com/pages/faq) explicitly supports bass through an instrument input with its own effects and routing.",
     "Zoom::G11": "V2 adds nine bass amps and bass effects; root record retains dated distinctions."
   },
   "comparison_model_sources": {
@@ -61800,6 +61810,13 @@
       "link": "brand/MOD-AUDIO.md#duo",
       "source_files": [
         "brand/MOD-AUDIO.md"
+      ],
+      "finding_files": []
+    },
+    "XRecer::XR1": {
+      "link": "brand/XRECER.md#xr1",
+      "source_files": [
+        "brand/XRECER.md"
       ],
       "finding_files": []
     }
@@ -95614,9 +95631,9 @@
   },
   "verification_gap_index": {
     "scope": "Explicit uncertainty signals in selected comparison field labels and values only; omissions, stale historical caveats and semantic conflicts need human review. Zero flags never means fully verified.",
-    "model_count": 402,
-    "models_with_signals": 402,
-    "flagged_field_count": 5419,
+    "model_count": 403,
+    "models_with_signals": 403,
+    "flagged_field_count": 5432,
     "models": {
       "Alesis::MIDIverb 4": {
         "link": "brand/ALESIS.md#midiverb-4",
@@ -136597,6 +136614,102 @@
             ]
           }
         ]
+      },
+      "XRecer::XR1": {
+        "link": "brand/XRECER.md#xr1",
+        "flagged_fields": [
+          {
+            "field": "Expression",
+            "source": "brand/XRECER.md",
+            "signals": [
+              "unverified"
+            ]
+          },
+          {
+            "field": "Preset memory",
+            "source": "brand/XRECER.md",
+            "signals": [
+              "unverified"
+            ]
+          },
+          {
+            "field": "Synth and acoustic",
+            "source": "brand/XRECER.md",
+            "signals": [
+              "unverified"
+            ]
+          },
+          {
+            "field": "NAM and CapX",
+            "source": "brand/XRECER.md",
+            "signals": [
+              "unverified"
+            ]
+          },
+          {
+            "field": "Looper and practice",
+            "source": "brand/XRECER.md",
+            "signals": [
+              "unverified"
+            ]
+          },
+          {
+            "field": "Power",
+            "source": "brand/XRECER.md",
+            "signals": [
+              "unverified"
+            ]
+          },
+          {
+            "field": "Editor platforms",
+            "source": "brand/XRECER.md",
+            "signals": [
+              "unverified"
+            ]
+          },
+          {
+            "field": "New IDR",
+            "source": "brand/XRECER.md",
+            "signals": [
+              "unverified"
+            ]
+          },
+          {
+            "field": "Used IDR",
+            "source": "brand/XRECER.md",
+            "signals": [
+              "unverified"
+            ]
+          },
+          {
+            "field": "Firmware / first hardware release",
+            "source": "brand/XRECER.md",
+            "signals": [
+              "unverified"
+            ]
+          },
+          {
+            "field": "Firmware / latest verification",
+            "source": "brand/XRECER.md",
+            "signals": [
+              "unverified"
+            ]
+          },
+          {
+            "field": "Pitch / note handling",
+            "source": "brand/XRECER.md",
+            "signals": [
+              "unverified"
+            ]
+          },
+          {
+            "field": "Pitch / preset recall",
+            "source": "brand/XRECER.md",
+            "signals": [
+              "unverified"
+            ]
+          }
+        ]
       }
     },
     "source_hashes": {
@@ -139263,6 +139376,17 @@
       "next": "Factoryfill/fullcategorycensus,editorOSminima,loopspersistence/export,NAM/capturestatus,visualcontrols,physical/electricalgaps,globalvolume/outputcoverage,qualifiedShopeeprocessoroffers.",
       "active_count_unchanged": 402,
       "independent_queues_preserved": true
+    },
+    "xrecer_xr1": {
+      "checked": "2027-01-01",
+      "model": "XRecer::XR1",
+      "global_volume": "unverified",
+      "sources": [
+        "https://wiki.xrecer.com/docs/expression-pedal/index.html",
+        "https://wiki.xrecer.com/docs/overview/index.html",
+        "https://wiki.xrecer.com/docs/io-spec/index.html",
+        "https://www.xrecer.com/blogs/article/xr1-firmware-1-1-our-first-update"
+      ]
     }
   },
   "brand_navigation": {
@@ -158806,6 +158930,15 @@
         "canonical": "brand/MOOER.md#prime-m2--regional119-census-and-subtotal-conflict",
         "source": "https://mooer.jp/pages/mooer-prime-s1-m1-m2",
         "qualification": "Explicit regionalM2version1.1.9;named194with64CAB/68other vs summary65/67;instrumentchainnotvocaleffectaudit"
+      },
+      {
+        "key": "XRecer::XR1",
+        "canonical": "brand/XRECER.md#xr1",
+        "synth": "Tracking synth unverified",
+        "pitch": "Wham, Octaver, Pitch Shifter, Drop Tuner. Chord tracking unverified",
+        "instrument": "Acoustic simulation unverified. Acoustic Room is a reverb",
+        "qualification": "1.1 adds the vocal suite including Harmoniser. Native NAM and CapX playback",
+        "evidence_basis": "XRecer effects list, FAQ and 1.1 release notes checked 2027-01-01."
       }
     ],
     "status": "All seven selected records published; comparison reconciled with explicit evidence gaps and separate existing-catalogue index.",
@@ -159089,7 +159222,8 @@
         "inventory_changed": false,
         "remaining": "Power/current,visualcorroboration,tracking polyphony,currentcondition-qualified Shopee;independentpriorityqueues retained"
       }
-    }
+    },
+    "additional_index_count": 120
   },
   "hxstomp_own_category_census_20261103": {
     "model": "Line 6 HX Stomp",
@@ -179054,7 +179188,7 @@
     ]
   },
   "firmware_lifecycle": {
-    "checked_date": "2026-11-23",
+    "checked_date": "2027-01-01",
     "scope": [
       "Alesis::MIDIverb 4",
       "Alesis::MIDIverb III",
@@ -179385,6 +179519,7 @@
       "Valeton::GP-50",
       "Valeton::Rushead Max Bass RH-101",
       "Valeton::Rushead Max RH-100",
+      "XRecer::XR1",
       "Yamaha::AG-Stomp",
       "Yamaha::DG-Stomp",
       "Yamaha::Magicstomp Acoustic",
@@ -218098,16 +218233,168 @@
             "audit_format": "firmware-pitch-v1"
           }
         ]
+      },
+      "XRecer::XR1": {
+        "model_key": "XRecer::XR1",
+        "checked_date": "2027-01-01",
+        "audit_format": "firmware-pitch-v1",
+        "first_release": {
+          "date": "2026-11-20",
+          "precision": "day",
+          "kind": "manufacturer_announcement_proxy",
+          "source_urls": [
+            "https://www.xrecer.com/blogs/article/xrecer-unveils-xr1-a-new-era-of-multi-effects",
+            "https://www.xrecer.com/products/xr1"
+          ],
+          "note": "Announcement dateline and pre-orders on November 20. Page header dated November 19. First actual shipment unverified."
+        },
+        "firmware": {
+          "version": "1.1.0",
+          "date": "2026-12-14",
+          "precision": "day",
+          "status": "verified_latest",
+          "source_urls": [
+            "https://www.xrecer.com/pages/download",
+            "https://www.xrecer.com/blogs/article/xr1-firmware-1-1-our-first-update"
+          ],
+          "note": "Latest version on the download page. OTA adds 51 models, including vocal processing, expanded footswitch assignments and beta gapless preset changes. Release of the announced 1.2 remains unverified."
+        },
+        "pitch": {
+          "status": "pitch_present_polyphony_unverified",
+          "algorithms": "Wham, Octaver, Pitch Shifter and Drop Tuner. Chord tracking and semitone ranges unverified.",
+          "preset": "16 scenes per preset on two pages of eight. Scene switches can latch or act momentarily. Independent pitch interval recall per scene remains unverified.",
+          "dsp": "Up to eight blocks per path across four paths, limited by per-path CPU. No pitch-specific load verified.",
+          "measurements": [],
+          "source_urls": [
+            "https://wiki.xrecer.com/docs/effect-list/index.html",
+            "https://wiki.xrecer.com/docs/live-view/index.html",
+            "https://wiki.xrecer.com/docs/fx-chain/index.html",
+            "https://www.xrecer.com/pages/faq",
+            "https://www.xrecer.com/blogs/article/xr1-firmware-1-1-our-first-update"
+          ],
+          "notes": [
+            "Combo can pair Scene with Stomp. Recalling a scene restores its stored effects, so verify any stomps that should stay active."
+          ]
+        },
+        "sources": [
+          {
+            "url": "https://www.xrecer.com/blogs/article/xrecer-unveils-xr1-a-new-era-of-multi-effects",
+            "title": "XR1 launch announcement",
+            "evidence": "Dated announcement and pre-order timing. The page header and dateline differ by a day.",
+            "access": "XRecer, opened 2027-01-01"
+          },
+          {
+            "url": "https://www.xrecer.com/products/xr1",
+            "title": "XR1 product and specifications",
+            "evidence": "Dimensions, controls, AC supply, USB, memory and pre-order batches.",
+            "access": "XRecer, opened 2027-01-01"
+          },
+          {
+            "url": "https://www.xrecer.com/pages/download",
+            "title": "Download Center",
+            "evidence": "Firmware 1.1.0 over Wi-Fi and the separate ASIO 6.16.0 installer.",
+            "access": "XRecer, opened 2027-01-01"
+          },
+          {
+            "url": "https://www.xrecer.com/blogs/article/xr1-firmware-1-1-our-first-update",
+            "title": "Firmware 1.1 release notes",
+            "evidence": "Added vocal tools, footswitch modes, 51 models and beta preset switching. Firmware 1.2 and a desktop beta are previews here.",
+            "access": "XRecer, opened 2027-01-01"
+          },
+          {
+            "url": "https://www.xrecer.com/pages/faq",
+            "title": "XR1 FAQ",
+            "evidence": "Explicit guitar, bass and vocal support, block and CPU limits, offline use, model support, desktop editor plans and switching.",
+            "access": "XRecer, opened 2027-01-01"
+          },
+          {
+            "url": "https://wiki.xrecer.com/docs/overview/index.html",
+            "title": "Panel guide",
+            "evidence": "Controls, mode switches, port roles and scene capacity.",
+            "access": "XRecer, opened 2027-01-01"
+          },
+          {
+            "url": "https://wiki.xrecer.com/docs/specifications/index.html",
+            "title": "Product specifications",
+            "evidence": "Touchscreen, dimensions, storage, processor and digital audio.",
+            "access": "XRecer, opened 2027-01-01"
+          },
+          {
+            "url": "https://wiki.xrecer.com/docs/io-spec/index.html",
+            "title": "I/O specifications",
+            "evidence": "Connector types, level ranges, 48 V phantom and outputs.",
+            "access": "XRecer, opened 2027-01-01"
+          },
+          {
+            "url": "https://wiki.xrecer.com/docs/effect-list/index.html",
+            "title": "Effects list",
+            "evidence": "Counted individual rows including stereo variants under their listed category. Also identifies the pitch and vocal algorithms.",
+            "access": "XRecer, opened 2027-01-01"
+          },
+          {
+            "url": "https://wiki.xrecer.com/docs/fx-chain/index.html",
+            "title": "Signal chain",
+            "evidence": "Per-scene values, adjacent routes, signal blocks and tail control.",
+            "access": "XRecer, opened 2027-01-01"
+          },
+          {
+            "url": "https://wiki.xrecer.com/docs/live-view/index.html",
+            "title": "Live View",
+            "evidence": "Two pages of eight switches, scene and stomp modes and combination layouts.",
+            "access": "XRecer, opened 2027-01-01"
+          },
+          {
+            "url": "https://wiki.xrecer.com/docs/expression-pedal/index.html",
+            "title": "Expression pedals",
+            "evidence": "Compatible controllers, calibration and parameter assignments.",
+            "access": "XRecer, opened 2027-01-01"
+          },
+          {
+            "url": "https://wiki.xrecer.com/docs/midi/index.html",
+            "title": "MIDI reference",
+            "evidence": "CC30 selects scenes, CC31 emulates footswitch presses.",
+            "access": "XRecer, opened 2027-01-01"
+          },
+          {
+            "url": "https://wiki.xrecer.com/docs/capx/index.html",
+            "title": "CapX and NAM",
+            "evidence": "Capture training on the processor and the OS 1.0.0 CapX restriction.",
+            "access": "XRecer, opened 2027-01-01"
+          },
+          {
+            "url": "https://wiki.xrecer.com/docs/ir-loader/index.html",
+            "title": "IR Loader",
+            "evidence": "Impulse response truncation.",
+            "access": "XRecer, opened 2027-01-01"
+          },
+          {
+            "url": "https://wiki.xrecer.com/docs/file-manager/index.html",
+            "title": "File Manager",
+            "evidence": "Factory and user presets, files and slots.",
+            "access": "XRecer, opened 2027-01-01"
+          },
+          {
+            "url": "https://wiki.xrecer.com/docs/usb-routing/index.html",
+            "title": "USB routing",
+            "evidence": "Dry and processed tracks, reamping and driver requirements.",
+            "access": "XRecer, opened 2027-01-01"
+          }
+        ],
+        "duration": {
+          "minimum_days": 24,
+          "maximum_days": 24,
+          "label": "0.07 years"
+        }
       }
     },
     "next_models": [],
     "status": "all_models_checked_with_explicit_gaps",
-    "completed_model_count": 402,
-    "last_model": "Mosky::RC5",
-    "last_commit_parent": "aa1cd0caf1468b704cdad8d07dc878e8537d52de",
+    "completed_model_count": 403,
+    "last_model": "XRecer::XR1",
+    "last_commit_parent": "6e690964433c74437579911a1153013654cc731c",
     "format_version": "firmware-pitch-v1",
     "pitch_next_models": [],
-    "pitch_completed_model_count": 402,
+    "pitch_completed_model_count": 403,
     "supplemental_model_count": 0
   },
   "model_images": {
@@ -229694,12 +229981,38 @@
             "sha256": "f1b3979d0f54a139150b73aaafb899d749faf164e1f19b49350b3a227537279d"
           }
         }
+      },
+      "XRecer::XR1": {
+        "model_key": "XRecer::XR1",
+        "checked_date": "2027-01-01",
+        "views": {
+          "top": {
+            "image_url": "images/xrecer-xr1-top-39da5bde718f.png",
+            "source_url": "https://wiki.xrecer.com/img/manual/image1.png",
+            "caption": "XRecer XR1 control face",
+            "note": "The manual shows a color interface and eight numbered LED rings. This is a panel illustration. A powered unit photographed straight from above remains unverified.",
+            "visual_checked": true,
+            "powered_on": null,
+            "exact_top_down": null,
+            "sha256": "39da5bde718f58cb4f4971c28b92c240e15f3dfbb11e653100eddb06266839fe"
+          },
+          "rear": {
+            "image_url": "images/xrecer-xr1-rear-01d9609de47d.png",
+            "source_url": "https://wiki.xrecer.com/img/manual/image2.png",
+            "caption": "XRecer XR1 rear connections",
+            "note": "The rear illustration shows the full connector edge, including both EXP inputs and the AC inlet. A hardware photograph is still needed.",
+            "visual_checked": true,
+            "powered_on": null,
+            "exact_top_down": null,
+            "sha256": "01d9609de47d47e6b78d06e5a0b76408a901c15c14d414657d651a42072b7b50"
+          }
+        }
       }
     },
     "scope": "All active models; powered-on top and rear-port photographs; absent views explicitly pending",
     "hover": "GitHub strips CSS/JS; use expandable pictures and direct image links",
     "hover_source": "https://github.com/github/markup#github-markup",
-    "last_model": "Kemper::PROFILER Rack MK2"
+    "last_model": "XRecer::XR1"
   },
   "custom_firmware": {
     "path": "CUSTOM-FIRMWARE.md",
@@ -230153,10 +230466,10 @@
     "counts": {
       "editor_rows": 211,
       "brands_with_editors": 40,
-      "catalog_models": 402,
+      "catalog_models": 403,
       "catalog_models_with_editor": 242,
       "catalog_models_with_platform_confirmed": 240,
-      "catalog_models_without_confirmed_editor": 160,
+      "catalog_models_without_confirmed_editor": 161,
       "additional_models_with_editor": 2,
       "rows_by_section": {
         "Official": 128,
@@ -233985,6 +234298,7 @@
       "VOX::StompLab 2G",
       "VOX::ToneLab EX",
       "VOX::ToneLab ST",
+      "XRecer::XR1",
       "Yamaha::AG-Stomp",
       "Yamaha::DG-Stomp",
       "Yamaha::REV500",
@@ -234022,6 +234336,18 @@
       "Confirm whether the GE200 Plus family web preset manager supports parameter editing and whether the hardware itself hosts it.",
       "Confirm the desktop platforms of the legacy editors with no marked OS and the published name of the BG300 desktop package.",
       "Check new evidence for the models without confirmed editors. Preserve firmware, platform and hardware revision distinctions."
-    ]
+    ],
+    "planned_editors": {
+      "XRecer::XR1": {
+        "app": "XRecer Control",
+        "checked": "2027-01-01",
+        "status": "Desktop release planned for early 2027. Platforms and public availability unconfirmed.",
+        "sources": [
+          "https://www.xrecer.com/pages/faq",
+          "https://www.xrecer.com/blogs/article/xr1-firmware-1-1-our-first-update",
+          "https://www.xrecer.com/pages/download"
+        ]
+      }
+    }
   }
 }

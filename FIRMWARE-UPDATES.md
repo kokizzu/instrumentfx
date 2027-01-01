@@ -2,7 +2,7 @@
 
 [Repository](README.md) · [Guitar](all-guitar.md) · [Bass](all-bass.md) · [Vocal](all-vocal.md) · [Firmware](FIRMWARE-UPDATES.md) · [Pitch shifting](PITCH-SHIFTING.md)
 
-**Checked through 2026-11-23. 402/402 active models have firmware audits; 402/402 have pitch audits; 0 supplemental/archival records are separate from active counts.** Each model is updated individually. Audited records can retain unresolved fields; this is not a claim that every specification is verified.
+**Checked through 2027-01-01. 403/403 active models have firmware audits; 403/403 have pitch audits; 0 supplemental/archival records are separate from active counts.** Each model is updated individually. Audited records can retain unresolved fields; this is not a claim that every specification is verified.
 
 ## Reading the ranking
 
@@ -117,6 +117,7 @@ Exact elapsed days are divided by 365.2425. Month/year precision produces minimu
 | [BOSS GX-1B](brand/BOSS.md#gx-1b) | 2026-01-15 (manufacturer announcement and availability) | 1.04 — Latest verified | 2026-05 | 0.29–0.37 years | [launch 1](https://www.roland.com/us/company/press_releases/2026/BOSS-Announces-GX-1-and-GX-1B-Multi-Effects-Proces/) [firmware 1](https://www.boss.info/global/support/by_product/gx-1b/updates_drivers/) [firmware 2](https://www.boss.info/global/support/by_product/gx-1b/updates_drivers/9c505ff1-0aeb-4769-b792-b06196da9c8b/) |
 | [Zoom G1on](brand/ZOOM.md#g1on) | 2013 (manufacturer product-history year) | 1.21 — Latest verified | 2014-03 | 0.16–1.24 years | [launch 1](https://ir.zoom.co.jp/en/corporate/history/) [firmware 1](https://zoomcorp.com/en/us/multi-effects/guitar-effects/g1on/g1on-support/) [firmware 2](https://zoom.co.jp/sites/default/files/products/downloads/pdfs/G1on_G1Xon_ver121_en.pdf) |
 | [Zoom G1Xon](brand/ZOOM.md#g1xon) | 2013 (manufacturer product-history year) | 1.21 — Latest verified | 2014-03 | 0.16–1.24 years | [launch 1](https://ir.zoom.co.jp/en/corporate/history/) [firmware 1](https://zoomcorp.com/ja/jp/multi-effects/guitar-effects/g1xon/g1xon-support/) [firmware 2](https://zoom.co.jp/sites/default/files/products/downloads/pdfs/G1on_G1Xon_ver121_en.pdf) |
+| [XRecer XR1](brand/XRECER.md#xr1) | 2026-11-20 (manufacturer announcement proxy) | 1.1.0 — Latest verified | 2026-12-14 | 0.07 years | [launch 1](https://www.xrecer.com/blogs/article/xrecer-unveils-xr1-a-new-era-of-multi-effects) [launch 2](https://www.xrecer.com/products/xr1) [firmware 1](https://www.xrecer.com/pages/download) [firmware 2](https://www.xrecer.com/blogs/article/xr1-firmware-1-1-our-first-update) |
 
 ## Dated firmware located — current latest status unresolved
 
