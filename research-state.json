@@ -230144,5 +230144,3884 @@
         "note": "HeadRush Core user guide 4.0, Remote Editor Web UI and Hardware Assign. Read from the indexed manufacturer PDF. The editor link uses the live support article because the direct PDF fetch was unavailable."
       }
     }
+  },
+  "editor_app": {
+    "path": "EDITOR-APP.md",
+    "checked": "2027-01-01",
+    "scope": "Multi-effects parameter and patch editors. Excludes updater-only, file transfer, backup, library-only and driver software. Browser support is separate from local OS builds. See WEB-EDITOR.md for device-hosted editors.",
+    "evidence": "Linked vendor documentation and app listings, canonical comparison_model_sources for exact models, and community project documentation. Includes legacy packages and development builds. No hardware testing. An unchecked platform is unconfirmed.",
+    "counts": {
+      "editor_rows": 211,
+      "brands_with_editors": 40,
+      "catalog_models": 402,
+      "catalog_models_with_editor": 242,
+      "catalog_models_with_platform_confirmed": 240,
+      "catalog_models_without_confirmed_editor": 160,
+      "additional_models_with_editor": 2,
+      "rows_by_section": {
+        "Official": 128,
+        "Community": 72,
+        "Custom firmware": 11
+      },
+      "models_by_platform_including_additional_models": {
+        "Windows": 207,
+        "Mac": 208,
+        "Linux": 58,
+        "Android": 68,
+        "iPhone": 79,
+        "iPad": 66,
+        "Web": 36,
+        "Fire OS": 6
+      }
+    },
+    "platforms": [
+      "Windows",
+      "Mac",
+      "Linux",
+      "Android",
+      "iPhone",
+      "iPad",
+      "Web",
+      "Fire OS"
+    ],
+    "additional_models": {
+      "MOD Audio::Dwarf": "https://wiki.mod.audio/wiki/MOD_Dwarf_User_Guide",
+      "MOD Audio::Duo X": "https://wiki.mod.audio/wiki/MOD_Duo_X_User_Guide"
+    },
+    "rows": [
+      {
+        "tier": "Official",
+        "brand": "Audota",
+        "models": [
+          "ACE-100"
+        ],
+        "app": "ACE-100 Studio",
+        "platforms": [
+          "Windows",
+          "Mac"
+        ],
+        "sources": [
+          "https://www.audota.com/EN_firmware.html"
+        ],
+        "notes": ""
+      },
+      {
+        "tier": "Official",
+        "brand": "Audota",
+        "models": [
+          "ACE-100",
+          "AME-100"
+        ],
+        "app": "Audota Studio",
+        "platforms": [
+          "Android",
+          "iPhone"
+        ],
+        "sources": [
+          "https://apps.apple.com/us/app/audota-studio/id6749214139",
+          "https://audota.com/AME100EN.html"
+        ],
+        "notes": ""
+      },
+      {
+        "tier": "Official",
+        "brand": "Audota",
+        "models": [
+          "AME-100"
+        ],
+        "app": "AME-100 Studio",
+        "platforms": [
+          "Windows",
+          "Mac"
+        ],
+        "sources": [
+          "https://en.audota.com/EN_software.html"
+        ],
+        "notes": ""
+      },
+      {
+        "tier": "Official",
+        "brand": "Audota",
+        "models": [
+          "AME-200"
+        ],
+        "app": "AME-200 Studio",
+        "platforms": [
+          "Windows",
+          "Mac"
+        ],
+        "sources": [
+          "https://en.audota.com/EN_software.html"
+        ],
+        "notes": ""
+      },
+      {
+        "tier": "Official",
+        "brand": "Audota",
+        "models": [
+          "AME-200 Pro"
+        ],
+        "app": "AME-200Pro Studio",
+        "platforms": [
+          "Windows",
+          "Mac"
+        ],
+        "sources": [
+          "https://en.audota.com/EN_software.html"
+        ],
+        "notes": ""
+      },
+      {
+        "tier": "Official",
+        "brand": "Blackstar",
+        "models": [
+          "ID:X Floor One",
+          "ID:X Floor Three"
+        ],
+        "app": "Architect",
+        "platforms": [
+          "Windows",
+          "Mac"
+        ],
+        "sources": [
+          "https://github.com/BlackstarDigitalTeam/KetteringReleases/releases/tag/2.2.0",
+          "https://blackstaramps.com/wp-content/uploads/2021/06/architect-v1.0.0-handbook.pdf#page=2"
+        ],
+        "notes": ""
+      },
+      {
+        "tier": "Official",
+        "brand": "Boin Audio",
+        "models": [
+          "BG300"
+        ],
+        "app": "BG300 desktop editor",
+        "platforms": [
+          "Windows",
+          "Mac"
+        ],
+        "sources": [
+          "https://boinindonesia.com/products/boin-audio-bg-300"
+        ],
+        "notes": "Exact app name unconfirmed"
+      },
+      {
+        "tier": "Official",
+        "brand": "Boin Audio",
+        "models": [
+          "BG300"
+        ],
+        "app": "Multi-Effects Manager",
+        "platforms": [
+          "Android",
+          "iPhone",
+          "iPad"
+        ],
+        "sources": [
+          "https://play.google.com/store/apps/details?hl=en&id=com.boinaudio.muliteffects_manager",
+          "https://apps.apple.com/us/app/multi-effects-manager/id6740755598"
+        ],
+        "notes": ""
+      },
+      {
+        "tier": "Official",
+        "brand": "BOSS",
+        "models": [
+          "GM-800"
+        ],
+        "app": "BOSS TONE STUDIO for GM-800",
+        "platforms": [
+          "Windows",
+          "Mac"
+        ],
+        "sources": [
+          "https://www.boss.info/global/support/by_product/gm-800/updates_drivers/"
+        ],
+        "notes": ""
+      },
+      {
+        "tier": "Official",
+        "brand": "BOSS",
+        "models": [
+          "GS-10"
+        ],
+        "app": "GS-10 Editor",
+        "platforms": [
+          "Windows",
+          "Mac"
+        ],
+        "sources": [
+          "https://www.boss.info/global/support/by_product/gs-10/updates_drivers/"
+        ],
+        "notes": "Legacy"
+      },
+      {
+        "tier": "Official",
+        "brand": "BOSS",
+        "models": [
+          "GT-001",
+          "GT-100"
+        ],
+        "app": "BOSS TONE STUDIO for GT",
+        "platforms": [
+          "Windows",
+          "Mac"
+        ],
+        "sources": [
+          "https://www.boss.info/global/support/by_product/gt-001/updates_drivers/",
+          "https://www.boss.info/global/support/by_product/gt-100/updates_drivers/"
+        ],
+        "notes": "GT-100 requires system 2.0 or later"
+      },
+      {
+        "tier": "Official",
+        "brand": "BOSS",
+        "models": [
+          "GT-1"
+        ],
+        "app": "BOSS TONE STUDIO for GT-1",
+        "platforms": [
+          "Windows",
+          "Mac"
+        ],
+        "sources": [
+          "https://www.boss.info/global/support/by_product/gt-1/updates_drivers/"
+        ],
+        "notes": ""
+      },
+      {
+        "tier": "Official",
+        "brand": "BOSS",
+        "models": [
+          "GT-1B"
+        ],
+        "app": "BOSS TONE STUDIO for GT-1B",
+        "platforms": [
+          "Windows",
+          "Mac"
+        ],
+        "sources": [
+          "https://www.boss.info/global/support/by_product/gt-1b/updates_drivers/"
+        ],
+        "notes": ""
+      },
+      {
+        "tier": "Official",
+        "brand": "BOSS",
+        "models": [
+          "GT-1000"
+        ],
+        "app": "BOSS TONE STUDIO for GT-1000",
+        "platforms": [
+          "Windows",
+          "Mac",
+          "Android",
+          "iPhone",
+          "iPad"
+        ],
+        "sources": [
+          "https://www.boss.info/global/support/by_product/gt-1000/updates_drivers/",
+          "https://apps.apple.com/id/app/bts-for-gt-1000-ver-4/id1436825022"
+        ],
+        "notes": "Built-in Bluetooth"
+      },
+      {
+        "tier": "Official",
+        "brand": "BOSS",
+        "models": [
+          "GT-1000CORE"
+        ],
+        "app": "BOSS TONE STUDIO for GT-1000",
+        "platforms": [
+          "Windows",
+          "Mac"
+        ],
+        "sources": [
+          "https://www.boss.info/global/support/by_product/gt-1000core/updates_drivers/"
+        ],
+        "notes": ""
+      },
+      {
+        "tier": "Official",
+        "brand": "BOSS",
+        "models": [
+          "GT-Pro"
+        ],
+        "app": "GT-Pro Editor",
+        "platforms": [
+          "Windows",
+          "Mac"
+        ],
+        "sources": [
+          "https://www.boss.info/global/support/by_product/gt-pro/updates_drivers/"
+        ],
+        "notes": "Legacy"
+      },
+      {
+        "tier": "Official",
+        "brand": "BOSS",
+        "models": [
+          "GX-1",
+          "GX-1B"
+        ],
+        "app": "BOSS TONE STUDIO for GX-1",
+        "platforms": [
+          "Windows",
+          "Mac",
+          "Android",
+          "iPhone",
+          "iPad"
+        ],
+        "sources": [
+          "https://www.boss.info/global/support/by_product/gx-1/updates_drivers/",
+          "https://www.boss.info/global/support/by_product/gx-1b/updates_drivers/",
+          "https://apps.apple.com/us/app/bts-for-gx-1/id6747702340?platform=ipad",
+          "https://articles.boss.info/boss-tone-studio-with-gx-1/"
+        ],
+        "notes": "Built-in Bluetooth"
+      },
+      {
+        "tier": "Official",
+        "brand": "BOSS",
+        "models": [
+          "GX-10"
+        ],
+        "app": "BOSS TONE STUDIO for GX-10",
+        "platforms": [
+          "Windows",
+          "Mac",
+          "Android",
+          "iPhone",
+          "iPad"
+        ],
+        "sources": [
+          "https://www.boss.info/global/support/by_product/gx-10/updates_drivers/",
+          "https://apps.apple.com/us/app/bts-for-gx-10/id6504162234",
+          "https://www.boss.info/id/products/gx-10/support/"
+        ],
+        "notes": "Mobile requires BT-DUAL"
+      },
+      {
+        "tier": "Official",
+        "brand": "BOSS",
+        "models": [
+          "GX-100"
+        ],
+        "app": "BOSS TONE STUDIO for GX-100",
+        "platforms": [
+          "Windows",
+          "Mac",
+          "Android",
+          "iPhone",
+          "iPad"
+        ],
+        "sources": [
+          "https://www.boss.info/global/support/by_product/gx-100/updates_drivers/",
+          "https://apps.apple.com/id/app/bts-for-gx-100/id1593790368?platform=vision",
+          "https://www.boss.info/id/products/gx-100/"
+        ],
+        "notes": "Mobile requires BT-DUAL"
+      },
+      {
+        "tier": "Official",
+        "brand": "BOSS",
+        "models": [
+          "KATANA:GO"
+        ],
+        "app": "BOSS TONE STUDIO for KATANA:GO",
+        "platforms": [
+          "Android",
+          "iPhone",
+          "iPad"
+        ],
+        "sources": [
+          "https://www.boss.info/global/products/katana-go/support/",
+          "https://apps.apple.com/us/app/bts-for-katana-go/id6469464648"
+        ],
+        "notes": ""
+      },
+      {
+        "tier": "Official",
+        "brand": "BOSS",
+        "models": [
+          "ME-80"
+        ],
+        "app": "BOSS TONE STUDIO for ME-80",
+        "platforms": [
+          "Windows",
+          "Mac"
+        ],
+        "sources": [
+          "https://www.boss.info/global/support/by_product/me-80/updates_drivers/"
+        ],
+        "notes": ""
+      },
+      {
+        "tier": "Official",
+        "brand": "BOSS",
+        "models": [
+          "ME-90"
+        ],
+        "app": "BOSS TONE STUDIO for ME-90",
+        "platforms": [
+          "Windows",
+          "Mac",
+          "Android",
+          "iPhone",
+          "iPad"
+        ],
+        "sources": [
+          "https://www.boss.info/global/support/by_product/me-90/updates_drivers/",
+          "https://apps.apple.com/id/app/bts-for-me-90/id6449756026?platform=watch"
+        ],
+        "notes": "Mobile requires BT-DUAL"
+      },
+      {
+        "tier": "Official",
+        "brand": "BOSS",
+        "models": [
+          "ME-90B"
+        ],
+        "app": "BOSS TONE STUDIO for ME-90B",
+        "platforms": [
+          "Windows",
+          "Mac",
+          "Android",
+          "iPhone",
+          "iPad"
+        ],
+        "sources": [
+          "https://www.boss.info/global/support/by_product/me-90b/updates_drivers/",
+          "https://apps.apple.com/id/app/bts-for-me-90b/id6479009398?platform=ipad"
+        ],
+        "notes": "Mobile requires BT-DUAL"
+      },
+      {
+        "tier": "Official",
+        "brand": "BOSS",
+        "models": [
+          "MS-3"
+        ],
+        "app": "MS-3 Editor / Librarian",
+        "platforms": [
+          "Windows",
+          "Mac"
+        ],
+        "sources": [
+          "https://www.boss.info/global/support/by_product/ms-3/updates_drivers/"
+        ],
+        "notes": ""
+      },
+      {
+        "tier": "Official",
+        "brand": "BOSS",
+        "models": [
+          "Pocket GT"
+        ],
+        "app": "BOSS TONE STUDIO for Pocket GT",
+        "platforms": [
+          "Windows",
+          "Mac",
+          "Android",
+          "iPhone",
+          "iPad"
+        ],
+        "sources": [
+          "https://www.boss.info/global/support/by_product/pocket-gt/updates_drivers/",
+          "https://apps.apple.com/us/app/bts-for-pocket-gt/id1514065093",
+          "https://www.boss.info/id/products/pocket-gt/"
+        ],
+        "notes": ""
+      },
+      {
+        "tier": "Official",
+        "brand": "BOSS",
+        "models": [
+          "VE-500"
+        ],
+        "app": "VE-500 Editor",
+        "platforms": [
+          "Windows",
+          "Mac"
+        ],
+        "sources": [
+          "https://www.boss.info/global/support/by_product/ve-500/updates_drivers/"
+        ],
+        "notes": ""
+      },
+      {
+        "tier": "Official",
+        "brand": "Darkglass",
+        "models": [
+          "Anagram"
+        ],
+        "app": "Darkglass Suite",
+        "platforms": [
+          "Windows",
+          "Mac"
+        ],
+        "sources": [
+          "https://www.darkglass.com/en-int/products/darkglass-suite"
+        ],
+        "notes": ""
+      },
+      {
+        "tier": "Official",
+        "brand": "DigiTech",
+        "models": [
+          "BP355",
+          "RP150",
+          "RP155",
+          "RP250",
+          "RP255"
+        ],
+        "app": "X-Edit",
+        "platforms": [
+          "Windows",
+          "Mac"
+        ],
+        "sources": [
+          "https://digitech.com/software-downloads/"
+        ],
+        "notes": "Legacy"
+      },
+      {
+        "tier": "Official",
+        "brand": "DigiTech",
+        "models": [
+          "GNX3"
+        ],
+        "app": "GenEdit",
+        "platforms": [
+          "Windows"
+        ],
+        "sources": [
+          "https://digitech.com/software-downloads/"
+        ],
+        "notes": "Legacy"
+      },
+      {
+        "tier": "Official",
+        "brand": "DigiTech",
+        "models": [
+          "GNX4"
+        ],
+        "app": "X-Edit",
+        "platforms": [
+          "Windows"
+        ],
+        "sources": [
+          "https://digitech.com/software-downloads/"
+        ],
+        "notes": "Legacy"
+      },
+      {
+        "tier": "Official",
+        "brand": "DigiTech",
+        "models": [
+          "RP350",
+          "RP355",
+          "RP500",
+          "RP1000"
+        ],
+        "app": "X-Edit",
+        "platforms": [
+          "Windows",
+          "Mac"
+        ],
+        "sources": [
+          "https://digitech.com/software-downloads/"
+        ],
+        "notes": "Legacy"
+      },
+      {
+        "tier": "Official",
+        "brand": "DigiTech",
+        "models": [
+          "RP360XP"
+        ],
+        "app": "Nexus",
+        "platforms": [
+          "Windows",
+          "Mac"
+        ],
+        "sources": [
+          "https://digitech.com/software-downloads/"
+        ],
+        "notes": "Legacy. Mac version predates Catalina"
+      },
+      {
+        "tier": "Official",
+        "brand": "DK",
+        "models": [
+          "iE-350",
+          "iE-550"
+        ],
+        "app": "DKit",
+        "platforms": [
+          "Android",
+          "iPhone",
+          "iPad"
+        ],
+        "sources": [
+          "https://apps.apple.com/id/app/dkit/id6738170601",
+          "https://www.dk-music.cn/col.jsp?id=110"
+        ],
+        "notes": ""
+      },
+      {
+        "tier": "Official",
+        "brand": "Donner",
+        "models": [
+          "Arena2000"
+        ],
+        "app": "Arena2000",
+        "platforms": [
+          "Android",
+          "iPhone"
+        ],
+        "sources": [
+          "https://apps.apple.com/us/app/arena-2000/id1611298022",
+          "https://play.google.com/store/apps/details?hl=en&id=com.rantion.effector.arena2k"
+        ],
+        "notes": ""
+      },
+      {
+        "tier": "Official",
+        "brand": "Donner",
+        "models": [
+          "Arena2000"
+        ],
+        "app": "Generic Donner Control",
+        "platforms": [
+          "Windows",
+          "Mac"
+        ],
+        "sources": [
+          "https://eu.donnermusic.com/pages/download",
+          "https://www.swamp.net.au/assets/brochures/DN-EC1790.pdf#page=12",
+          "https://de.donnermusic.com/products/donner-arena-2000-modelling-multi-effect-pedal"
+        ],
+        "notes": "Mac compatibility varies by version"
+      },
+      {
+        "tier": "Official",
+        "brand": "Eventide",
+        "models": [
+          "H9 Max"
+        ],
+        "app": "H9 Control",
+        "platforms": [
+          "Windows",
+          "Mac",
+          "Android",
+          "iPhone",
+          "iPad"
+        ],
+        "sources": [
+          "https://www.eventideaudio.com/software/h9-control-app/",
+          "https://apps.apple.com/id/app/h9-control/id568128041?platform=vision"
+        ],
+        "notes": ""
+      },
+      {
+        "tier": "Official",
+        "brand": "Eventide",
+        "models": [
+          "H90"
+        ],
+        "app": "Eventide Control",
+        "platforms": [
+          "Windows",
+          "Mac",
+          "iPad"
+        ],
+        "sources": [
+          "https://www.eventideaudio.com/software/eventide-control/"
+        ],
+        "notes": "Formerly H90 Control"
+      },
+      {
+        "tier": "Official",
+        "brand": "Fender",
+        "models": [
+          "Mustang Micro Plus"
+        ],
+        "app": "Fender Tone",
+        "platforms": [
+          "Android",
+          "iPhone",
+          "iPad"
+        ],
+        "sources": [
+          "https://support.fender.com/hc/en-gb/articles/42656586637083-What-is-Fender-Tone",
+          "https://apps.apple.com/us/app/fender-tone/id1174113426?platform=ipad"
+        ],
+        "notes": ""
+      },
+      {
+        "tier": "Official",
+        "brand": "Fender",
+        "models": [
+          "Tone Master Pro"
+        ],
+        "app": "Pro Control",
+        "platforms": [
+          "Windows",
+          "Mac"
+        ],
+        "sources": [
+          "https://support.fender.com/hc/en-us/articles/46768129660315-Fender-Tone-Master-Pro-Firmware-and-Pro-Control-App-Updates"
+        ],
+        "notes": ""
+      },
+      {
+        "tier": "Official",
+        "brand": "Flamma",
+        "models": [
+          "FB200",
+          "FG200",
+          "FX20"
+        ],
+        "app": "Flamma Manager",
+        "platforms": [
+          "Android",
+          "iPhone"
+        ],
+        "sources": [
+          "https://apps.apple.com/us/app/flamma-manager/id6448908020",
+          "https://play.google.com/store/apps/details?hl=en_IE&id=com.mooer.flamma_e100_client",
+          "https://flammainnovation.com/download.html"
+        ],
+        "notes": ""
+      },
+      {
+        "tier": "Official",
+        "brand": "Flamma",
+        "models": [
+          "FX100",
+          "FX150",
+          "FX200"
+        ],
+        "app": "FLAMMA editor",
+        "platforms": [
+          "Windows",
+          "Mac"
+        ],
+        "sources": [
+          "https://flammainnovation.com/download.html"
+        ],
+        "notes": "Use the model-specific package"
+      },
+      {
+        "tier": "Official",
+        "brand": "Fractal Audio",
+        "models": [
+          "AM4"
+        ],
+        "app": "AM4-Edit",
+        "platforms": [
+          "Windows",
+          "Mac"
+        ],
+        "sources": [
+          "https://www.fractalaudio.com/am4-edit/"
+        ],
+        "notes": ""
+      },
+      {
+        "tier": "Official",
+        "brand": "Fractal Audio",
+        "models": [
+          "FM3 MKII Turbo",
+          "FM3 original"
+        ],
+        "app": "FM3-Edit",
+        "platforms": [
+          "Windows",
+          "Mac"
+        ],
+        "sources": [
+          "https://www.fractalaudio.com/fm3-edit/"
+        ],
+        "notes": ""
+      },
+      {
+        "tier": "Official",
+        "brand": "Fractal Audio",
+        "models": [
+          "FM9 MKII Turbo",
+          "FM9 original",
+          "FM9 Turbo"
+        ],
+        "app": "FM9-Edit",
+        "platforms": [
+          "Windows",
+          "Mac"
+        ],
+        "sources": [
+          "https://www.fractalaudio.com/fm9-edit/"
+        ],
+        "notes": ""
+      },
+      {
+        "tier": "Official",
+        "brand": "Fractal Audio",
+        "models": [
+          "VP4"
+        ],
+        "app": "VP4-Edit",
+        "platforms": [
+          "Windows",
+          "Mac"
+        ],
+        "sources": [
+          "https://www.fractalaudio.com/vp4-edit/"
+        ],
+        "notes": ""
+      },
+      {
+        "tier": "Official",
+        "brand": "GFI System",
+        "models": [
+          "Solis Ventus"
+        ],
+        "app": "SV Studio",
+        "platforms": [
+          "Windows",
+          "Mac"
+        ],
+        "sources": [
+          "https://gfisystem.com/downloads/solis-ventus"
+        ],
+        "notes": ""
+      },
+      {
+        "tier": "Official",
+        "brand": "GFI System",
+        "models": [
+          "Synesthesia"
+        ],
+        "app": "SymmLab",
+        "platforms": [
+          "Windows",
+          "Mac"
+        ],
+        "sources": [
+          "https://gfisystem.com/downloads/synesthesia"
+        ],
+        "notes": ""
+      },
+      {
+        "tier": "Official",
+        "brand": "Harley Benton",
+        "models": [
+          "DNAfx GiT Core"
+        ],
+        "app": "DNAfx GiT Core editor",
+        "platforms": [
+          "Windows",
+          "Mac"
+        ],
+        "sources": [
+          "https://harleybenton.com/product/dnafx-git-core/"
+        ],
+        "notes": ""
+      },
+      {
+        "tier": "Official",
+        "brand": "HeadRush",
+        "models": [
+          "Core",
+          "Flex Prime",
+          "Prime"
+        ],
+        "app": "HeadRush Remote",
+        "platforms": [
+          "Web"
+        ],
+        "sources": [
+          "https://support.headrushfx.com/en/support/solutions/articles/69000844140-is-revalver-5-a-software-editor-for-the-headrush-prime-hardware-",
+          "https://cdn.inmusicbrands.com/Software/SGEE/5/READ%20ME%20-%20HeadRush%20Core%20Firmware%20Update%20Instructions%20v5.0.0.pdf#page=5",
+          "https://cdn.inmusicbrands.com/Software/SGEE/52/HeadRush%20Flex%20Prime%20-%20User%20Guide%20-%20v5.2.0.pdf#page=68",
+          "https://cdn.inmusicbrands.com/HeadRush/FW/4/Finalized%20User%20Guides/HeadRush%20Prime%20-%20User%20Guide%20-%20v4.0.0.pdf#page=65"
+        ],
+        "notes": "Served by the pedal over Wi-Fi"
+      },
+      {
+        "tier": "Official",
+        "brand": "Hotone",
+        "models": [
+          "Ampero II MP-350",
+          "Ampero II Stage MP-380",
+          "Ampero II Stomp MP-300"
+        ],
+        "app": "Ampero II",
+        "platforms": [
+          "Windows",
+          "Mac"
+        ],
+        "sources": [
+          "https://www.hotone.com/support/2"
+        ],
+        "notes": ""
+      },
+      {
+        "tier": "Official",
+        "brand": "Hotone",
+        "models": [
+          "Ampero II Stage MP-380"
+        ],
+        "app": "Ampero II Stage",
+        "platforms": [
+          "Android",
+          "iPhone",
+          "iPad"
+        ],
+        "sources": [
+          "https://apps.apple.com/us/app/ampero-ii-stage/id6474100710",
+          "https://www.hotone.com/products/multi-effects/Ampero%20II%20Stage"
+        ],
+        "notes": ""
+      },
+      {
+        "tier": "Official",
+        "brand": "Hotone",
+        "models": [
+          "Ampero Mini MP-50",
+          "Ampero MP-100",
+          "Ampero One MP-80"
+        ],
+        "app": "Ampero Editor",
+        "platforms": [
+          "Windows",
+          "Mac"
+        ],
+        "sources": [
+          "https://www.hotone.com/support/2"
+        ],
+        "notes": ""
+      },
+      {
+        "tier": "Official",
+        "brand": "IK Multimedia",
+        "models": [
+          "TONEX ONE",
+          "TONEX Pedal"
+        ],
+        "app": "TONEX Editor",
+        "platforms": [
+          "Windows",
+          "Mac"
+        ],
+        "sources": [
+          "https://ikmultimedia.com/en-us/products/tonex-editor"
+        ],
+        "notes": ""
+      },
+      {
+        "tier": "Official",
+        "brand": "JOYO",
+        "models": [
+          "GEM BOX III"
+        ],
+        "app": "JOYO Studio",
+        "platforms": [
+          "Windows",
+          "Mac"
+        ],
+        "sources": [
+          "https://www.joyoaudio.com/product/85.html?productCateId=76"
+        ],
+        "notes": ""
+      },
+      {
+        "tier": "Official",
+        "brand": "Kemper",
+        "models": [
+          "PROFILER Head MK2",
+          "PROFILER PowerHead MK2",
+          "PROFILER PowerRack MK2",
+          "PROFILER Rack MK2"
+        ],
+        "app": "Rig Manager",
+        "platforms": [
+          "Windows",
+          "Mac",
+          "Android",
+          "iPhone",
+          "iPad",
+          "Fire OS"
+        ],
+        "sources": [
+          "https://www.kemper-amps.com/rig-manager"
+        ],
+        "notes": "Mobile requires an external Wi-Fi router"
+      },
+      {
+        "tier": "Official",
+        "brand": "Kemper",
+        "models": [
+          "PROFILER Player",
+          "PROFILER Stage MK2"
+        ],
+        "app": "Rig Manager",
+        "platforms": [
+          "Windows",
+          "Mac",
+          "Android",
+          "iPhone",
+          "iPad",
+          "Fire OS"
+        ],
+        "sources": [
+          "https://www.kemper-amps.com/rig-manager"
+        ],
+        "notes": "USB on desktop, Wi-Fi on mobile"
+      },
+      {
+        "tier": "Official",
+        "brand": "Korg",
+        "models": [
+          "AX3000B"
+        ],
+        "app": "AX3000B Sound Editor",
+        "platforms": [
+          "Windows",
+          "Mac"
+        ],
+        "sources": [
+          "https://www.korg.com/us/support/download/product/1/27/"
+        ],
+        "notes": "Legacy"
+      },
+      {
+        "tier": "Official",
+        "brand": "Korg",
+        "models": [
+          "AX3000G"
+        ],
+        "app": "AX3000G Sound Editor",
+        "platforms": [
+          "Windows",
+          "Mac"
+        ],
+        "sources": [
+          "https://www.korg.com/us/support/download/product/1/28/"
+        ],
+        "notes": "Legacy"
+      },
+      {
+        "tier": "Official",
+        "brand": "Korg",
+        "models": [
+          "PANDORA stomp"
+        ],
+        "app": "PANDORA mini / stomp Sound Editor",
+        "platforms": [
+          "Windows",
+          "Mac"
+        ],
+        "sources": [
+          "https://www.korg.com/us/support/download/product/0/246/"
+        ],
+        "notes": "Legacy"
+      },
+      {
+        "tier": "Official",
+        "brand": "LEKATO",
+        "models": [
+          "ME-01"
+        ],
+        "app": "M-EFCS",
+        "platforms": [
+          "Windows",
+          "Mac",
+          "Android",
+          "iPhone",
+          "iPad"
+        ],
+        "sources": [
+          "https://lekatodeal.com/en-br/products/lekato-me-01-multi-effects-processor-guitar-pedal-w-6-effects-modules-80-presets-20-irs",
+          "https://apps.apple.com/id/app/m-efcs/id6470352068"
+        ],
+        "notes": ""
+      },
+      {
+        "tier": "Official",
+        "brand": "Lexicon",
+        "models": [
+          "MX200",
+          "MX300",
+          "MX400"
+        ],
+        "app": "MX-Edit",
+        "platforms": [
+          "Windows",
+          "Mac"
+        ],
+        "sources": [
+          "https://adn.harmanpro.com/product_documents/documents/916_1515793555/MX300_Manual_18-0473V-E_original.pdf",
+          "https://lexiconpro.com/en-US/products/mx300/downloads_and_docs",
+          "https://lexiconpro.com/en-US/softwares/mx-edit-v2-2-0-mac-os-x"
+        ],
+        "notes": "Legacy"
+      },
+      {
+        "tier": "Official",
+        "brand": "Line 6",
+        "models": [
+          "AMPLIFi FX100"
+        ],
+        "app": "AMPLIFi Remote",
+        "platforms": [
+          "Android",
+          "iPhone",
+          "iPad"
+        ],
+        "sources": [
+          "https://apps.apple.com/us/app/amplifi-remote/id763131639?platform=ipad",
+          "https://kb.line6.com/amplifi-remote-advanced-routing-feature"
+        ],
+        "notes": "Bluetooth"
+      },
+      {
+        "tier": "Official",
+        "brand": "Line 6",
+        "models": [
+          "Floor POD Plus"
+        ],
+        "app": "Vyzex Floor POD Plus",
+        "platforms": [],
+        "sources": [
+          "https://line6.com/customtone/help/editors.html",
+          "https://kb.line6.com/floor-pod-floor-pod-plus-faq"
+        ],
+        "notes": "Legacy MIDI editor. OS support unconfirmed"
+      },
+      {
+        "tier": "Official",
+        "brand": "Line 6",
+        "models": [
+          "Helix Floor",
+          "Helix LT",
+          "HX Effects",
+          "HX Stomp",
+          "HX Stomp XL"
+        ],
+        "app": "HX Edit",
+        "platforms": [
+          "Windows",
+          "Mac"
+        ],
+        "sources": [
+          "https://line6.com/software/",
+          "https://line6.com/data/6/0a00051aff0e673cd37585ccd/application/pdf/HX%20Edit%20Pilots%20Guide%203.80%20-%20English%20.pdf"
+        ],
+        "notes": ""
+      },
+      {
+        "tier": "Official",
+        "brand": "Line 6",
+        "models": [
+          "Helix Stadium XL Floor"
+        ],
+        "app": "Helix Stadium App",
+        "platforms": [
+          "Windows",
+          "Mac"
+        ],
+        "sources": [
+          "https://line6.com/software/",
+          "https://manuals.line6.com/en/helix-stadium/live/helix-stadium-edit-application",
+          "https://manuals.line6.com/en/helix-stadium/v1.5/helix-stadium-edit-application"
+        ],
+        "notes": "USB or Wi-Fi, installed app"
+      },
+      {
+        "tier": "Official",
+        "brand": "Line 6",
+        "models": [
+          "Pocket POD"
+        ],
+        "app": "Vyzex Pocket POD",
+        "platforms": [
+          "Windows",
+          "Mac"
+        ],
+        "sources": [
+          "https://line6.com/software/index.html?submit_form=set"
+        ],
+        "notes": "**DISCONTINUED**"
+      },
+      {
+        "tier": "Official",
+        "brand": "Line 6",
+        "models": [
+          "POD Express Bass",
+          "POD Express Guitar"
+        ],
+        "app": "POD Express Edit",
+        "platforms": [
+          "Windows",
+          "Mac",
+          "Android",
+          "iPhone",
+          "iPad"
+        ],
+        "sources": [
+          "https://apps.apple.com/id/app/pod-express-edit/id6504572519?platform=ipad",
+          "https://line6.com/software/index.html?hardware=All&os=All&submit_form=set"
+        ],
+        "notes": "Firmware 2.00 or later"
+      },
+      {
+        "tier": "Official",
+        "brand": "Line 6",
+        "models": [
+          "POD Go",
+          "POD Go Wireless"
+        ],
+        "app": "POD Go Edit",
+        "platforms": [
+          "Windows",
+          "Mac"
+        ],
+        "sources": [
+          "https://line6.com/software/"
+        ],
+        "notes": ""
+      },
+      {
+        "tier": "Official",
+        "brand": "Line 6",
+        "models": [
+          "POD HD300",
+          "POD HD400",
+          "POD HD500",
+          "POD HD500X"
+        ],
+        "app": "POD HD Edit",
+        "platforms": [
+          "Windows",
+          "Mac"
+        ],
+        "sources": [
+          "https://line6.com/software/",
+          "https://line6.com/software/index.html?submit_form=set"
+        ],
+        "notes": "Legacy. Choose the exact HD model"
+      },
+      {
+        "tier": "Official",
+        "brand": "Line 6",
+        "models": [
+          "POD X3 Live",
+          "POD XT Live"
+        ],
+        "app": "GearBox",
+        "platforms": [
+          "Windows",
+          "Mac"
+        ],
+        "sources": [
+          "https://line6.com/software/?name=GearBox&submit_form=set"
+        ],
+        "notes": "Legacy"
+      },
+      {
+        "tier": "Official",
+        "brand": "M-VAVE",
+        "models": [
+          "ANN Blackbox",
+          "MK-20",
+          "MK-300",
+          "Pocket Amp"
+        ],
+        "app": "M-EFCS",
+        "platforms": [
+          "Windows",
+          "Mac",
+          "Android",
+          "iPhone",
+          "iPad"
+        ],
+        "sources": [
+          "https://www.cuvave.com/download",
+          "https://apps.apple.com/id/app/m-efcs/id6470352068"
+        ],
+        "notes": ""
+      },
+      {
+        "tier": "Official",
+        "brand": "M-VAVE",
+        "models": [
+          "CUBE BABY AC",
+          "CUBE BABY BASS",
+          "CUBE BABY electric"
+        ],
+        "app": "CubeSuite",
+        "platforms": [
+          "Windows",
+          "Mac"
+        ],
+        "sources": [
+          "https://www.cuvave.com/download"
+        ],
+        "notes": "**DISCONTINUED** · No longer maintained"
+      },
+      {
+        "tier": "Official",
+        "brand": "M-VAVE",
+        "models": [
+          "TANK MINI",
+          "TANK-B",
+          "TANK-G",
+          "TANK-PRO"
+        ],
+        "app": "M-EFCS",
+        "platforms": [
+          "Windows",
+          "Mac",
+          "Android",
+          "iPhone",
+          "iPad"
+        ],
+        "sources": [
+          "https://www.cuvave.com/download",
+          "https://apps.apple.com/id/app/m-efcs/id6470352068"
+        ],
+        "notes": "See model manuals for mobile support"
+      },
+      {
+        "tier": "Official",
+        "brand": "MOD Audio",
+        "models": [
+          "Duo",
+          "Duo X",
+          "Dwarf"
+        ],
+        "app": "MOD Web GUI",
+        "platforms": [
+          "Web"
+        ],
+        "sources": [
+          "https://wiki.mod.audio/wiki/MOD_Web_GUI_User_Guide",
+          "https://wiki.mod.audio/wiki/Bluetooth"
+        ],
+        "notes": "Served by the pedal over USB networking or Bluetooth"
+      },
+      {
+        "tier": "Official",
+        "brand": "MOOER",
+        "models": [
+          "GE100 Pro",
+          "GE100 Pro Li"
+        ],
+        "app": "MOOER Cloud",
+        "platforms": [
+          "Android",
+          "iPhone"
+        ],
+        "sources": [
+          "https://apps.apple.com/id/app/mooer-cloud/id6471785934",
+          "https://media.rockboard.de/Artikell_PDF/Manual_PDF/Mooer/EN/ME_GE_100_Pro___Pro_Li_Manual_EN.pdf#page=57",
+          "https://www.mooeraudio.com/products/244.html"
+        ],
+        "notes": "Bluetooth parameter editing"
+      },
+      {
+        "tier": "Official",
+        "brand": "MOOER",
+        "models": [
+          "GE100 Pro",
+          "GE100 Pro Li"
+        ],
+        "app": "MOOER Studio",
+        "platforms": [
+          "Windows",
+          "Mac"
+        ],
+        "sources": [
+          "https://www.mooeraudio.com/Downloads_xq/12.html"
+        ],
+        "notes": ""
+      },
+      {
+        "tier": "Official",
+        "brand": "MOOER",
+        "models": [
+          "GE150 Max",
+          "GE150 Max Li",
+          "GE150 Plus",
+          "GE150 Plus Li",
+          "GE150 Pro",
+          "GE150 Pro Li"
+        ],
+        "app": "MOOER Studio",
+        "platforms": [
+          "Windows",
+          "Mac"
+        ],
+        "sources": [
+          "https://www.mooeraudio.com/Downloads_xq/6.html"
+        ],
+        "notes": ""
+      },
+      {
+        "tier": "Official",
+        "brand": "MOOER",
+        "models": [
+          "GE150 original"
+        ],
+        "app": "MOOER Studio for GE150",
+        "platforms": [
+          "Windows",
+          "Mac"
+        ],
+        "sources": [
+          "https://www.mooeraudio.com/product/GE150-228.html"
+        ],
+        "notes": ""
+      },
+      {
+        "tier": "Official",
+        "brand": "MOOER",
+        "models": [
+          "GE200 original"
+        ],
+        "app": "GE200 editor",
+        "platforms": [
+          "Windows",
+          "Mac"
+        ],
+        "sources": [
+          "https://www.mooeraudio.com/product/GE200--48.html"
+        ],
+        "notes": ""
+      },
+      {
+        "tier": "Official",
+        "brand": "MOOER",
+        "models": [
+          "GE200 Plus",
+          "GE200 Plus Li"
+        ],
+        "app": "MOOER Studio",
+        "platforms": [
+          "Windows",
+          "Mac"
+        ],
+        "sources": [
+          "https://www.mooeraudio.com/Downloads_xq/9.html",
+          "https://www.mooeraudio.com/products/232.html",
+          "https://cdn.rockboard.de/nos/Artikell_PDF/Manual_PDF/Mooer/EN/GE200_Plus_Manual_EN.pdf#page=38"
+        ],
+        "notes": "[Web preset management](https://www.mooeraudio.com/products/232.html) advertised. Browser parameter editing unconfirmed"
+      },
+      {
+        "tier": "Official",
+        "brand": "MOOER",
+        "models": [
+          "GE200 Pro",
+          "GE200 Pro Li"
+        ],
+        "app": "MOOER Studio",
+        "platforms": [
+          "Windows",
+          "Mac"
+        ],
+        "sources": [
+          "https://www.mooeraudio.com/Downloads_xq/5.html"
+        ],
+        "notes": ""
+      },
+      {
+        "tier": "Official",
+        "brand": "MOOER",
+        "models": [
+          "GE250"
+        ],
+        "app": "GE250 editor",
+        "platforms": [
+          "Windows",
+          "Mac"
+        ],
+        "sources": [
+          "https://www.mooeraudio.com/product/GE250-232.html"
+        ],
+        "notes": ""
+      },
+      {
+        "tier": "Official",
+        "brand": "MOOER",
+        "models": [
+          "GE300",
+          "GE300 Lite"
+        ],
+        "app": "MOOER Studio",
+        "platforms": [
+          "Windows",
+          "Mac"
+        ],
+        "sources": [
+          "https://www.mooeraudio.com/product/GE300-223.html",
+          "https://www.mooeraudio.com/product/GE300Lite-239.html"
+        ],
+        "notes": ""
+      },
+      {
+        "tier": "Official",
+        "brand": "MOOER",
+        "models": [
+          "GE1000",
+          "GE1000 Li"
+        ],
+        "app": "MOOER Studio",
+        "platforms": [
+          "Windows",
+          "Mac"
+        ],
+        "sources": [
+          "https://www.mooeraudio.com/Downloads_xq/4.html"
+        ],
+        "notes": ""
+      },
+      {
+        "tier": "Official",
+        "brand": "MOOER",
+        "models": [
+          "GS1000",
+          "GS1000 Li"
+        ],
+        "app": "MOOER Studio",
+        "platforms": [
+          "Windows",
+          "Mac"
+        ],
+        "sources": [
+          "https://www.mooeraudio.com/Downloads_xq/7.html"
+        ],
+        "notes": ""
+      },
+      {
+        "tier": "Official",
+        "brand": "MOOER",
+        "models": [
+          "Prime M1",
+          "Prime M2",
+          "Prime P1",
+          "Prime P2",
+          "Prime S1"
+        ],
+        "app": "MOOER Prime",
+        "platforms": [
+          "Android",
+          "iPhone"
+        ],
+        "sources": [
+          "https://apps.apple.com/al/app/mooer-prime/id1599677290?platform=ipad",
+          "https://www.mooeraudio.com/Downloads_xq/2.html"
+        ],
+        "notes": ""
+      },
+      {
+        "tier": "Official",
+        "brand": "Neural DSP",
+        "models": [
+          "Nano Cortex"
+        ],
+        "app": "Cortex Cloud",
+        "platforms": [
+          "Android",
+          "iPhone"
+        ],
+        "sources": [
+          "https://neuraldsp.com/getting-started/using-the-cortex-cloud-app-with-nano-cortex",
+          "https://apps.apple.com/us/app/cortex-cloud/id1484938666?platform=watch"
+        ],
+        "notes": ""
+      },
+      {
+        "tier": "Official",
+        "brand": "Neural DSP",
+        "models": [
+          "Quad Cortex"
+        ],
+        "app": "Quad Cortex Control",
+        "platforms": [
+          "Windows",
+          "Mac"
+        ],
+        "sources": [
+          "https://neuraldsp.com/quad-cortex-control"
+        ],
+        "notes": ""
+      },
+      {
+        "tier": "Official",
+        "brand": "NUX",
+        "models": [
+          "Amp Academy Stomp"
+        ],
+        "app": "NUX Audio",
+        "platforms": [
+          "Windows",
+          "Mac"
+        ],
+        "sources": [
+          "https://nuxaudio.com/product/ampacademystomp/"
+        ],
+        "notes": "Match the editor to the firmware. Earlier releases used Monarch"
+      },
+      {
+        "tier": "Official",
+        "brand": "NUX",
+        "models": [
+          "Cerberus NME-3"
+        ],
+        "app": "Cerberus Editor",
+        "platforms": [
+          "Windows",
+          "Mac"
+        ],
+        "sources": [
+          "https://nuxaudio.com/product/cerberus/"
+        ],
+        "notes": ""
+      },
+      {
+        "tier": "Official",
+        "brand": "NUX",
+        "models": [
+          "MG-30",
+          "MG-300 MKII",
+          "MG-400"
+        ],
+        "app": "QuickTone",
+        "platforms": [
+          "Windows",
+          "Mac"
+        ],
+        "sources": [
+          "https://nuxaudio.com/product/mg30/",
+          "https://nuxaudio.com/product/mg300mkii/",
+          "https://nuxaudio.com/product/mg400/"
+        ],
+        "notes": "GEN2 firmware needs GEN2 QuickTone"
+      },
+      {
+        "tier": "Official",
+        "brand": "NUX",
+        "models": [
+          "MG-50Li"
+        ],
+        "app": "NUX Audio",
+        "platforms": [
+          "Windows",
+          "Mac",
+          "Android",
+          "iPhone",
+          "iPad"
+        ],
+        "sources": [
+          "https://nuxaudio.com/product/mg50li/",
+          "https://apps.apple.com/us/app/nux-audio/id6744304964?platform=watch"
+        ],
+        "notes": "Mobile via NBT-1"
+      },
+      {
+        "tier": "Official",
+        "brand": "NUX",
+        "models": [
+          "MG-101",
+          "MG-300 original"
+        ],
+        "app": "QuickTone",
+        "platforms": [
+          "Windows",
+          "Mac"
+        ],
+        "sources": [
+          "https://nuxaudio.com/product/mg101/",
+          "https://nuxaudio.com/product/mg300/"
+        ],
+        "notes": ""
+      },
+      {
+        "tier": "Official",
+        "brand": "NUX",
+        "models": [
+          "Mighty Plug MP-2",
+          "Mighty Plug Pro MP-3"
+        ],
+        "app": "MightyAmp",
+        "platforms": [
+          "Android",
+          "iPhone",
+          "iPad"
+        ],
+        "sources": [
+          "https://apps.apple.com/us/app/mightyamp/id1029822466?platform=vision",
+          "https://nuxaudio.com/product/mightyplugpro/",
+          "https://nuxaudio.com/product/mightyplug/"
+        ],
+        "notes": ""
+      },
+      {
+        "tier": "Official",
+        "brand": "NUX",
+        "models": [
+          "Mighty Plug Pro MP-3"
+        ],
+        "app": "Mighty Editor",
+        "platforms": [
+          "Windows",
+          "Mac"
+        ],
+        "sources": [
+          "https://nuxaudio.com/product/mightyplugpro/"
+        ],
+        "notes": ""
+      },
+      {
+        "tier": "Official",
+        "brand": "NUX",
+        "models": [
+          "TRIDENT NME-5"
+        ],
+        "app": "Trident Editor",
+        "platforms": [
+          "Windows",
+          "Mac"
+        ],
+        "sources": [
+          "https://nuxaudio.com/product/trident/"
+        ],
+        "notes": ""
+      },
+      {
+        "tier": "Official",
+        "brand": "Sonicake",
+        "models": [
+          "Matribox II Pro QME-200"
+        ],
+        "app": "Matribox II Pro editor",
+        "platforms": [
+          "Windows",
+          "Mac"
+        ],
+        "sources": [
+          "https://www.sonicake.com/pages/matribox-ii-pro-software-firmware-1"
+        ],
+        "notes": ""
+      },
+      {
+        "tier": "Official",
+        "brand": "Sonicake",
+        "models": [
+          "Matribox II QME-100"
+        ],
+        "app": "Matribox II editor",
+        "platforms": [
+          "Windows",
+          "Mac"
+        ],
+        "sources": [
+          "https://www.sonicake.com/products/matribox-ii"
+        ],
+        "notes": ""
+      },
+      {
+        "tier": "Official",
+        "brand": "Sonicake",
+        "models": [
+          "Matribox QME-50"
+        ],
+        "app": "Matribox editor",
+        "platforms": [
+          "Windows",
+          "Mac"
+        ],
+        "sources": [
+          "https://www.sonicake.com/pages/matribox-software-firmware-download"
+        ],
+        "notes": ""
+      },
+      {
+        "tier": "Official",
+        "brand": "Sonicake",
+        "models": [
+          "Pocket Master QME-10"
+        ],
+        "app": "Pocket Master Manager",
+        "platforms": [
+          "Windows",
+          "Mac"
+        ],
+        "sources": [
+          "https://www.sonicake.com/pages/pocket-master-software-firmware-download-qme-10"
+        ],
+        "notes": ""
+      },
+      {
+        "tier": "Official",
+        "brand": "Sonicake",
+        "models": [
+          "Pocket Master QME-10",
+          "Smart Box QME-20"
+        ],
+        "app": "SONICLINK",
+        "platforms": [
+          "Android",
+          "iPhone",
+          "iPad"
+        ],
+        "sources": [
+          "https://apps.apple.com/id/app/soniclink/id6596747219?platform=watch",
+          "https://www.sonicake.com/pages/pocket-master-software-firmware-download-qme-10",
+          "https://www.sonicake.com/pages/smart-box-software-firmware-download-qme-20"
+        ],
+        "notes": ""
+      },
+      {
+        "tier": "Official",
+        "brand": "Sonicake",
+        "models": [
+          "Smart Box QME-20"
+        ],
+        "app": "Smart Box editor",
+        "platforms": [
+          "Windows",
+          "Mac"
+        ],
+        "sources": [
+          "https://www.sonicake.com/pages/smart-box-software-firmware-download-qme-20"
+        ],
+        "notes": ""
+      },
+      {
+        "tier": "Official",
+        "brand": "Soran",
+        "models": [
+          "Dual Stomp",
+          "Dual Stomp Lite",
+          "Tiny Stomp"
+        ],
+        "app": "Stomp Manager",
+        "platforms": [
+          "Windows",
+          "Mac",
+          "Android",
+          "iPhone",
+          "iPad"
+        ],
+        "sources": [
+          "https://www.soranaudio.com/Download.html",
+          "https://apps.apple.com/us/app/stomp-manager/id6754264644?platform=watch"
+        ],
+        "notes": ""
+      },
+      {
+        "tier": "Official",
+        "brand": "TC Electronic",
+        "models": [
+          "M350"
+        ],
+        "app": "M350 AU/VST editor",
+        "platforms": [],
+        "sources": [
+          "https://service-tcgroup.tcelectronic.com/media/M350_Cutsheet_web.pdf#page=1"
+        ],
+        "notes": "Legacy plug-in. OS support unconfirmed"
+      },
+      {
+        "tier": "Official",
+        "brand": "TC Electronic",
+        "models": [
+          "PLETHORA X3",
+          "PLETHORA X5"
+        ],
+        "app": "TonePrint",
+        "platforms": [
+          "Windows",
+          "Mac",
+          "Android",
+          "iPhone",
+          "iPad"
+        ],
+        "sources": [
+          "https://www.tcelectronic.com/en/toneprints-download",
+          "https://apps.apple.com/id/app/toneprint/id432767616",
+          "https://tcelectronic.com/en/products/0709-AIS",
+          "https://www.tcelectronic.com/ja/products/0709-AIK"
+        ],
+        "notes": "Edit individual TonePrints"
+      },
+      {
+        "tier": "Official",
+        "brand": "Valeton",
+        "models": [
+          "GP-5"
+        ],
+        "app": "Valeton Suite",
+        "platforms": [
+          "Android",
+          "iPhone",
+          "iPad"
+        ],
+        "sources": [
+          "https://apps.apple.com/id/app/valeton-suite/id6739420888?platform=watch",
+          "https://shop.valeton.net/products/gp-5"
+        ],
+        "notes": "Desktop editing claims conflict with the manual"
+      },
+      {
+        "tier": "Official",
+        "brand": "Valeton",
+        "models": [
+          "GP-50"
+        ],
+        "app": "Valeton Suite",
+        "platforms": [
+          "Android",
+          "iPhone",
+          "iPad"
+        ],
+        "sources": [
+          "https://apps.apple.com/id/app/valeton-suite/id6739420888?platform=watch",
+          "https://shop.valeton.net/products/gp-50"
+        ],
+        "notes": "Desktop file management confirmed"
+      },
+      {
+        "tier": "Official",
+        "brand": "Valeton",
+        "models": [
+          "GP-100"
+        ],
+        "app": "GP-100 editor",
+        "platforms": [
+          "Windows",
+          "Mac"
+        ],
+        "sources": [
+          "https://www.valeton.net/product/gp-100/"
+        ],
+        "notes": ""
+      },
+      {
+        "tier": "Official",
+        "brand": "Valeton",
+        "models": [
+          "GP-150"
+        ],
+        "app": "GP-150 desktop editor",
+        "platforms": [
+          "Windows",
+          "Mac"
+        ],
+        "sources": [
+          "https://www.valeton.net/product/gp-150/"
+        ],
+        "notes": "USB Normal mode"
+      },
+      {
+        "tier": "Official",
+        "brand": "Valeton",
+        "models": [
+          "GP-150",
+          "GP-180"
+        ],
+        "app": "Valeton Suite",
+        "platforms": [
+          "Android",
+          "iPhone",
+          "iPad"
+        ],
+        "sources": [
+          "https://apps.apple.com/id/app/valeton-suite/id6739420888?platform=watch",
+          "https://www.valeton.net/product/gp-150/",
+          "https://www.valeton.net/product/gp-180/"
+        ],
+        "notes": "Bluetooth"
+      },
+      {
+        "tier": "Official",
+        "brand": "Valeton",
+        "models": [
+          "GP-180"
+        ],
+        "app": "GP-180 desktop editor",
+        "platforms": [
+          "Windows",
+          "Mac"
+        ],
+        "sources": [
+          "https://www.valeton.net/product/gp-180/"
+        ],
+        "notes": "USB Normal mode"
+      },
+      {
+        "tier": "Official",
+        "brand": "Valeton",
+        "models": [
+          "GP-200",
+          "GP-200JR",
+          "GP-200LT"
+        ],
+        "app": "GP-200 Editor",
+        "platforms": [
+          "Windows",
+          "Mac"
+        ],
+        "sources": [
+          "https://www.valeton.net/product/gp-200/"
+        ],
+        "notes": ""
+      },
+      {
+        "tier": "Official",
+        "brand": "VING",
+        "models": [
+          "Flybro FB-100"
+        ],
+        "app": "VING",
+        "platforms": [
+          "iPhone",
+          "iPad"
+        ],
+        "sources": [
+          "https://apps.apple.com/id/app/ving/id6740554685?platform=ipad",
+          "https://www.musicving.com/static/upload/file/20250214/1739510370426771.pdf#page=8"
+        ],
+        "notes": ""
+      },
+      {
+        "tier": "Official",
+        "brand": "VOX",
+        "models": [
+          "ToneLab LE"
+        ],
+        "app": "ToneLab LE Sound Editor",
+        "platforms": [
+          "Windows",
+          "Mac"
+        ],
+        "sources": [
+          "https://voxamps.com/wp-content/uploads/2024/05/ToneLabLE_OM_J2.pdf",
+          "https://www.softpile.com/tonelab-le-sound-editor",
+          "https://www.voxshowroom.com/ct/manuals/ToneLabLE_OwnersManual.pdf"
+        ],
+        "notes": "Legacy MIDI editor"
+      },
+      {
+        "tier": "Official",
+        "brand": "VOX",
+        "models": [
+          "ToneLab SE"
+        ],
+        "app": "ToneLabSE Sound Editor",
+        "platforms": [],
+        "sources": [
+          "https://voxamps.com/wp-content/uploads/2022/03/ToneLabSE_OM_J1.pdf",
+          "https://www.voxshowroom.com/ct/manuals/TonelabSE_OwnersManual.pdf#page=12"
+        ],
+        "notes": "Legacy MIDI editor. OS support unconfirmed"
+      },
+      {
+        "tier": "Official",
+        "brand": "Yamaha",
+        "models": [
+          "Magicstomp Acoustic",
+          "Magicstomp Bass",
+          "Magicstomp Guitar MK2",
+          "Magicstomp original Guitar"
+        ],
+        "app": "Sound Editor for MAGICSTOMP",
+        "platforms": [
+          "Windows",
+          "Mac"
+        ],
+        "sources": [
+          "https://usa.yamaha.com/files/download/other_assets/6/333336/magicstomp_bass_se_en.pdf",
+          "https://data.yamaha.com/files/download/other_assets/3/334073/magicstomp_mk2_en.pdf#page=23"
+        ],
+        "notes": "Legacy Windows and classic Mac OS"
+      },
+      {
+        "tier": "Official",
+        "brand": "Yamaha",
+        "models": [
+          "SPX2000"
+        ],
+        "app": "SPX2000 Editor",
+        "platforms": [
+          "Windows",
+          "Mac"
+        ],
+        "sources": [
+          "https://usa.yamaha.com/business/audio/products/processors/spx2000/resources.html"
+        ],
+        "notes": ""
+      },
+      {
+        "tier": "Official",
+        "brand": "Zoom",
+        "models": [
+          "A1 FOUR",
+          "A1X FOUR",
+          "B1 FOUR",
+          "B1X FOUR",
+          "G1 FOUR",
+          "G1X FOUR"
+        ],
+        "app": "Guitar Lab",
+        "platforms": [
+          "Windows",
+          "Mac"
+        ],
+        "sources": [
+          "https://zoomcorp.com/en/us/multi-effects/acoustic/A1-FOUR-A1X-FOUR/a1-four-a1x-four-support/",
+          "https://zoomcorp.com/en/us/multi-effects/bass-effects/b1-four-b1x-four/b1b1x-four-support/"
+        ],
+        "notes": ""
+      },
+      {
+        "tier": "Official",
+        "brand": "Zoom",
+        "models": [
+          "B2 FOUR"
+        ],
+        "app": "Handy Guitar Lab for B2 FOUR",
+        "platforms": [
+          "iPhone",
+          "iPad"
+        ],
+        "sources": [
+          "https://zoomcorp.com/en/us/multi-effects/bass-effects/b2-four/b2four-support/"
+        ],
+        "notes": "USB"
+      },
+      {
+        "tier": "Official",
+        "brand": "Zoom",
+        "models": [
+          "B3",
+          "G2.1Nu",
+          "G2Nu",
+          "G3",
+          "G3X",
+          "G5"
+        ],
+        "app": "Edit&Share",
+        "platforms": [
+          "Windows",
+          "Mac"
+        ],
+        "sources": [
+          "https://zoomcorp.com/en/us/multi-effects/guitar-effects/g3/g3-support/",
+          "https://zoomcorp.com/en/us/multi-effects/guitar-effects/g2nu/g2nu-support/"
+        ],
+        "notes": "Legacy"
+      },
+      {
+        "tier": "Official",
+        "brand": "Zoom",
+        "models": [
+          "B3n",
+          "G3n",
+          "G3Xn",
+          "G5n"
+        ],
+        "app": "Guitar Lab",
+        "platforms": [
+          "Windows",
+          "Mac"
+        ],
+        "sources": [
+          "https://zoomcorp.com/en/us/multi-effects/guitar-effects/g3n-g3xn/g3ng3xn-support/",
+          "https://zoomcorp.com/en/us/multi-effects/bass-effects/b3n/b3n-support/",
+          "https://zoomcorp.com/en/us/multi-effects/guitar-effects/zoom-g5n/g5n-support/"
+        ],
+        "notes": ""
+      },
+      {
+        "tier": "Official",
+        "brand": "Zoom",
+        "models": [
+          "B6",
+          "G6",
+          "G11"
+        ],
+        "app": "Guitar Lab",
+        "platforms": [
+          "Windows",
+          "Mac"
+        ],
+        "sources": [
+          "https://zoomcorp.com/en/us/multi-effects/guitar-effects/g6/g6-support/",
+          "https://zoomcorp.com/en/us/multi-effects/bass-effects/b6/b6-support/",
+          "https://zoomcorp.com/en/us/multi-effects/guitar-effects/g11/g11-support/"
+        ],
+        "notes": ""
+      },
+      {
+        "tier": "Official",
+        "brand": "Zoom",
+        "models": [
+          "B6",
+          "G6",
+          "G11"
+        ],
+        "app": "Handy Guitar Lab",
+        "platforms": [
+          "iPhone",
+          "iPad"
+        ],
+        "sources": [
+          "https://zoomcorp.com/en/us/multi-effects/guitar-effects/g6/g6-support/",
+          "https://zoomcorp.com/en/us/multi-effects/bass-effects/b6/b6-support/",
+          "https://zoomcorp.com/en/us/multi-effects/guitar-effects/g11/g11-support/"
+        ],
+        "notes": "Model-specific app. Requires BTA-1"
+      },
+      {
+        "tier": "Official",
+        "brand": "Zoom",
+        "models": [
+          "G2 FOUR",
+          "G2X FOUR"
+        ],
+        "app": "Handy Guitar Lab for G2 FOUR",
+        "platforms": [
+          "Android",
+          "iPhone",
+          "iPad"
+        ],
+        "sources": [
+          "https://zoomcorp.com/en/us/multi-effects/guitar-effects/g2-four-g2x-four/g2four-support/",
+          "https://apps.apple.com/id/app/handy-guitar-lab-for-g2-four/id1623283803"
+        ],
+        "notes": "USB"
+      },
+      {
+        "tier": "Official",
+        "brand": "Zoom",
+        "models": [
+          "G7.1ut"
+        ],
+        "app": "G7.1ut Editor Librarian",
+        "platforms": [
+          "Windows",
+          "Mac"
+        ],
+        "sources": [
+          "https://zoomcorp.com/en/us/multi-effects/guitar-effects/g71ut/g71ut-support/"
+        ],
+        "notes": "Legacy"
+      },
+      {
+        "tier": "Official",
+        "brand": "Zoom",
+        "models": [
+          "MS-50G Plus",
+          "MS-60B Plus",
+          "MS-70CDR Plus",
+          "MS-80IR Plus"
+        ],
+        "app": "Handy Guitar Lab",
+        "platforms": [
+          "iPhone",
+          "iPad"
+        ],
+        "sources": [
+          "https://zoomcorp.com/en/us/multi-effects/multistomp-pedals/ms-50g-plus/ms-50g-support/",
+          "https://zoomcorp.com/en/us/multi-effects/multistomp-pedals/ms-60b-plus/ms-60b-support/",
+          "https://zoomcorp.com/en/us/multi-effects/multistomp-pedals/ms-70cdr-plus/ms-70cdr-plus_support/",
+          "https://zoomcorp.com/en/us/multi-effects/multistomp-pedals/ms-80ir/ms-80ir-plus_support/"
+        ],
+        "notes": "Choose the app for your exact Plus model"
+      },
+      {
+        "tier": "Official",
+        "brand": "Zoom",
+        "models": [
+          "NEURIG"
+        ],
+        "app": "SessionZ Pedal",
+        "platforms": [
+          "Android",
+          "iPhone",
+          "iPad"
+        ],
+        "sources": [
+          "https://apps.apple.com/id/app/sessionz-pedal/id6800752982",
+          "https://zoomcorp.com/en/us/multi-effects/guitar-effects/neurig/neurig_support/"
+        ],
+        "notes": ""
+      },
+      {
+        "tier": "Official",
+        "brand": "Zoom",
+        "models": [
+          "RFX-2000"
+        ],
+        "app": "RFX-2000 patch editor",
+        "platforms": [
+          "Windows",
+          "Mac"
+        ],
+        "sources": [
+          "https://zoomcorp.com/media/documents/E_RFX2000.pdf#page=24"
+        ],
+        "notes": "Legacy CD-ROM"
+      },
+      {
+        "tier": "Community",
+        "brand": "Alesis",
+        "models": [
+          "MIDIverb 4"
+        ],
+        "app": "Midi Quest 13",
+        "platforms": [
+          "Windows",
+          "Mac"
+        ],
+        "sources": [
+          "https://squest.com/Products/MidiQuest13/Instruments/AlesisMidiVerbIV/index.html"
+        ],
+        "notes": "Listed as MidiVerb IV"
+      },
+      {
+        "tier": "Community",
+        "brand": "Behringer",
+        "models": [
+          "Bass V-AMP",
+          "Bass V-AMP PRO",
+          "V-AMP 2"
+        ],
+        "app": "iVAMP",
+        "platforms": [
+          "Mac"
+        ],
+        "sources": [
+          "https://ivamp.macupdate.com/",
+          "https://ivamp.apponic.com/mac/"
+        ],
+        "notes": "Legacy Mac OS X, via MIDI"
+      },
+      {
+        "tier": "Community",
+        "brand": "Behringer",
+        "models": [
+          "V-AMP 2"
+        ],
+        "app": "V-amplio Pro",
+        "platforms": [
+          "Mac"
+        ],
+        "sources": [
+          "https://www.440audio.com/en/software/d9725-Elucid-Software/"
+        ],
+        "notes": "Legacy Mac OS X"
+      },
+      {
+        "tier": "Community",
+        "brand": "Behringer",
+        "models": [
+          "V-AMP 3"
+        ],
+        "app": "iVAMP",
+        "platforms": [
+          "Mac"
+        ],
+        "sources": [
+          "https://ivamp.apponic.com/mac/"
+        ],
+        "notes": "Legacy Mac OS X, via MIDI"
+      },
+      {
+        "tier": "Community",
+        "brand": "BOSS",
+        "models": [
+          "GT-1",
+          "GT-1B",
+          "GT-3",
+          "GT-5",
+          "GT-6",
+          "GT-8"
+        ],
+        "app": "Fx FloorBoard",
+        "platforms": [
+          "Windows",
+          "Mac",
+          "Linux"
+        ],
+        "sources": [
+          "https://sourceforge.net/projects/fxfloorboard/",
+          "https://sourceforge.net/projects/fxfloorboard/files/"
+        ],
+        "notes": "Choose the exact model"
+      },
+      {
+        "tier": "Community",
+        "brand": "BOSS",
+        "models": [
+          "GT-001",
+          "GT-10",
+          "GT-10B",
+          "GT-100",
+          "GT-Pro"
+        ],
+        "app": "Fx FloorBoard",
+        "platforms": [
+          "Windows",
+          "Mac",
+          "Linux"
+        ],
+        "sources": [
+          "https://sourceforge.net/projects/fxfloorboard/"
+        ],
+        "notes": "Choose the exact model"
+      },
+      {
+        "tier": "Community",
+        "brand": "BOSS",
+        "models": [
+          "GT-1"
+        ],
+        "app": "Open GT-1 Web Editor",
+        "platforms": [
+          "Web"
+        ],
+        "sources": [
+          "https://github.com/Torugo/open-gt1-web-editor"
+        ],
+        "notes": "Web MIDI over USB"
+      },
+      {
+        "tier": "Community",
+        "brand": "BOSS",
+        "models": [
+          "GT-6"
+        ],
+        "app": "Midi Quest 13",
+        "platforms": [
+          "Windows",
+          "Mac"
+        ],
+        "sources": [
+          "https://squest.com/Products/MidiQuest13/Instruments/RolandBOSSGT-6/index.html"
+        ],
+        "notes": ""
+      },
+      {
+        "tier": "Community",
+        "brand": "BOSS",
+        "models": [
+          "GT-1000"
+        ],
+        "app": "Boss GT-1000 Editor Redux",
+        "platforms": [
+          "Windows",
+          "Mac",
+          "Linux"
+        ],
+        "sources": [
+          "https://github.com/cp1975-byte/boss-gt1000-editor-redux"
+        ],
+        "notes": "Uses Windows editor files. Mac device access and patch writes untested"
+      },
+      {
+        "tier": "Community",
+        "brand": "BOSS",
+        "models": [
+          "GX-100"
+        ],
+        "app": "OpenGX100 Editor",
+        "platforms": [
+          "Mac"
+        ],
+        "sources": [
+          "https://github.com/lucasbossle/OpenGX100-Editor"
+        ],
+        "notes": "Requires the installed BOSS editor"
+      },
+      {
+        "tier": "Community",
+        "brand": "BOSS",
+        "models": [
+          "ME-25"
+        ],
+        "app": "ME-25-Edit",
+        "platforms": [
+          "Windows",
+          "Mac",
+          "Linux"
+        ],
+        "sources": [
+          "https://sourceforge.net/projects/fxfloorboard/files/ME-25_Edit/"
+        ],
+        "notes": ""
+      },
+      {
+        "tier": "Community",
+        "brand": "BOSS",
+        "models": [
+          "SE-50"
+        ],
+        "app": "Midi Quest 13",
+        "platforms": [
+          "Windows",
+          "Mac"
+        ],
+        "sources": [
+          "https://squest.com/Products/MidiQuest13/Instruments/RolandBOSSSE-50/index.html"
+        ],
+        "notes": ""
+      },
+      {
+        "tier": "Community",
+        "brand": "Darkglass",
+        "models": [
+          "Anagram"
+        ],
+        "app": "Anagram App",
+        "platforms": [
+          "Windows",
+          "Mac",
+          "Linux",
+          "Android",
+          "Web"
+        ],
+        "sources": [
+          "https://github.com/jordaobass/anagram_app"
+        ],
+        "notes": "Linux build from source. Intel Mac experimental"
+      },
+      {
+        "tier": "Community",
+        "brand": "Fractal Audio",
+        "models": [
+          "FM3 MKII Turbo",
+          "FM3 original"
+        ],
+        "app": "FracPad III",
+        "platforms": [
+          "Android",
+          "iPhone",
+          "iPad"
+        ],
+        "sources": [
+          "https://apps.apple.com/id/app/fracpad-iii/id1436855580",
+          "https://fracpad.e-junkie.com/product/1596900"
+        ],
+        "notes": ""
+      },
+      {
+        "tier": "Community",
+        "brand": "Fractal Audio",
+        "models": [
+          "FM9 MKII Turbo",
+          "FM9 original",
+          "FM9 Turbo"
+        ],
+        "app": "FracPad III",
+        "platforms": [
+          "iPhone",
+          "iPad"
+        ],
+        "sources": [
+          "https://apps.apple.com/id/app/fracpad-iii/id1436855580"
+        ],
+        "notes": ""
+      },
+      {
+        "tier": "Community",
+        "brand": "Hotone",
+        "models": [
+          "Ampero II Stage MP-380"
+        ],
+        "app": "Hompero Studio",
+        "platforms": [
+          "Windows",
+          "Android",
+          "Web"
+        ],
+        "sources": [
+          "https://github.com/geppo1988/hompero-studio"
+        ],
+        "notes": ""
+      },
+      {
+        "tier": "Community",
+        "brand": "Hotone",
+        "models": [
+          "Ampero Mini MP-50"
+        ],
+        "app": "Ampero Editor for iOS",
+        "platforms": [
+          "iPhone",
+          "iPad"
+        ],
+        "sources": [
+          "https://github.com/stnxxxx/ampero_editor_ios_port"
+        ],
+        "notes": "Build from source"
+      },
+      {
+        "tier": "Community",
+        "brand": "Hotone",
+        "models": [
+          "Ampero Mini MP-50"
+        ],
+        "app": "HSM Ampero Mini Editor",
+        "platforms": [
+          "Mac",
+          "Linux",
+          "Web"
+        ],
+        "sources": [
+          "https://github.com/hsmariotti/HSM_AMPERO_MINI_EDITOR"
+        ],
+        "notes": "Stock 2.2 or HSM Studio. Linux tested only in a container"
+      },
+      {
+        "tier": "Community",
+        "brand": "IK Multimedia",
+        "models": [
+          "TONEX ONE"
+        ],
+        "app": "TONEX ONE Control",
+        "platforms": [
+          "Web"
+        ],
+        "sources": [
+          "https://github.com/mdegani/tonex-one-control"
+        ],
+        "notes": "Web Serial"
+      },
+      {
+        "tier": "Community",
+        "brand": "IK Multimedia",
+        "models": [
+          "TONEX ONE"
+        ],
+        "app": "TXOne-Studio",
+        "platforms": [
+          "Web"
+        ],
+        "sources": [
+          "https://github.com/yvr-vibe/txone-studio"
+        ],
+        "notes": ""
+      },
+      {
+        "tier": "Community",
+        "brand": "Line 6",
+        "models": [
+          "Helix Floor",
+          "HX Stomp"
+        ],
+        "app": "fretwire",
+        "platforms": [
+          "Linux"
+        ],
+        "sources": [
+          "https://github.com/john-baxter-dev/fretwire"
+        ],
+        "notes": ""
+      },
+      {
+        "tier": "Community",
+        "brand": "Line 6",
+        "models": [
+          "HX Stomp"
+        ],
+        "app": "OpenHX",
+        "platforms": [
+          "Windows",
+          "Mac",
+          "Linux"
+        ],
+        "sources": [
+          "https://github.com/allansomensi/openhx"
+        ],
+        "notes": "Block editing verified on HX Stomp"
+      },
+      {
+        "tier": "Community",
+        "brand": "Line 6",
+        "models": [
+          "HX Stomp XL"
+        ],
+        "app": "HXLinux",
+        "platforms": [
+          "Linux"
+        ],
+        "sources": [
+          "https://github.com/Scrouik/hxlinux"
+        ],
+        "notes": ""
+      },
+      {
+        "tier": "Community",
+        "brand": "Line 6",
+        "models": [
+          "POD Go"
+        ],
+        "app": "OpenPODGo",
+        "platforms": [
+          "Mac",
+          "Linux"
+        ],
+        "sources": [
+          "https://github.com/agarat/openpodgo"
+        ],
+        "notes": ""
+      },
+      {
+        "tier": "Community",
+        "brand": "M-VAVE",
+        "models": [
+          "ANN Blackbox"
+        ],
+        "app": "BlackBox Web Editor",
+        "platforms": [
+          "Web"
+        ],
+        "sources": [
+          "https://github.com/gabrielyandev/boxblackweb"
+        ],
+        "notes": "USB MIDI or Bluetooth"
+      },
+      {
+        "tier": "Community",
+        "brand": "M-VAVE",
+        "models": [
+          "ANN Blackbox"
+        ],
+        "app": "BlackboxEdit",
+        "platforms": [
+          "Web"
+        ],
+        "sources": [
+          "https://github.com/jvsobrinho/mvave-blackbox-edit"
+        ],
+        "notes": "Web Bluetooth"
+      },
+      {
+        "tier": "Community",
+        "brand": "M-VAVE",
+        "models": [
+          "CUBE BABY AC"
+        ],
+        "app": "Cube Baby AC Editor",
+        "platforms": [
+          "Linux"
+        ],
+        "sources": [
+          "https://github.com/walbertfreitas/cubebaby-editor"
+        ],
+        "notes": ""
+      },
+      {
+        "tier": "Community",
+        "brand": "M-VAVE",
+        "models": [
+          "MK-300"
+        ],
+        "app": "mvave",
+        "platforms": [
+          "Mac"
+        ],
+        "sources": [
+          "https://github.com/jpfaria/mvave"
+        ],
+        "notes": "Archived repository · Python command line"
+      },
+      {
+        "tier": "Community",
+        "brand": "M-VAVE",
+        "models": [
+          "TANK-G"
+        ],
+        "app": "MultiFX Editor",
+        "platforms": [
+          "Linux"
+        ],
+        "sources": [
+          "https://github.com/rmsramos/multifx-editor"
+        ],
+        "notes": ""
+      },
+      {
+        "tier": "Community",
+        "brand": "M-VAVE",
+        "models": [
+          "TANK-G"
+        ],
+        "app": "Tonka",
+        "platforms": [
+          "Android"
+        ],
+        "sources": [
+          "https://github.com/harleybong/tankfree"
+        ],
+        "notes": "V2 hardware"
+      },
+      {
+        "tier": "Community",
+        "brand": "M-VAVE",
+        "models": [
+          "TANK-PRO"
+        ],
+        "app": "Pedal Editor by Mr.Tee",
+        "platforms": [
+          "Mac",
+          "iPhone",
+          "iPad",
+          "Web"
+        ],
+        "sources": [
+          "https://github.com/tdolder/Pedal-Editor-for-M-Vave-Tank-Pro-std-firmware"
+        ],
+        "notes": "Stock firmware 40 tested by developer. Build iPhone and iPad apps with Xcode"
+      },
+      {
+        "tier": "Community",
+        "brand": "MOOER",
+        "models": [
+          "GE150 original"
+        ],
+        "app": "ge150-linux",
+        "platforms": [
+          "Linux"
+        ],
+        "sources": [
+          "https://github.com/wh01s17/ge150-linux"
+        ],
+        "notes": ""
+      },
+      {
+        "tier": "Community",
+        "brand": "MOOER",
+        "models": [
+          "GE150 original"
+        ],
+        "app": "GE150Plus",
+        "platforms": [
+          "Linux"
+        ],
+        "sources": [
+          "https://github.com/alukin/ge150-linux"
+        ],
+        "notes": "For the original GE150"
+      },
+      {
+        "tier": "Community",
+        "brand": "Neural DSP",
+        "models": [
+          "Nano Cortex"
+        ],
+        "app": "Nano Cortex Editor by AJs-Creations",
+        "platforms": [
+          "Windows",
+          "Mac",
+          "Linux"
+        ],
+        "sources": [
+          "https://github.com/AJs-Creations/nano-cortex-editor"
+        ],
+        "notes": "Windows and Linux hardware tests pending"
+      },
+      {
+        "tier": "Community",
+        "brand": "Neural DSP",
+        "models": [
+          "Nano Cortex"
+        ],
+        "app": "Nano Cortex Editor by DrD85",
+        "platforms": [
+          "Mac",
+          "Web"
+        ],
+        "sources": [
+          "https://github.com/DrD85/nano-cortex-editor"
+        ],
+        "notes": "Bluetooth"
+      },
+      {
+        "tier": "Community",
+        "brand": "Neural DSP",
+        "models": [
+          "Nano Cortex"
+        ],
+        "app": "NanoDesk",
+        "platforms": [
+          "Windows",
+          "Mac",
+          "Linux"
+        ],
+        "sources": [
+          "https://github.com/grliszas14/NanoDesk-releases"
+        ],
+        "notes": ""
+      },
+      {
+        "tier": "Community",
+        "brand": "NUX",
+        "models": [
+          "MG-101"
+        ],
+        "app": "MG101 Studio",
+        "platforms": [
+          "Windows",
+          "Mac",
+          "Linux"
+        ],
+        "sources": [
+          "https://github.com/gohyperdev/mg101-studio",
+          "https://github.com/gohyperdev/mg101-studio/releases"
+        ],
+        "notes": "Development build"
+      },
+      {
+        "tier": "Community",
+        "brand": "NUX",
+        "models": [
+          "Mighty Plug MP-2",
+          "Mighty Plug Pro MP-3"
+        ],
+        "app": "Mightier Amp",
+        "platforms": [
+          "Android"
+        ],
+        "sources": [
+          "https://github.com/tuntorius/mightier_amp",
+          "https://play.google.com/store/apps/details?hl=en-US&id=com.tuntori.mightieramp"
+        ],
+        "notes": ""
+      },
+      {
+        "tier": "Community",
+        "brand": "Roland",
+        "models": [
+          "GR-55"
+        ],
+        "app": "GR55 Studio",
+        "platforms": [
+          "Web"
+        ],
+        "sources": [
+          "https://github.com/danielroyo/gr55-studio"
+        ],
+        "notes": "Web MIDI"
+      },
+      {
+        "tier": "Community",
+        "brand": "Roland",
+        "models": [
+          "GR-55"
+        ],
+        "app": "GR-55FloorBoard",
+        "platforms": [
+          "Windows",
+          "Mac",
+          "Linux"
+        ],
+        "sources": [
+          "https://sourceforge.net/projects/fxfloorboard/files/GR-55FloorBoard/"
+        ],
+        "notes": ""
+      },
+      {
+        "tier": "Community",
+        "brand": "Roland",
+        "models": [
+          "GR-55"
+        ],
+        "app": "RigBench",
+        "platforms": [
+          "Web"
+        ],
+        "sources": [
+          "https://github.com/Guilheeeeeeerme/rigbench"
+        ],
+        "notes": ""
+      },
+      {
+        "tier": "Community",
+        "brand": "Roland",
+        "models": [
+          "VT-4"
+        ],
+        "app": "VeeteeFour",
+        "platforms": [
+          "Mac"
+        ],
+        "sources": [
+          "https://apps.apple.com/us/app/veeteefour/id6502895931?mt=12"
+        ],
+        "notes": ""
+      },
+      {
+        "tier": "Community",
+        "brand": "Sonicake",
+        "models": [
+          "Pocket Master QME-10"
+        ],
+        "app": "GE150Plus",
+        "platforms": [
+          "Linux"
+        ],
+        "sources": [
+          "https://github.com/alukin/ge150-linux"
+        ],
+        "notes": "USB or Bluetooth MIDI"
+      },
+      {
+        "tier": "Community",
+        "brand": "Sonicake",
+        "models": [
+          "Pocket Master QME-10",
+          "Smart Box QME-20"
+        ],
+        "app": "OpenSonicX",
+        "platforms": [
+          "Windows",
+          "Mac",
+          "Linux",
+          "Web"
+        ],
+        "sources": [
+          "https://github.com/fgbona/OpenSonicX"
+        ],
+        "notes": "Also works in a compatible Android browser"
+      },
+      {
+        "tier": "Community",
+        "brand": "Sonicake",
+        "models": [
+          "Pocket Master QME-10"
+        ],
+        "app": "SonicMaster",
+        "platforms": [
+          "Web"
+        ],
+        "sources": [
+          "https://github.com/Skyggedans/SonicMaster"
+        ],
+        "notes": ""
+      },
+      {
+        "tier": "Community",
+        "brand": "Sonicake",
+        "models": [
+          "Smart Box QME-20"
+        ],
+        "app": "Smartbox Editor",
+        "platforms": [
+          "Web"
+        ],
+        "sources": [
+          "https://github.com/klaushofrichter/smartbox-editor"
+        ],
+        "notes": ""
+      },
+      {
+        "tier": "Community",
+        "brand": "TC Electronic",
+        "models": [
+          "M350"
+        ],
+        "app": "TC M350 by Sierra Digital Audio",
+        "platforms": [
+          "Windows",
+          "Mac"
+        ],
+        "sources": [
+          "https://sierradigitalaudio.com/tcm350.html",
+          "https://www.kvraudio.com/product/tc-electronics-m350---reverb-delay-by-sierra-digital-audio"
+        ],
+        "notes": "Standalone editor"
+      },
+      {
+        "tier": "Community",
+        "brand": "TC Electronic",
+        "models": [
+          "NOVA System"
+        ],
+        "app": "NovaManager",
+        "platforms": [
+          "Windows",
+          "Mac",
+          "Linux"
+        ],
+        "sources": [
+          "https://perso.ens-lyon.fr/matthieu.quignard/NovaManager/"
+        ],
+        "notes": "Java"
+      },
+      {
+        "tier": "Community",
+        "brand": "TC-Helicon",
+        "models": [
+          "VoiceLive 3 Extreme"
+        ],
+        "app": "VoiceLive 3 / Extreme Editor",
+        "platforms": [
+          "Windows"
+        ],
+        "sources": [
+          "https://www.voiceliveeditor.com/index.php/editors"
+        ],
+        "notes": ""
+      },
+      {
+        "tier": "Community",
+        "brand": "TC-Helicon",
+        "models": [
+          "VoiceLive Touch 2"
+        ],
+        "app": "VoiceLive Touch 2 Editor",
+        "platforms": [
+          "Windows"
+        ],
+        "sources": [
+          "https://www.voiceliveeditor.com/index.php/editors"
+        ],
+        "notes": ""
+      },
+      {
+        "tier": "Community",
+        "brand": "Valeton",
+        "models": [
+          "GP-5"
+        ],
+        "app": "GP-5 Web Controller",
+        "platforms": [
+          "Web"
+        ],
+        "sources": [
+          "https://github.com/helvecioneto/gp5-wc"
+        ],
+        "notes": "Bluetooth or limited USB MIDI"
+      },
+      {
+        "tier": "Community",
+        "brand": "Valeton",
+        "models": [
+          "GP-5",
+          "GP-50",
+          "GP-150",
+          "GP-180"
+        ],
+        "app": "VLTN Tone Studio",
+        "platforms": [
+          "Windows",
+          "Mac",
+          "Linux",
+          "Web"
+        ],
+        "sources": [
+          "https://github.com/grzmol/VLTN-Tone-Studio",
+          "https://github.com/grzmol/VLTN-Tone-Studio/blob/main/docs/DEVICES.md"
+        ],
+        "notes": ""
+      },
+      {
+        "tier": "Community",
+        "brand": "Valeton",
+        "models": [
+          "GP-100"
+        ],
+        "app": "GP-100 Editor by navytuner",
+        "platforms": [
+          "Linux"
+        ],
+        "sources": [
+          "https://github.com/navytuner/gp100-editor"
+        ],
+        "notes": "USB MIDI"
+      },
+      {
+        "tier": "Community",
+        "brand": "Valeton",
+        "models": [
+          "GP-200"
+        ],
+        "app": "GP200 Custom Editor by Goaltoday",
+        "platforms": [
+          "Windows"
+        ],
+        "sources": [
+          "https://github.com/Goaltoday/GP200_Custom_Editor"
+        ],
+        "notes": "Stock profile or [Goaltoday firmware](https://github.com/Goaltoday/GP-200-FIRMWARE-MODS) for extra features"
+      },
+      {
+        "tier": "Community",
+        "brand": "Valeton",
+        "models": [
+          "GP-200"
+        ],
+        "app": "GP200 Linux",
+        "platforms": [
+          "Linux"
+        ],
+        "sources": [
+          "https://github.com/geordyd/gp200-linux"
+        ],
+        "notes": "In development"
+      },
+      {
+        "tier": "Community",
+        "brand": "Valeton",
+        "models": [
+          "GP-200"
+        ],
+        "app": "GP200 Studio",
+        "platforms": [
+          "Web"
+        ],
+        "sources": [
+          "https://gp200studio.com/guide/overview"
+        ],
+        "notes": "Web MIDI over USB"
+      },
+      {
+        "tier": "Community",
+        "brand": "Valeton",
+        "models": [
+          "GP-200"
+        ],
+        "app": "Live Studio",
+        "platforms": [
+          "Windows",
+          "Mac",
+          "Linux",
+          "Android"
+        ],
+        "sources": [
+          "https://github.com/copperchain-labs/Live-Studio"
+        ],
+        "notes": "Supports stock 1.8.2"
+      },
+      {
+        "tier": "Community",
+        "brand": "Valeton",
+        "models": [
+          "GP-200"
+        ],
+        "app": "Preset Forge",
+        "platforms": [
+          "Web"
+        ],
+        "sources": [
+          "https://github.com/phash/gp200editor"
+        ],
+        "notes": ""
+      },
+      {
+        "tier": "Community",
+        "brand": "Valeton",
+        "models": [
+          "GP-200"
+        ],
+        "app": "ToneCircuit",
+        "platforms": [
+          "Android"
+        ],
+        "sources": [
+          "https://github.com/mel0620/tonecircuit-releases"
+        ],
+        "notes": "USB"
+      },
+      {
+        "tier": "Community",
+        "brand": "Valeton",
+        "models": [
+          "GP-200",
+          "GP-200JR",
+          "GP-200LT"
+        ],
+        "app": "VLTN Tone Studio",
+        "platforms": [
+          "Windows",
+          "Mac",
+          "Linux",
+          "Web"
+        ],
+        "sources": [
+          "https://github.com/grzmol/VLTN-Tone-Studio",
+          "https://github.com/grzmol/VLTN-Tone-Studio/blob/main/docs/DEVICES.md"
+        ],
+        "notes": "[GP-200R and GP-200X also listed](https://github.com/grzmol/VLTN-Tone-Studio/blob/main/docs/DEVICES.md). GP-200 saves may fail verification on Linux"
+      },
+      {
+        "tier": "Community",
+        "brand": "Zoom",
+        "models": [
+          "B1 FOUR",
+          "B1X FOUR",
+          "G1 FOUR",
+          "G1X FOUR"
+        ],
+        "app": "ToneLib Zoom",
+        "platforms": [
+          "Windows",
+          "Mac",
+          "Linux"
+        ],
+        "sources": [
+          "https://tonelib.net/tonelib-zoom-supported-devices.html",
+          "https://www.tonelib.net/downloads.html"
+        ],
+        "notes": ""
+      },
+      {
+        "tier": "Community",
+        "brand": "Zoom",
+        "models": [
+          "B1on",
+          "B1Xon",
+          "G1on",
+          "G1Xon"
+        ],
+        "app": "ToneLib Zoom",
+        "platforms": [
+          "Windows",
+          "Mac",
+          "Linux"
+        ],
+        "sources": [
+          "https://tonelib.net/tonelib-zoom-supported-devices.html",
+          "https://www.tonelib.net/downloads.html"
+        ],
+        "notes": ""
+      },
+      {
+        "tier": "Community",
+        "brand": "Zoom",
+        "models": [
+          "B3n",
+          "G3n",
+          "G3Xn",
+          "G5n"
+        ],
+        "app": "ToneLib Zoom",
+        "platforms": [
+          "Windows",
+          "Mac",
+          "Linux"
+        ],
+        "sources": [
+          "https://tonelib.net/tonelib-zoom-supported-devices.html",
+          "https://www.tonelib.net/downloads.html"
+        ],
+        "notes": ""
+      },
+      {
+        "tier": "Community",
+        "brand": "Zoom",
+        "models": [
+          "G1on",
+          "G1Xon"
+        ],
+        "app": "G1on Editor",
+        "platforms": [
+          "Web"
+        ],
+        "sources": [
+          "https://github.com/angelomiggliori/G1On-Editor"
+        ],
+        "notes": "Web MIDI over USB"
+      },
+      {
+        "tier": "Community",
+        "brand": "Zoom",
+        "models": [
+          "G6"
+        ],
+        "app": "Zoom G6 Control",
+        "platforms": [
+          "Web"
+        ],
+        "sources": [
+          "https://github.com/emapasq/zoom-g6-control"
+        ],
+        "notes": "Web MIDI"
+      },
+      {
+        "tier": "Community",
+        "brand": "Zoom",
+        "models": [
+          "MS-50G",
+          "MS-70CDR"
+        ],
+        "app": "MultiStomp Editor",
+        "platforms": [
+          "Web"
+        ],
+        "sources": [
+          "https://themanro.github.io/ZoomMultistompZDL/",
+          "https://github.com/themanro/ZoomMultistompZDL"
+        ],
+        "notes": "MS-50G 3.10 requires opt-in for writes. MS-70CDR 2.10 tested"
+      },
+      {
+        "tier": "Community",
+        "brand": "Zoom",
+        "models": [
+          "MS-50G",
+          "MS-60B",
+          "MS-70CDR"
+        ],
+        "app": "MultiStomp Studio",
+        "platforms": [
+          "Web"
+        ],
+        "sources": [
+          "https://github.com/KohutYan/multistomp-studio"
+        ],
+        "notes": ""
+      },
+      {
+        "tier": "Community",
+        "brand": "Zoom",
+        "models": [
+          "MS-50G",
+          "MS-60B",
+          "MS-70CDR"
+        ],
+        "app": "ToneLib Zoom",
+        "platforms": [
+          "Windows",
+          "Mac",
+          "Linux"
+        ],
+        "sources": [
+          "https://tonelib.net/tonelib-zoom-supported-devices.html",
+          "https://www.tonelib.net/downloads.html"
+        ],
+        "notes": ""
+      },
+      {
+        "tier": "Community",
+        "brand": "Zoom",
+        "models": [
+          "MS-50G",
+          "MS-60B",
+          "MS-70CDR"
+        ],
+        "app": "zoom-ms-utility",
+        "platforms": [
+          "Windows",
+          "Mac",
+          "Web"
+        ],
+        "sources": [
+          "https://github.com/g200kg/zoom-ms-utility"
+        ],
+        "notes": "Legacy desktop builds"
+      },
+      {
+        "tier": "Community",
+        "brand": "Zoom",
+        "models": [
+          "MS-50G Plus",
+          "MS-60B Plus"
+        ],
+        "app": "Signal Chain",
+        "platforms": [
+          "Web"
+        ],
+        "sources": [
+          "https://github.com/bassmannate/signal-chain"
+        ],
+        "notes": ""
+      },
+      {
+        "tier": "Community",
+        "brand": "Zoom",
+        "models": [
+          "MS-70CDR Plus"
+        ],
+        "app": "Zoom Stomp Editor",
+        "platforms": [
+          "Web"
+        ],
+        "sources": [
+          "https://github.com/drmseq/zoom-stomp-editor"
+        ],
+        "notes": ""
+      },
+      {
+        "tier": "Community",
+        "brand": "Zoom",
+        "models": [
+          "MS-100BT"
+        ],
+        "app": "MS StompCtrl",
+        "platforms": [
+          "Web"
+        ],
+        "sources": [
+          "https://github.com/1njected/ms-stompctrl"
+        ],
+        "notes": "Chrome over Bluetooth. Experimental"
+      },
+      {
+        "tier": "Custom firmware",
+        "brand": "HeadRush",
+        "models": [
+          "MX5"
+        ],
+        "app": "HeadRush Remote",
+        "platforms": [
+          "Web"
+        ],
+        "sources": [
+          "https://github.com/SiulGalvan/ReNexus"
+        ],
+        "notes": "Requires [ReNexus](https://github.com/SiulGalvan/ReNexus) and NexusNET over USB"
+      },
+      {
+        "tier": "Custom firmware",
+        "brand": "HeadRush",
+        "models": [
+          "MX5"
+        ],
+        "app": "MX-Edit",
+        "platforms": [
+          "Windows",
+          "Mac",
+          "Linux"
+        ],
+        "sources": [
+          "https://github.com/TicT4x/MX-Edit"
+        ],
+        "notes": "Requires [MX5 Bridge](https://github.com/TicT4x/MX-Edit) on firmware 2.7"
+      },
+      {
+        "tier": "Custom firmware",
+        "brand": "HeadRush",
+        "models": [
+          "Pedalboard"
+        ],
+        "app": "MX-Edit",
+        "platforms": [
+          "Windows",
+          "Mac",
+          "Linux"
+        ],
+        "sources": [
+          "https://github.com/TicT4x/MX-Edit"
+        ],
+        "notes": "Requires [Pedalboard Bridge beta](https://github.com/TicT4x/MX-Edit#headrush-pedalboard-beta)"
+      },
+      {
+        "tier": "Custom firmware",
+        "brand": "M-VAVE",
+        "models": [
+          "ANN Blackbox"
+        ],
+        "app": "BluesBox web editor",
+        "platforms": [
+          "Web"
+        ],
+        "sources": [
+          "https://github.com/Testing7B/BluesBoxSeed"
+        ],
+        "notes": "Requires [BluesBox](https://github.com/Testing7B/BluesBoxSeed)"
+      },
+      {
+        "tier": "Custom firmware",
+        "brand": "M-VAVE",
+        "models": [
+          "ANN Blackbox"
+        ],
+        "app": "OpenPocket web editor",
+        "platforms": [
+          "Web"
+        ],
+        "sources": [
+          "https://github.com/isod89/openpocket"
+        ],
+        "notes": "[OpenPocket](https://github.com/isod89/openpocket) test support"
+      },
+      {
+        "tier": "Custom firmware",
+        "brand": "M-VAVE",
+        "models": [
+          "ANN Blackbox",
+          "TANK MINI",
+          "TANK-B",
+          "TANK-G"
+        ],
+        "app": "UltraRig Editor",
+        "platforms": [
+          "Windows",
+          "Mac",
+          "Linux",
+          "Android",
+          "iPhone"
+        ],
+        "sources": [
+          "https://github.com/manuaguirre9/ultrarig"
+        ],
+        "notes": "Requires [UltraRig](https://github.com/manuaguirre9/ultrarig). Linux beta"
+      },
+      {
+        "tier": "Custom firmware",
+        "brand": "M-VAVE",
+        "models": [
+          "CUBE BABY AC",
+          "CUBE BABY BASS",
+          "CUBE BABY electric"
+        ],
+        "app": "UltraRig Cube editor",
+        "platforms": [
+          "Windows",
+          "Mac",
+          "Linux"
+        ],
+        "sources": [
+          "https://ultrarig.app/cube"
+        ],
+        "notes": "Requires [UltraRig for Cube Baby](https://ultrarig.app/cube)"
+      },
+      {
+        "tier": "Custom firmware",
+        "brand": "M-VAVE",
+        "models": [
+          "Pocket Amp",
+          "TANK-PRO"
+        ],
+        "app": "Lumen Companion",
+        "platforms": [
+          "Windows"
+        ],
+        "sources": [
+          "https://github.com/28spawn/mvave-lumen-os/blob/v0.2.3a/USER_GUIDE.md"
+        ],
+        "notes": "Requires [Lumen OS](https://github.com/28spawn/mvave-lumen-os), Windows x64"
+      },
+      {
+        "tier": "Custom firmware",
+        "brand": "MOOER",
+        "models": [
+          "GE150 original"
+        ],
+        "app": "OpenGE150 web editor",
+        "platforms": [
+          "Web"
+        ],
+        "sources": [
+          "https://github.com/dtnprt/OpenGE150"
+        ],
+        "notes": "Requires [OpenGE150](https://github.com/dtnprt/OpenGE150)"
+      },
+      {
+        "tier": "Custom firmware",
+        "brand": "Valeton",
+        "models": [
+          "GP-200"
+        ],
+        "app": "GP Forge Editor v12",
+        "platforms": [
+          "Web"
+        ],
+        "sources": [
+          "https://github.com/gpforge2026-svg/gpforge/blob/9562f15a74b78fd915eba0f685c8197a17cf7538/editor/GP_Forge_Editor_GP200_12.html"
+        ],
+        "notes": "[GP Forge v65](https://github.com/gpforge2026-svg/gpforge/blob/9562f15a74b78fd915eba0f685c8197a17cf7538/versoes.json) uses a local HTML editor"
+      },
+      {
+        "tier": "Custom firmware",
+        "brand": "Valeton",
+        "models": [
+          "GP-200LT"
+        ],
+        "app": "GP Forge Editor v12",
+        "platforms": [
+          "Web"
+        ],
+        "sources": [
+          "https://github.com/gpforge2026-svg/gpforge/blob/9562f15a74b78fd915eba0f685c8197a17cf7538/editor/GP_Forge_Editor_GP200_12.html"
+        ],
+        "notes": "[GP Forge lt0.41](https://github.com/gpforge2026-svg/gpforge/blob/9562f15a74b78fd915eba0f685c8197a17cf7538/versoes.json) requires editor v9 or later. Firmware tested in emulator only"
+      }
+    ],
+    "catalog_models_without_confirmed_editor": [
+      "Alesis::MicroVerb 4",
+      "Alesis::MIDIverb III",
+      "Alesis::NanoVerb",
+      "Ammoon::PockRock",
+      "Audota::AVE-100",
+      "Behringer::DSP2024P",
+      "Behringer::FX600",
+      "Behringer::FX2000",
+      "Behringer::X V-AMP LX1-X",
+      "BOSS::AD-2",
+      "BOSS::AD-8",
+      "BOSS::AD-10",
+      "BOSS::ME-5",
+      "BOSS::ME-8",
+      "BOSS::ME-20",
+      "BOSS::ME-20B",
+      "BOSS::ME-30",
+      "BOSS::ME-50",
+      "BOSS::ME-50B",
+      "BOSS::ME-70",
+      "BOSS::VE-1",
+      "BOSS::VE-2",
+      "BOSS::VE-5",
+      "BOSS::VE-8",
+      "BOSS::VE-20",
+      "BOSS::VE-22",
+      "CUVAVE::H8",
+      "DemonFX::Dual Mod Workstation",
+      "DigiTech::RP55",
+      "DigiTech::RP70",
+      "DigiTech::RP80",
+      "DigiTech::RP90",
+      "DigiTech::RP200",
+      "Donner::Triple Threat",
+      "EROK::MP-10",
+      "EROK::MP-20",
+      "EROK::Pocket Sonic",
+      "Fender::Mustang Micro",
+      "Flamma::FV02 Doubling",
+      "Flamma::FV03 Character",
+      "Flamma::FV04 Harmony",
+      "Flamma::FV05 Recorder",
+      "Flamma::FX50",
+      "Flamma::FX150b",
+      "HeadRush::Gigboard",
+      "HeadRush::VX5",
+      "JOYO::GEM BOX II",
+      "JOYO::GEM BOX original",
+      "JOYO::R-16 Vocal Lab",
+      "JOYO::Tone Chain TC-1",
+      "JOYO::Tone Chain TC-2",
+      "Keeley::Delay Workstation",
+      "Korg::AX3B",
+      "Korg::AX3G",
+      "Korg::AX5B",
+      "Korg::AX5G",
+      "Korg::AX10B",
+      "Korg::AX10G",
+      "Korg::AX30G",
+      "Korg::AX100G",
+      "Korg::AX1000G",
+      "Korg::AX1500G",
+      "Lexicon::MPX100",
+      "Line 6::HX One",
+      "Line 6::M5",
+      "Line 6::M9",
+      "Line 6::M13",
+      "M-VAVE::MINI-X",
+      "MOOER::Black Truck",
+      "MOOER::GE100 original",
+      "MOOER::Ocean Machine II",
+      "MOOER::Ocean Machine original",
+      "MOOER::PE100",
+      "MOOER::Red Truck",
+      "Mosky::DC5",
+      "Mosky::RC5",
+      "Mosky::RD5",
+      "Mosky::SOL918",
+      "NUX::Atlantic NDR-5",
+      "NUX::MFX-10",
+      "NUX::MG-20",
+      "NUX::MG-100",
+      "NUX::MG-200",
+      "NUX::PG-2",
+      "NUX::Stageman Floor NAP-5",
+      "ROWIN::RE-05 Looper Pro",
+      "Scorpion::KMF-10",
+      "Sonicake::A Factory QDS-04",
+      "Sonicake::B Factory QDS-05",
+      "Sonicake::Black Hammer QCE-30",
+      "Sonicake::Levitate QDS-02",
+      "Sonicake::RockStage QCE-10",
+      "Sonicake::Sonic Wood QCE-50",
+      "Soran::Go Rig B",
+      "Soran::Go Rig II",
+      "TC Electronic::M100",
+      "TC Electronic::M-One XL",
+      "TC-Helicon::Critical Mass",
+      "TC-Helicon::Duplicator",
+      "TC-Helicon::Harmony Singer 2",
+      "TC-Helicon::Mic Mechanic 2",
+      "TC-Helicon::PERFORM-V",
+      "TC-Helicon::PERFORM-VE",
+      "TC-Helicon::PERFORM-VG",
+      "TC-Helicon::PERFORM-VK",
+      "TC-Helicon::Play Acoustic",
+      "TC-Helicon::VoiceLive Play",
+      "TC-Helicon::VoiceTone Create XT",
+      "Tech 21::Acoustic Fly Rig",
+      "Tech 21::Bass Fly Rig v2",
+      "Tech 21::Fly Rig 5 v2",
+      "Valeton::Dapper Acoustic Mini",
+      "Valeton::Dapper Amp Mini",
+      "Valeton::Dapper Bass Mini MES-2",
+      "Valeton::Dapper Bass VES-2",
+      "Valeton::Dapper Dark Mini",
+      "Valeton::Dapper Dark VES-3",
+      "Valeton::Dapper Indie",
+      "Valeton::Dapper MDR",
+      "Valeton::Dapper Mini MES-1",
+      "Valeton::Dapper VES-1",
+      "Valeton::Rushead Max Bass RH-101",
+      "Valeton::Rushead Max RH-100",
+      "VOX::StompLab 1B",
+      "VOX::StompLab 1G",
+      "VOX::StompLab 2B",
+      "VOX::StompLab 2G",
+      "VOX::ToneLab EX",
+      "VOX::ToneLab ST",
+      "Yamaha::AG-Stomp",
+      "Yamaha::DG-Stomp",
+      "Yamaha::REV500",
+      "Yamaha::SPX900",
+      "Yamaha::SPX990",
+      "Yamaha::SPX1000",
+      "Zoom::505 original",
+      "Zoom::505II",
+      "Zoom::506II",
+      "Zoom::606",
+      "Zoom::607",
+      "Zoom::707II",
+      "Zoom::708II",
+      "Zoom::1201",
+      "Zoom::A2",
+      "Zoom::A3",
+      "Zoom::B1X original",
+      "Zoom::B2",
+      "Zoom::B2.1u",
+      "Zoom::G1 original",
+      "Zoom::G1Xnext",
+      "Zoom::G2.1u",
+      "Zoom::GFX-3",
+      "Zoom::GFX-4",
+      "Zoom::GFX-5",
+      "Zoom::GFX-707",
+      "Zoom::RFX-1000",
+      "Zoom::RFX-1100",
+      "Zoom::RFX-2200",
+      "Zoom::V3",
+      "Zoom::V6-SP"
+    ],
+    "unresolved": [
+      "Verify current desktop parameter editing for GP-5, where regional and global documentation differ, and GP-50, where file management is separate.",
+      "Confirm whether the GE200 Plus family web preset manager supports parameter editing and whether the hardware itself hosts it.",
+      "Confirm the desktop platforms of the legacy editors with no marked OS and the published name of the BG300 desktop package.",
+      "Check new evidence for the models without confirmed editors. Preserve firmware, platform and hardware revision distinctions."
+    ]
   }
 }

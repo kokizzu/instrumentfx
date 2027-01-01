@@ -1,6 +1,6 @@
 # Custom firmware for multi-effects processors
 
-[InstrumentFX](README.md) · [Official firmware updates](FIRMWARE-UPDATES.md) · [Web editors](WEB-EDITOR.md) · [Discontinued firmware](#discontinued-firmware)
+[InstrumentFX](README.md) · [Editor apps](EDITOR-APP.md) · [Official firmware updates](FIRMWARE-UPDATES.md) · [Web editors](WEB-EDITOR.md) · [Discontinued firmware](#discontinued-firmware)
 
 Choose a model to see its stock specifications. The numbered entries under each firmware describe what changes, including any features you lose. Firmware links lead to project pages, release notes or demonstrations. Some builds are experimental or available only to their creators.
 

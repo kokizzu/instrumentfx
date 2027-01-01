@@ -1,6 +1,6 @@
 # Web editors hosted by multi-effects processors
 
-[InstrumentFX](README.md) · [Custom firmware](CUSTOM-FIRMWARE.md) · [Kits and DIY processors](#kits-and-diy-processors)
+[InstrumentFX](README.md) · [Editor apps](EDITOR-APP.md) · [Custom firmware](CUSTOM-FIRMWARE.md) · [Kits and DIY processors](#kits-and-diy-processors)
 
 The effects unit serves the editor at its own network address. Open that address in a browser to edit rigs, sounds or pedalboards. Some pedals use the USB cable as a local network link. A separate website such as [GP200 Studio](https://gp200studio.com/guide/overview), which controls a Valeton GP-200 over Web MIDI, falls outside this list.
 
