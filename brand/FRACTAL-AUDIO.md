@@ -26,22 +26,30 @@
 | Field | Sourced finding |
 |---|---|
 | Firmware / first hardware release | 2025-11-24 (manufacturer availability). Manufacturer release notice explicitly gives availability November 24, 2025; regional shipment timing may differ. [launch 1](https://www.fractalaudio.com/downloads/manuals/AM4/251124-Fractal-Audio-Systems-Announces-the-AM4.pdf) |
-| Firmware / latest verification | 2.02 — Latest verified. Current exact-model downloads page lists device firmware 2.02 dated September 2, 2026. DynaCabs 1.09 and AM4-Edit versions are separate products, not device firmware. Installed version untested. [firmware 1](https://www.fractalaudio.com/am4-downloads/) |
-| Firmware / release date | 2026-09-02 (day precision) |
-| Firmware / release-to-update duration | 0.77 years; observed release span, not continuous support or promised future updates. |
-| Firmware / audit date | 2026-11-21; [firmware recap](../FIRMWARE-UPDATES.md). |
-| Pitch / note handling | Pitch present; polyphony unverified. November 2026 Blocks Guide assigns zero dedicated Pitch blocks to AM4, so its Virtual Capo/Whammy/harmonizer modes are not inherited. Reverb has two shifted voices with semitone settings and pitch feedback/direction/position controls; this is reverb processing, not a documented full-guitar transpose mode. Polyphony unverified. [pitch 1](https://www.fractalaudio.com/downloads/manuals/AM4/AM4-Owners-Manual.pdf) [pitch 2](https://www.fractalaudio.com/downloads/manuals/fas-guides/Fractal-Audio-Blocks-Guide.pdf) |
-| Pitch / preset recall | 104 writable presets, four scenes and four channels per block; reverb settings are recalled within that architecture. Hardware recall not tested. |
-| Pitch / DSP resources | One Reverb block within four total processing slots (normally Amp+Cab plus three effects). No incremental pitch/reverb CPU percentage located. Own manual gives a dynamic approximately 85% total ceiling and recommends around 80% before playing; exceeding the safe limit bypasses processing. Reverb quality/density changes load; bypassed blocks still consume CPU. |
-| Pitch / qualifications | No audio tracking, latency or CPU measurement; a pitch detector used as a controller does not establish a transpose algorithm. Current guide names AM4 explicitly; FM3 reverb pitch exclusion is not transferred to AM4. |
+| Firmware / latest verification | 3.00 — Latest verified. Firmware 3.00 requires the separate DynaCabs 1.11 download. It adds a Pitch block with Virtual Capo 2.0 and a NAM Player for A2 captures. AM4-Edit 1.01.01 is the desktop editor. Installed version unknown. [firmware 1](https://www.fractalaudio.com/am4-downloads/) [firmware 2](https://www.youtube.com/watch?v=s5c44bA1T7I) |
+| Firmware / release date | 2026-12-10 (day precision) |
+| Firmware / release-to-update duration | 1.04 years; observed release span, not continuous support or promised future updates. |
+| Firmware / audit date | 2027-01-01; [firmware recap](../FIRMWARE-UPDATES.md). |
+| Pitch / note handling | Pitch present; polyphony unverified. AM4 firmware 3.00 adds the Pitch block with Virtual Capo 2.0. Fractal describes Virtual Capo as polyphonic in its November guide, which predates AM4 support and lists zero AM4 Pitch blocks. Exact 2.0 chord handling and range remain unverified on AM4. The two shifted Reverb voices are separate. [pitch 1](https://www.fractalaudio.com/am4/) [pitch 2](https://www.youtube.com/watch?v=s5c44bA1T7I) [pitch 3](https://www.fractalaudio.com/downloads/manuals/AM4/AM4-Owners-Manual.pdf) [pitch 4](https://www.fractalaudio.com/downloads/manuals/fas-guides/Fractal-Audio-Blocks-Guide.pdf) |
+| Pitch / preset recall | 104 presets with four scenes each and four channels per block. Switching between specific transpositions has not been tested. |
+| Pitch / DSP resources | Four processing slots. The earlier manual describes an approximate 85% dynamic ceiling, recommends about 80% before playing and counts bypassed blocks. Incremental Pitch load on 3.00 unknown. |
+| Pitch / qualifications | No measured latency, chord quality, CPU cost or switching test. The older Reverb evidence and slot list are retained for their original revision. |
 | Pitch / comparison | [Polyphony, presets and DSP recap](../PITCH-SHIFTING.md). |
+
+Firmware and Pitch checked 2027-01-01. The AM4-specific 3.00 release supersedes the November block list for Pitch availability.
+
+Earlier firmware evidence as of 2026-11-21 · Current exact-model downloads page lists device firmware 2.02 dated September 2, 2026. DynaCabs 1.09 and AM4-Edit versions are separate products, not device firmware. Installed version untested.
 
 Sources checked:
 
+- [AM4 firmware downloads](https://www.fractalaudio.com/am4-downloads/) — Firmware 3.00 dated December 10, 2026 requires DynaCabs 1.11. (checked 2027-01-01).
+- [Fractal Audio AM4 firmware 3.00 demonstration](https://www.youtube.com/watch?v=s5c44bA1T7I) — Release-specific demonstration of the added Pitch and NAM Player blocks. (checked 2027-01-01).
 - [Fractal Audio AM4 release announcement, November 24, 2025](https://www.fractalaudio.com/downloads/manuals/AM4/251124-Fractal-Audio-Systems-Announces-the-AM4.pdf) — Exact AM4 release and availability date; 104 presets with four scenes. (Manufacturer original PDF read).
 - [AM4 downloads](https://www.fractalaudio.com/am4-downloads/) — Firmware 2.02 dated September 2, 2026; DynaCabs version separate. (Manufacturer current page read).
 - [AM4 Owner’s Manual v1.0.2, December 16, 2025](https://www.fractalaudio.com/downloads/manuals/AM4/AM4-Owners-Manual.pdf) — Four-block architecture, writable presets/scenes/channels; dynamic CPU ceiling, bypass and reverb resource qualifications. (Manufacturer original PDF text read).
 - [Fractal Audio Blocks Guide, November 2026](https://www.fractalaudio.com/downloads/manuals/fas-guides/Fractal-Audio-Blocks-Guide.pdf) — AM4: zero Pitch blocks, one Reverb block. Reverb includes two shifted voices; FM3-specific exclusion does not name AM4. No polyphony guarantee or incremental CPU percentage. (Manufacturer original PDF text read, pp3 and93–96).
+- [AM4 processing and memory](https://www.fractalaudio.com/am4/) — Pitch includes Virtual Capo 2.0. Up to two NAM A2 players per preset and 128 capture slots. Four blocks, channels and scenes, 104 presets. TONE3000 integration in AM4-Edit. (checked 2027-01-01).
+- [AM4-Edit downloads](https://www.fractalaudio.com/am4-edit/) — Version 1.01.01 for Mac and Windows dated December 10, 2026. (checked 2027-01-01).
 
 <!-- firmware-pitch:Fractal Audio::AM4 ends -->
 
@@ -78,15 +86,15 @@ Admitted 2026-10-28 as an **active partial guitar/bass model**, not fully verifi
 | Simultaneous processing | Integrated **Amp+Cab plus three additional effect slots**, with preset gate/EQ/levels separate. Dynamic85%CPU limit may force bypass; not every combination guaranteed. |
 | Categories / choices | Manual1.0.2: AMP245+ versus product240+; 45+DynaCabs. Other category types: Chorus18, Compressor20+, Delay28, Drive70+, Enhancer3, Filter18, Flanger32, Gate4, GEQ18, PEQ1, Phaser17, Reverb79, Rotary1, Tremolo7, Volume2, Wah9. Drive permits2 instances, other listed categories1; total slots/CPU still constrain. Not a certified firmware2.02 census. |
 | Preset / user memory | **104 writable locations**,26banks×4; supplied factory tones occupy these slots. v1.0.2 pp64–66 names **88 presets,A1–V4**; W1–Z4 are unlisted, not individually confirmed blank. No extra protected factory bank. |
-| Synth / acoustic | Guitar/bass processing documented. Dedicated synth, pitch, acoustic simulator and looper remain unverified. U3 pitch-follow modulation and U4 delay/LFO recipe do not prove pitch shifting or looping. User cabinet IRs are not proof of arbitrary synthesis or capture loading. |
+| Synth / acoustic | Guitar/bass processing documented. Firmware 3.00 adds Pitch with Virtual Capo 2.0. Dedicated synth, acoustic simulator and looper remain unverified. U3 pitch-follow modulation and U4 delay/LFO recipe do not prove pitch shifting or looping. User cabinet IRs are not proof of arbitrary synthesis or capture loading. |
 | Audio I/O / headphones | One unbalanced quarter-inch instrument input; two balancedTRS main outputs; stereoTRS insert send/return tipL/ringR; dedicated3.5mm stereo phones,35Ω output impedance and recommended headphone impedance<600Ω. RCAcoax S/PDIF in/out,48kHzPCM. Headphone power unknown. |
 | Control / USB ports | Two quarter-inch TRS pedal inputs; USB TypeC audio/MIDI. Separate3.5mmTRS TypeA MIDIin/out, configurable merge rather than dedicatedThru, from own specifications. |
 | USB audio / conflict | Product and **ownv1.0.2 USB chapter,p15 explicitly say4×4**;same manual specification,p58 says4total,2in/2out. Internal contradiction remains;actual enumeration untested. Chapter distinguishes processed stereo recording **excluding analog insert**,DI capture,computer playback andcomputer audio throughprocessing. No exact channel-pair map inferred fromflattened diagram. USB2.0,48kHz;not USB-power proof. [Manual](https://www.fractalaudio.com/downloads/manuals/AM4/AM4-Owners-Manual.pdf),checked2026-11-03. |
 | Power | **9VDC1.5A,2.1mm center-negative; internal batteryNone**. USB-powered operation unknown. |
-| IR / NAM / capture | **256 user cabinet slots**,Standard/UltraRes; cab section mixes up to2 DynaCabs or userIRs, with extraCPU cost. Exact file/length limits unknown. NativeNAM,convertedNAM and proprietaryampcapture unverified. |
-| Editor / platforms | **AM4-Edit1.00.09,2026-09-08**,macOS10.13+,Windows11+64-bit mainpackage plus requiredUSBdriver. Separate32-bit link is not equivalent support certification. Full editor/librarian; embeddedFractal-Bot for updates/backups. Mobile/Linux unknown. |
+| IR / NAM / capture | **256 user cabinet slots**,Standard/UltraRes; cab section mixes up to2 DynaCabs or userIRs, with extraCPU cost. Exact file/length limits unknown. [Firmware 3.00 supports NAM A2](https://www.fractalaudio.com/am4/) with 128 capture slots and up to two NAM blocks per preset. Other NAM formats and onboard capture creation remain unverified. |
+| Editor / platforms | **AM4-Edit 1.01.01 (2026-12-10)** with TONE3000 integration, macOS10.13+,Windows11+64-bit mainpackage plus requiredUSBdriver. Separate32-bit link is not equivalent support certification. Full editor/librarian; embeddedFractal-Bot for updates/backups. Mobile/Linux unknown. |
 | Editor / driver host scope | [Own manufacturer download page](https://www.fractalaudio.com/am4-downloads/),checked2026-11-03: required Windows USB driver specifies **Windows11+,x86/x64/ARM**,shared withVP4;older systems unsupported. This is AM4-named driver evidence,not transferred VP4 hardware orARM editor certification. Ownmanualp15 separately lists macOS10.13+,Intel/AppleSilicon,noMacdriver;Windows11 64-bit requiresdriver. No installation orUSB enumeration. |
-| Firmware / scenes | Downloads list **2.02,2026-09-02**; DynaCabs1.09 separately. Manual1.0.2 dated2025-12-16. **4scenes/preset,4channels/block**; channels change subtype/settings, not category, and Amp channels include cab. Modifiers span channels. Installed versions unknown. |
+| Firmware / scenes | Firmware **3.00 (2026-12-10)** requires DynaCabs 1.11. Manual1.0.2 dated2025-12-16. **4scenes/preset,4channels/block**; channels change subtype/settings, not category, and Amp channels include cab. Modifiers span channels. Installed versions unknown. |
 | Routing / output coverage | Split Mode: summedmono outputs,Left withcab/Right without; phones inherit uncabbedRight. Cab moved tochainend. Amp-type changes generally reset cab and load matching model; linking can be disabled or retained for achange. These are routing/cab-persistence facts, not universal EXP coverage of bypass/phones/loops. |
 | Onboard preset navigation | SceneMode hold1 previous/hold4 next; PresetMode taps choose bank slots, holds1/4 changebanks. Custom globalholds separately configurable; assigninghold delays tap untilrelease. |
 | Used IDR | **Unknown**; no qualified exactShopee processor offer established. Seller/item,condition,stock,bundle,warranty,region,voucher and delivered price unknown. |
@@ -135,7 +143,7 @@ Checked 2026-10-28 in [own v1.0.2 manual](https://www.fractalaudio.com/downloads
 | USB conflict | Product advertises4×4; manual specification says4total(2in/2out). Keep model-specific conflict open; no driver enumeration. |
 | CPU / user IR | Appendix specifies85%CPU ceiling,dynamic underplay;excess forcesbypass. **256usercabs**,Standard/UltraRes;not borrowed VP4 IRPlayer architecture. |
 
-[Current downloads](https://www.fractalaudio.com/am4-downloads/) list2.02,2026-09-02,andDynaCabs1.09 separately;not installed-version evidence. Partial lead stays outside active inventory;exactShopee processor,fullprofile andvolume coverage pending. No local download ordevice test.
+[Earlier downloads](https://www.fractalaudio.com/am4-downloads/) listed 2.02,2026-09-02,andDynaCabs1.09 separately;not installed-version evidence. Partial lead stays outside active inventory;exactShopee processor,fullprofile andvolume coverage pending. No local download ordevice test.
 
 ### AM4 — integrated amp/cab architecture and block census
 
@@ -176,7 +184,7 @@ Checked 2026-10-28 against [own v1.0.2 manual](https://www.fractalaudio.com/down
 
 **Split Mode** sums both outputs to mono, with cab simulation onLeft butnotRight, andmoves the cab stage tochainend. Headphones inherit that split,including uncabbedRight. This documents headphone signal content, not globalEXP attenuation ofphones,bypass orloops. Specialtemplate exceptions remain.
 
-[Current AM4-Edit page](https://www.fractalaudio.com/am4-edit) lists **1.00.09,2026-09-08**: macOS10.13+; mainWindows package11+64-bit andrequiredUSBdriver. It also links a32-bit version without equivalent support certification. Full editor/librarian handles presets/usercabs,BlockLibrary,ChannelCopy andSceneSwap;Fractal-Bot updater/backup isembedded. Linux/mobile support unverified; no VP4minimum copied.
+[Earlier AM4-Edit listing](https://www.fractalaudio.com/am4-edit) showed **1.00.09,2026-09-08**: macOS10.13+; mainWindows package11+64-bit andrequiredUSBdriver. It also links a32-bit version without equivalent support certification. Full editor/librarian handles presets/usercabs,BlockLibrary,ChannelCopy andSceneSwap;Fractal-Bot updater/backup isembedded. Linux/mobile support unverified; no VP4minimum copied.
 
 Partial lead remains outside activecounts;exactShopee hardware,import-format limits,source conflicts andvolume coverage remain. No download,installation ordevice test.
 

@@ -95635,7 +95635,7 @@
     "scope": "Explicit uncertainty signals in selected comparison field labels and values only; omissions, stale historical caveats and semantic conflicts need human review. Zero flags never means fully verified.",
     "model_count": 403,
     "models_with_signals": 403,
-    "flagged_field_count": 5590,
+    "flagged_field_count": 5593,
     "models": {
       "Alesis::MIDIverb 4": {
         "link": "brand/ALESIS.md#midiverb-4",
@@ -106746,13 +106746,6 @@
             ]
           },
           {
-            "field": "Preset / user memory",
-            "source": "brand/FRACTAL-AUDIO.md",
-            "signals": [
-              "unknown"
-            ]
-          },
-          {
             "field": "Synth / acoustic",
             "source": "brand/FRACTAL-AUDIO.md",
             "signals": [
@@ -106811,6 +106804,34 @@
           },
           {
             "field": "New IDR",
+            "source": "brand/FRACTAL-AUDIO.md",
+            "signals": [
+              "unknown"
+            ]
+          },
+          {
+            "field": "Expression / switch wiring",
+            "source": "brand/FRACTAL-AUDIO.md",
+            "signals": [
+              "unverified"
+            ]
+          },
+          {
+            "field": "Firmware / latest verification",
+            "source": "brand/FRACTAL-AUDIO.md",
+            "signals": [
+              "unknown"
+            ]
+          },
+          {
+            "field": "Pitch / note handling",
+            "source": "brand/FRACTAL-AUDIO.md",
+            "signals": [
+              "unverified"
+            ]
+          },
+          {
+            "field": "Pitch / DSP resources",
             "source": "brand/FRACTAL-AUDIO.md",
             "signals": [
               "unknown"
@@ -158992,6 +159013,17 @@
         "evidence_basis": "Focused2026-11-03 exact product andown2.7 cumulativehistory reconciliation;not a full fresh four-category audit orPrime transfer."
       },
       {
+        "key": "Fractal Audio::AM4",
+        "canonical": "brand/FRACTAL-AUDIO.md#am4",
+        "synth": "Dedicated synth unverified",
+        "pitch": "Pitch block with Virtual Capo 2.0",
+        "instrument": "Acoustic simulation unverified",
+        "qualification": "Firmware 3.00 adds NAM A2 playback and Pitch. Exact 2.0 chord tracking unverified.",
+        "evidence_basis": "Fractal AM4 product page and firmware 3.00 demonstration, checked 2027-01-01.",
+        "source": "https://www.fractalaudio.com/am4/",
+        "pitch_followup_source": "https://www.youtube.com/watch?v=s5c44bA1T7I"
+      },
+      {
         "key": "Fractal Audio::FM3 original",
         "canonical": "brand/FRACTAL-AUDIO.md#fm3-original",
         "synth": "Three-voice monophonic Synth",
@@ -160104,133 +160136,138 @@
     ],
     "independent_queues_preserved": true,
     "additional_index_presentation": {
-      "checked_date": "2026-11-05",
-      "records": 69,
-      "change": "Indexed existing active G3X with focused own-model creative evidence; inventory unchanged.",
+      "checked_date": "2027-01-01",
+      "records": 121,
+      "change": "Indexed Fractal Audio::AM4 after a firmware update. Active membership unchanged.",
       "previous": {
-        "checked_date": "2026-11-04",
-        "records": 65,
-        "change": "Index existing B3n with own creative/trigger qualifications;membershipunchanged",
+        "checked_date": "2026-11-05",
+        "records": 69,
+        "change": "Indexed existing active G3X with focused own-model creative evidence; inventory unchanged.",
         "previous": {
           "checked_date": "2026-11-04",
-          "records": 64,
-          "change": "Index existing B2.1u with own pitch/pedal evidence;membership unchanged",
+          "records": 65,
+          "change": "Index existing B3n with own creative/trigger qualifications;membershipunchanged",
           "previous": {
             "checked_date": "2026-11-04",
-            "records": 63,
-            "change": "Index existing active original B2;membership unchanged",
+            "records": 64,
+            "change": "Index existing B2.1u with own pitch/pedal evidence;membership unchanged",
             "previous": {
               "checked_date": "2026-11-04",
-              "records": 62,
-              "change": "Index existing active RFX-1000; membership unchanged",
+              "records": 63,
+              "change": "Index existing active original B2;membership unchanged",
               "previous": {
                 "checked_date": "2026-11-04",
-                "records": 61,
-                "change": "Indexed existing active MX300 creative processing; membership unchanged.",
+                "records": 62,
+                "change": "Index existing active RFX-1000; membership unchanged",
                 "previous": {
                   "checked_date": "2026-11-04",
-                  "records": 60,
-                  "change": "Indexed existing active Bass V-AMP PRO; no inventory admission.",
+                  "records": 61,
+                  "change": "Indexed existing active MX300 creative processing; membership unchanged.",
                   "previous": {
                     "checked_date": "2026-11-04",
-                    "records": 59,
-                    "change": "Indexed existing active GE300 Lite with own acoustic/pitch evidence;membershipunchanged.",
+                    "records": 60,
+                    "change": "Indexed existing active Bass V-AMP PRO; no inventory admission.",
                     "previous": {
                       "checked_date": "2026-11-04",
-                      "records": 58,
-                      "change": "Indexed existing active GP-180 with own revision-qualified evidence;membershipunchanged.",
+                      "records": 59,
+                      "change": "Indexed existing active GE300 Lite with own acoustic/pitch evidence;membershipunchanged.",
                       "previous": {
                         "checked_date": "2026-11-04",
-                        "records": 57,
-                        "change": "Indexed existing active GP-150 with revision-qualified creative evidence;membership unchanged.",
+                        "records": 58,
+                        "change": "Indexed existing active GP-180 with own revision-qualified evidence;membershipunchanged.",
                         "previous": {
                           "checked_date": "2026-11-04",
-                          "records": 56,
-                          "change": "Indexed existing original FM9 creative evidence with its exact historical revision; no inventory membership change.",
+                          "records": 57,
+                          "change": "Indexed existing active GP-150 with revision-qualified creative evidence;membership unchanged.",
                           "previous": {
                             "checked_date": "2026-11-04",
-                            "records": 55,
-                            "change": "Indexed existing preMKII FM9 Turbo creative evidence;membership unchanged.",
+                            "records": 56,
+                            "change": "Indexed existing original FM9 creative evidence with its exact historical revision; no inventory membership change.",
                             "previous": {
                               "checked_date": "2026-11-04",
-                              "records": 54,
-                              "change": "Indexed existing active G3n creative evidence; no membership change.",
+                              "records": 55,
+                              "change": "Indexed existing preMKII FM9 Turbo creative evidence;membership unchanged.",
                               "previous": {
                                 "checked_date": "2026-11-04",
-                                "records": 53,
-                                "change": "Indexed existing active G2X FOUR pedal/creative evidence;membership unchanged.",
+                                "records": 54,
+                                "change": "Indexed existing active G3n creative evidence; no membership change.",
                                 "previous": {
                                   "checked_date": "2026-11-04",
-                                  "records": 52,
-                                  "change": "Indexed existing active G2 FOUR creative algorithms;no inventorymembership change.",
+                                  "records": 53,
+                                  "change": "Indexed existing active G2X FOUR pedal/creative evidence;membership unchanged.",
                                   "previous": {
                                     "checked_date": "2026-11-04",
-                                    "records": 51,
-                                    "change": "Indexed existing active MG-50Li pitch/special choices;no inventory change.",
+                                    "records": 52,
+                                    "change": "Indexed existing active G2 FOUR creative algorithms;no inventorymembership change.",
                                     "previous": {
                                       "checked_date": "2026-11-04",
-                                      "records": 50,
-                                      "change": "Indexed existing active M13 creative capabilities;no inventory membership change.",
+                                      "records": 51,
+                                      "change": "Indexed existing active MG-50Li pitch/special choices;no inventory change.",
                                       "previous": {
                                         "checked_date": "2026-11-04",
-                                        "records": 49,
-                                        "change": "Indexed existing active Anagram;no membership change.",
+                                        "records": 50,
+                                        "change": "Indexed existing active M13 creative capabilities;no inventory membership change.",
                                         "previous": {
                                           "checked_date": "2026-11-04",
-                                          "records": 48,
-                                          "change": "Indexed existing active Solis Ventus creative processing;no membership change.",
+                                          "records": 49,
+                                          "change": "Indexed existing active Anagram;no membership change.",
                                           "previous": {
                                             "checked_date": "2026-11-04",
-                                            "records": 47,
-                                            "change": "Indexed existing active GP-200JR creative algorithms;no membership change.",
+                                            "records": 48,
+                                            "change": "Indexed existing active Solis Ventus creative processing;no membership change.",
                                             "previous": {
                                               "checked_date": "2026-11-04",
-                                              "records": 46,
-                                              "change": "Indexed existing active NEURIG creative algorithms;no membership change.",
+                                              "records": 47,
+                                              "change": "Indexed existing active GP-200JR creative algorithms;no membership change.",
                                               "previous": {
                                                 "checked_date": "2026-11-04",
-                                                "records": 45,
-                                                "change": "Indexed existing active Nano Cortex;no membership change.",
+                                                "records": 46,
+                                                "change": "Indexed existing active NEURIG creative algorithms;no membership change.",
                                                 "previous": {
-                                                  "checked_date": "2026-11-03",
-                                                  "records": 44,
-                                                  "change": "Indexed existing active G3Xn;membership unchanged.",
+                                                  "checked_date": "2026-11-04",
+                                                  "records": 45,
+                                                  "change": "Indexed existing active Nano Cortex;no membership change.",
                                                   "previous": {
                                                     "checked_date": "2026-11-03",
-                                                    "records": 43,
-                                                    "change": "IndexedexistingactiveME90creativealgorithms;membershipunchanged.",
+                                                    "records": 44,
+                                                    "change": "Indexed existing active G3Xn;membership unchanged.",
                                                     "previous": {
                                                       "checked_date": "2026-11-03",
-                                                      "records": 42,
-                                                      "change": "IndexedexistingactiveG1Xon;pedalendpoint/notehandling distinctions;membershipunchanged.",
+                                                      "records": 43,
+                                                      "change": "IndexedexistingactiveME90creativealgorithms;membershipunchanged.",
                                                       "previous": {
                                                         "checked_date": "2026-11-03",
-                                                        "records": 41,
-                                                        "change": "IndexedexistingactiveG1oncreativeprocessing;membershipunchanged.",
+                                                        "records": 42,
+                                                        "change": "IndexedexistingactiveG1Xon;pedalendpoint/notehandling distinctions;membershipunchanged.",
                                                         "previous": {
                                                           "checked_date": "2026-11-03",
-                                                          "records": 40,
-                                                          "change": "IndexedexistingactiveHelixLT;supersededqualifiedsynth/acousticunknown;membershipunchanged.",
+                                                          "records": 41,
+                                                          "change": "IndexedexistingactiveG1oncreativeprocessing;membershipunchanged.",
                                                           "previous": {
                                                             "checked_date": "2026-11-03",
-                                                            "records": 39,
-                                                            "change": "Indexed existingactiveAX3B;correctedmanualedition/resetattribution;membershipunchanged.",
+                                                            "records": 40,
+                                                            "change": "IndexedexistingactiveHelixLT;supersededqualifiedsynth/acousticunknown;membershipunchanged.",
                                                             "previous": {
                                                               "checked_date": "2026-11-03",
-                                                              "records": 38,
-                                                              "change": "Indexed existingactiveAX3000B;membershipunchanged;focusedcreativecheck.",
+                                                              "records": 39,
+                                                              "change": "Indexed existingactiveAX3B;correctedmanualedition/resetattribution;membershipunchanged.",
                                                               "previous": {
                                                                 "checked_date": "2026-11-03",
-                                                                "records": 37,
-                                                                "change": "Indexed existingactiveAX1500G;noinventoryadmission orwholecatalogueaudit.",
+                                                                "records": 38,
+                                                                "change": "Indexed existingactiveAX3000B;membershipunchanged;focusedcreativecheck.",
                                                                 "previous": {
                                                                   "checked_date": "2026-11-03",
-                                                                  "records": 36,
-                                                                  "change": "Indexed existing active Stadium XL;not inventory admission orwhole-catalogue reaudit.",
+                                                                  "records": 37,
+                                                                  "change": "Indexed existingactiveAX1500G;noinventoryadmission orwholecatalogueaudit.",
                                                                   "previous": {
                                                                     "checked_date": "2026-11-03",
-                                                                    "records": 33,
-                                                                    "change": "Corrected stale 31-record introduction to 33 and removed blank lines splitting the additional-catalogue Markdown table. No technical claims, ownership, instrument membership or independent queues changed."
+                                                                    "records": 36,
+                                                                    "change": "Indexed existing active Stadium XL;not inventory admission orwhole-catalogue reaudit.",
+                                                                    "previous": {
+                                                                      "checked_date": "2026-11-03",
+                                                                      "records": 33,
+                                                                      "change": "Corrected stale 31-record introduction to 33 and removed blank lines splitting the additional-catalogue Markdown table. No technical claims, ownership, instrument membership or independent queues changed."
+                                                                    }
                                                                   }
                                                                 }
                                                               }
@@ -160367,7 +160404,7 @@
         "remaining": "Power/current,visualcorroboration,tracking polyphony,currentcondition-qualified Shopee;independentpriorityqueues retained"
       }
     },
-    "additional_index_count": 120
+    "additional_index_count": 121
   },
   "hxstomp_own_category_census_20261103": {
     "model": "Line 6 HX Stomp",
@@ -196512,7 +196549,7 @@
       },
       "Fractal Audio::AM4": {
         "model_key": "Fractal Audio::AM4",
-        "checked_date": "2026-11-21",
+        "checked_date": "2027-01-01",
         "first_release": {
           "date": "2025-11-24",
           "precision": "day",
@@ -196523,30 +196560,45 @@
           "note": "Manufacturer release notice explicitly gives availability November 24, 2025; regional shipment timing may differ."
         },
         "firmware": {
-          "version": "2.02",
-          "date": "2026-09-02",
+          "version": "3.00",
+          "date": "2026-12-10",
           "precision": "day",
           "status": "verified_latest",
           "source_urls": [
-            "https://www.fractalaudio.com/am4-downloads/"
+            "https://www.fractalaudio.com/am4-downloads/",
+            "https://www.youtube.com/watch?v=s5c44bA1T7I"
           ],
-          "note": "Current exact-model downloads page lists device firmware 2.02 dated September 2, 2026. DynaCabs 1.09 and AM4-Edit versions are separate products, not device firmware. Installed version untested."
+          "note": "Firmware 3.00 requires the separate DynaCabs 1.11 download. It adds a Pitch block with Virtual Capo 2.0 and a NAM Player for A2 captures. AM4-Edit 1.01.01 is the desktop editor. Installed version unknown."
         },
         "pitch": {
           "status": "pitch_present_polyphony_unverified",
-          "algorithms": "November 2026 Blocks Guide assigns zero dedicated Pitch blocks to AM4, so its Virtual Capo/Whammy/harmonizer modes are not inherited. Reverb has two shifted voices with semitone settings and pitch feedback/direction/position controls; this is reverb processing, not a documented full-guitar transpose mode. Polyphony unverified.",
-          "preset": "104 writable presets, four scenes and four channels per block; reverb settings are recalled within that architecture. Hardware recall not tested.",
-          "dsp": "One Reverb block within four total processing slots (normally Amp+Cab plus three effects). No incremental pitch/reverb CPU percentage located. Own manual gives a dynamic approximately 85% total ceiling and recommends around 80% before playing; exceeding the safe limit bypasses processing. Reverb quality/density changes load; bypassed blocks still consume CPU.",
+          "algorithms": "AM4 firmware 3.00 adds the Pitch block with Virtual Capo 2.0. Fractal describes Virtual Capo as polyphonic in its November guide, which predates AM4 support and lists zero AM4 Pitch blocks. Exact 2.0 chord handling and range remain unverified on AM4. The two shifted Reverb voices are separate.",
+          "preset": "104 presets with four scenes each and four channels per block. Switching between specific transpositions has not been tested.",
+          "dsp": "Four processing slots. The earlier manual describes an approximate 85% dynamic ceiling, recommends about 80% before playing and counts bypassed blocks. Incremental Pitch load on 3.00 unknown.",
           "source_urls": [
+            "https://www.fractalaudio.com/am4/",
+            "https://www.youtube.com/watch?v=s5c44bA1T7I",
             "https://www.fractalaudio.com/downloads/manuals/AM4/AM4-Owners-Manual.pdf",
             "https://www.fractalaudio.com/downloads/manuals/fas-guides/Fractal-Audio-Blocks-Guide.pdf"
           ],
           "measurements": [],
           "notes": [
-            "No audio tracking, latency or CPU measurement; a pitch detector used as a controller does not establish a transpose algorithm. Current guide names AM4 explicitly; FM3 reverb pitch exclusion is not transferred to AM4."
+            "No measured latency, chord quality, CPU cost or switching test. The older Reverb evidence and slot list are retained for their original revision."
           ]
         },
         "sources": [
+          {
+            "url": "https://www.fractalaudio.com/am4-downloads/",
+            "title": "AM4 firmware downloads",
+            "access": "checked 2027-01-01",
+            "evidence": "Firmware 3.00 dated December 10, 2026 requires DynaCabs 1.11."
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=s5c44bA1T7I",
+            "title": "Fractal Audio AM4 firmware 3.00 demonstration",
+            "access": "checked 2027-01-01",
+            "evidence": "Release-specific demonstration of the added Pitch and NAM Player blocks."
+          },
           {
             "url": "https://www.fractalaudio.com/downloads/manuals/AM4/251124-Fractal-Audio-Systems-Announces-the-AM4.pdf",
             "title": "Fractal Audio AM4 release announcement, November 24, 2025",
@@ -196570,14 +196622,103 @@
             "title": "Fractal Audio Blocks Guide, November 2026",
             "access": "Manufacturer original PDF text read, pp3 and93–96",
             "evidence": "AM4: zero Pitch blocks, one Reverb block. Reverb includes two shifted voices; FM3-specific exclusion does not name AM4. No polyphony guarantee or incremental CPU percentage."
+          },
+          {
+            "url": "https://www.fractalaudio.com/am4/",
+            "title": "AM4 processing and memory",
+            "evidence": "Pitch includes Virtual Capo 2.0. Up to two NAM A2 players per preset and 128 capture slots. Four blocks, channels and scenes, 104 presets. TONE3000 integration in AM4-Edit.",
+            "access": "checked 2027-01-01"
+          },
+          {
+            "url": "https://www.fractalaudio.com/am4-edit/",
+            "title": "AM4-Edit downloads",
+            "evidence": "Version 1.01.01 for Mac and Windows dated December 10, 2026.",
+            "access": "checked 2027-01-01"
           }
         ],
         "duration": {
-          "minimum_days": 282,
-          "maximum_days": 282,
-          "label": "0.77 years"
+          "minimum_days": 381,
+          "maximum_days": 381,
+          "label": "1.04 years"
         },
-        "audit_format": "firmware-pitch-v1"
+        "audit_format": "firmware-pitch-v1",
+        "prior_audits": [
+          {
+            "model_key": "Fractal Audio::AM4",
+            "checked_date": "2026-11-21",
+            "first_release": {
+              "date": "2025-11-24",
+              "precision": "day",
+              "kind": "manufacturer_availability",
+              "source_urls": [
+                "https://www.fractalaudio.com/downloads/manuals/AM4/251124-Fractal-Audio-Systems-Announces-the-AM4.pdf"
+              ],
+              "note": "Manufacturer release notice explicitly gives availability November 24, 2025; regional shipment timing may differ."
+            },
+            "firmware": {
+              "version": "2.02",
+              "date": "2026-09-02",
+              "precision": "day",
+              "status": "verified_latest",
+              "source_urls": [
+                "https://www.fractalaudio.com/am4-downloads/"
+              ],
+              "note": "Current exact-model downloads page lists device firmware 2.02 dated September 2, 2026. DynaCabs 1.09 and AM4-Edit versions are separate products, not device firmware. Installed version untested."
+            },
+            "pitch": {
+              "status": "pitch_present_polyphony_unverified",
+              "algorithms": "November 2026 Blocks Guide assigns zero dedicated Pitch blocks to AM4, so its Virtual Capo/Whammy/harmonizer modes are not inherited. Reverb has two shifted voices with semitone settings and pitch feedback/direction/position controls; this is reverb processing, not a documented full-guitar transpose mode. Polyphony unverified.",
+              "preset": "104 writable presets, four scenes and four channels per block; reverb settings are recalled within that architecture. Hardware recall not tested.",
+              "dsp": "One Reverb block within four total processing slots (normally Amp+Cab plus three effects). No incremental pitch/reverb CPU percentage located. Own manual gives a dynamic approximately 85% total ceiling and recommends around 80% before playing; exceeding the safe limit bypasses processing. Reverb quality/density changes load; bypassed blocks still consume CPU.",
+              "source_urls": [
+                "https://www.fractalaudio.com/downloads/manuals/AM4/AM4-Owners-Manual.pdf",
+                "https://www.fractalaudio.com/downloads/manuals/fas-guides/Fractal-Audio-Blocks-Guide.pdf"
+              ],
+              "measurements": [],
+              "notes": [
+                "No audio tracking, latency or CPU measurement; a pitch detector used as a controller does not establish a transpose algorithm. Current guide names AM4 explicitly; FM3 reverb pitch exclusion is not transferred to AM4."
+              ]
+            },
+            "sources": [
+              {
+                "url": "https://www.fractalaudio.com/downloads/manuals/AM4/251124-Fractal-Audio-Systems-Announces-the-AM4.pdf",
+                "title": "Fractal Audio AM4 release announcement, November 24, 2025",
+                "access": "Manufacturer original PDF read",
+                "evidence": "Exact AM4 release and availability date; 104 presets with four scenes."
+              },
+              {
+                "url": "https://www.fractalaudio.com/am4-downloads/",
+                "title": "AM4 downloads",
+                "access": "Manufacturer current page read",
+                "evidence": "Firmware 2.02 dated September 2, 2026; DynaCabs version separate."
+              },
+              {
+                "url": "https://www.fractalaudio.com/downloads/manuals/AM4/AM4-Owners-Manual.pdf",
+                "title": "AM4 Owner’s Manual v1.0.2, December 16, 2025",
+                "access": "Manufacturer original PDF text read",
+                "evidence": "Four-block architecture, writable presets/scenes/channels; dynamic CPU ceiling, bypass and reverb resource qualifications."
+              },
+              {
+                "url": "https://www.fractalaudio.com/downloads/manuals/fas-guides/Fractal-Audio-Blocks-Guide.pdf",
+                "title": "Fractal Audio Blocks Guide, November 2026",
+                "access": "Manufacturer original PDF text read, pp3 and93–96",
+                "evidence": "AM4: zero Pitch blocks, one Reverb block. Reverb includes two shifted voices; FM3-specific exclusion does not name AM4. No polyphony guarantee or incremental CPU percentage."
+              }
+            ],
+            "duration": {
+              "minimum_days": 282,
+              "maximum_days": 282,
+              "label": "0.77 years"
+            },
+            "audit_format": "firmware-pitch-v1"
+          }
+        ],
+        "pitch_checked_date": "2027-01-01",
+        "firmware_checked_date": "2027-01-01",
+        "notes": [
+          "Firmware and Pitch checked 2027-01-01. The AM4-specific 3.00 release supersedes the November block list for Pitch availability.",
+          "Earlier firmware evidence as of 2026-11-21 · Current exact-model downloads page lists device firmware 2.02 dated September 2, 2026. DynaCabs 1.09 and AM4-Edit versions are separate products, not device firmware. Installed version untested."
+        ]
       },
       "Fractal Audio::VP4": {
         "model_key": "Fractal Audio::VP4",
@@ -221249,8 +221390,8 @@
     "next_models": [],
     "status": "all_models_checked_with_explicit_gaps",
     "completed_model_count": 403,
-    "last_model": "GFI System::Solis Ventus",
-    "last_commit_parent": "0b17472ba4a1ee5e2cdd0337d6d3744fcd6308ca",
+    "last_model": "Fractal Audio::AM4",
+    "last_commit_parent": "42d5e815e2c23889fc103f6f61a9f37b601a373f",
     "format_version": "firmware-pitch-v1",
     "pitch_next_models": [],
     "pitch_completed_model_count": 403,
@@ -234130,9 +234271,11 @@
           "Mac"
         ],
         "sources": [
-          "https://www.fractalaudio.com/am4-edit/"
+          "https://www.fractalaudio.com/am4-edit/",
+          "https://www.fractalaudio.com/am4-downloads/",
+          "https://www.youtube.com/watch?v=s5c44bA1T7I"
         ],
-        "notes": ""
+        "notes": "1.01.01 (2026-12-10). TONE3000 integration for [NAM A2 playback on firmware 3.00](https://www.fractalaudio.com/am4/)."
       },
       {
         "tier": "Official",
