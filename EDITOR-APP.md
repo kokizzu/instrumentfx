@@ -99,7 +99,7 @@
 | MOOER | [GS1000](brand/MOOER.md#gs1000)<br>[GS1000 Li](brand/MOOER.md#gs1000-li) | [MOOER Studio](https://www.mooeraudio.com/Downloads_xq/7.html) | ☑ | ☑ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ |  |
 | MOOER | [Prime M1](brand/MOOER.md#prime-m1)<br>[Prime M2](brand/MOOER.md#prime-m2)<br>[Prime P1](brand/MOOER.md#prime-p1)<br>[Prime P2](brand/MOOER.md#prime-p2)<br>[Prime S1](brand/MOOER.md#prime-s1) | [MOOER Prime](https://apps.apple.com/al/app/mooer-prime/id1599677290) | ☐ | ☐ | ☐ | ☑ | ☑ | ☐ | ☐ | ☐ |  |
 | Neural DSP | [Nano Cortex](brand/NEURAL-DSP.md#nano-cortex) | [Cortex Cloud](https://neuraldsp.com/getting-started/using-the-cortex-cloud-app-with-nano-cortex) | ☐ | ☐ | ☐ | ☑ | ☑ | ☐ | ☐ | ☐ |  |
-| Neural DSP | [Quad Cortex](brand/NEURAL-DSP.md#quad-cortex) | [Quad Cortex Control](https://neuraldsp.com/quad-cortex-control) | ☑ | ☑ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ |  |
+| Neural DSP | [Quad Cortex](brand/NEURAL-DSP.md#quad-cortex) | [Quad Cortex Control](https://neuraldsp.com/quad-cortex-control) | ☑ | ☑ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | Renamed from Cortex Control in [4.2.0](https://neuraldsp.com/quad-cortex-updates/coros-and-quad-cortex-control-4-2-0-are-now-available) |
 | NUX | [Amp Academy Stomp](brand/NUX.md#amp-academy-stomp) | [NUX Audio](https://nuxaudio.com/product/ampacademystomp/) | ☑ | ☑ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | Match the editor to the firmware. Earlier releases used Monarch |
 | NUX | [Cerberus NME-3](brand/NUX.md#cerberus-nme-3) | [Cerberus Editor](https://nuxaudio.com/product/cerberus/) | ☑ | ☑ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ |  |
 | NUX | [MG-30](brand/NUX.md#mg-30)<br>[MG-300 MKII](brand/NUX.md#mg-300-mkii)<br>[MG-400](brand/NUX.md#mg-400) | [QuickTone](https://nuxaudio.com/product/mg30/) | ☑ | ☑ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | GEN2 firmware needs GEN2 QuickTone |

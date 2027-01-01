@@ -95633,7 +95633,7 @@
     "scope": "Explicit uncertainty signals in selected comparison field labels and values only; omissions, stale historical caveats and semantic conflicts need human review. Zero flags never means fully verified.",
     "model_count": 403,
     "models_with_signals": 403,
-    "flagged_field_count": 5515,
+    "flagged_field_count": 5517,
     "models": {
       "Alesis::MIDIverb 4": {
         "link": "brand/ALESIS.md#midiverb-4",
@@ -120855,6 +120855,13 @@
             ]
           },
           {
+            "field": "Processing / inspected category choices",
+            "source": "brand/NEURAL-DSP.md",
+            "signals": [
+              "not_established"
+            ]
+          },
+          {
             "field": "Preset / factory / user memory",
             "source": "brand/NEURAL-DSP.md",
             "signals": [
@@ -120865,7 +120872,7 @@
             "field": "Synth / acoustic",
             "source": "brand/NEURAL-DSP.md",
             "signals": [
-              "unresolved"
+              "unverified"
             ]
           },
           {
@@ -120940,6 +120947,13 @@
             "signals": [
               "not_established",
               "question_mark"
+            ]
+          },
+          {
+            "field": "Pitch / note handling",
+            "source": "brand/NEURAL-DSP.md",
+            "signals": [
+              "unverified"
             ]
           }
         ]
@@ -158434,11 +158448,11 @@
       {
         "key": "Neural DSP::Quad Cortex",
         "canonical": "brand/NEURAL-DSP.md#quad-cortex",
-        "synth": "Mono Synth",
-        "pitch": "Separate Pitch library includes Subharmonic Synth",
+        "synth": "Mono Synth (3.3.0) and polyphonic Drawbar Organ Synth (4.2.0)",
+        "pitch": "11 Pitch devices including Subharmonic Synth and polyphonic Poly Octaver Ensemble",
         "instrument": "Electric-to-acoustic unverified",
-        "qualification": "Mono Synth introducedCorOS3.3.0; no poly-synth inference",
-        "evidence_basis": "Existing canonical record and retained dated manufacturer evidence; not freshly reverified for this index."
+        "qualification": "[CorOS 4.2.0](https://neuraldsp.com/quad-cortex-updates/coros-and-quad-cortex-control-4-2-0-are-now-available) also adds Harmony Reverb. Chord tracking for Transpose remains unverified.",
+        "evidence_basis": "Neural DSP release notes and standard device tables checked 2027-01-01. https://neuraldsp.com/quad-cortex-updates/coros-and-quad-cortex-control-4-2-0-are-now-available and https://neuraldsp.com/device-list"
       },
       {
         "key": "HeadRush::Prime",
@@ -204672,7 +204686,7 @@
       },
       "Neural DSP::Quad Cortex": {
         "model_key": "Neural DSP::Quad Cortex",
-        "checked_date": "2026-11-22",
+        "checked_date": "2027-01-01",
         "first_release": {
           "date": "2021-03-18",
           "precision": "day",
@@ -204683,22 +204697,24 @@
           "note": "Manufacturer confirms customers are already receiving units. January 2020 preorders and the delayed planned November 2020 launch are not actual shipping dates."
         },
         "firmware": {
-          "version": "CorOS 4.1.1",
-          "date": "2026-09-16",
+          "version": "CorOS 4.2.0",
+          "date": "2026-12-16",
           "precision": "day",
           "status": "verified_latest",
           "source_urls": [
-            "https://neuraldsp.com/quad-cortex-updates/coros-4-1-1-is-now-available",
-            "https://neuraldsp.com/quad-cortex-updates"
+            "https://neuraldsp.com/quad-cortex-updates/coros-and-quad-cortex-control-4-2-0-are-now-available",
+            "https://neuraldsp.com/quad-cortex-updates",
+            "https://neuraldsp.com/device-list"
           ],
-          "note": "Latest entry checked in the manufacturer update index. Fixes erroneous resource warnings, preset artifacts, Minivoicer level and Multivoicer MIDI-channel recall. Cloud-side Capture changes are not device firmware releases."
+          "note": "Neural DSP released CorOS 4.2.0 for Quad Cortex and Quad Cortex mini on December 16, 2026. It adds 18 virtual devices and expands MIDI control. The separate desktop editor is now called Quad Cortex Control and also reached 4.2.0."
         },
         "pitch": {
-          "status": "pitch_present_polyphony_unverified",
-          "algorithms": "Ten factory Pitch devices: Aggi Sub Octaver, Chief OC2, Minivoicer, Pitch Correction, Pitch Shifter, Poly Octaver (POG-inspired), Subharmonic Synth, Transpose, Wham and Multivoicer. The Poly Octaver name does not establish chord tracking for every other algorithm; no blanket polyphony claim or tested note limit established.",
-          "preset": "Pitch blocks belong to the preset grid; 256 presets per setlist and eight scenes. CorOS 4.1.1 specifically fixes Multivoicer MIDI-channel recall when reloading a preset. Expression assignments remain subject to the existing per-preset documentation.",
-          "dsp": "No isolated pitch CPU percentage verified. CPU Monitor reports the active preset and Cortex Control can display usage per device block. Bypassing or disabling blocks does not free CPU; Global EQ and input gates may be disabled automatically when resources are exceeded. Grid capacity is not a pitch DSP benchmark.",
+          "status": "documented_polyphonic",
+          "algorithms": "Poly Octaver Ensemble in CorOS 4.2.0 is polyphonic, with independently mixed −2, −1, +1 and +2 octave voices. Chord tracking for Transpose, Pitch Shifter and Wham remains unverified. The other ten Pitch devices are Aggi Sub Octaver, Chief OC2, Minivoicer, Multivoicer, Pitch Correction, Pitch Shifter, Poly Octaver, Subharmonic Synth, Transpose and Wham.",
+          "preset": "CorOS 4.2.0 supports previous and next preset selection with MIDI CC 63, values 0 and 1 respectively. Pitch blocks belong to the preset grid; 256 presets per setlist and eight scenes. CorOS 4.1.1 specifically fixes Multivoicer MIDI-channel recall when reloading a preset. Expression assignments remain subject to the existing per-preset documentation.",
+          "dsp": "No isolated pitch CPU percentage verified. The 4.1.1 manual reports that CPU Monitor shows the active preset and Cortex Control can display usage per device block. Bypassing or disabling blocks does not free CPU; Global EQ and input gates may be disabled automatically when resources are exceeded. Grid capacity is not a pitch DSP benchmark.",
           "source_urls": [
+            "https://neuraldsp.com/quad-cortex-updates/coros-and-quad-cortex-control-4-2-0-are-now-available",
             "https://neuraldsp.com/quad-cortex-updates/coros-4-1-1-is-now-available",
             "https://neuraldsp.com/device-list",
             "https://neuraldsp.com/manual/quad-cortex"
@@ -204709,6 +204725,24 @@
           ]
         },
         "sources": [
+          {
+            "url": "https://neuraldsp.com/quad-cortex-updates/coros-and-quad-cortex-control-4-2-0-are-now-available",
+            "title": "Neural DSP release notes for CorOS and Quad Cortex Control 4.2.0",
+            "access": "checked 2027-01-01",
+            "evidence": "December 16, 2026. Both hardware models are named. The additions include Poly Octaver Ensemble, Drawbar Organ Synth and Harmony Reverb. MIDI CC 63 steps through presets and CC 65–68 address the four Grid rows."
+          },
+          {
+            "url": "https://neuraldsp.com/quad-cortex-updates",
+            "title": "Quad Cortex update history",
+            "access": "checked 2027-01-01",
+            "evidence": "The latest firmware entry is 4.2.0, following 4.1.1."
+          },
+          {
+            "url": "https://neuraldsp.com/device-list",
+            "title": "Quad Cortex device list for CorOS 4.2.0",
+            "access": "checked 2027-01-01",
+            "evidence": "The standard Pitch table has 11 rows and Synth has two. Harmony Reverb is listed under Reverb. The plugin and announced-device tables are separate."
+          },
           {
             "url": "https://neuraldsp.com/quad-cortex-updates/quad-cortex-is-here",
             "title": "Quad Cortex is here",
@@ -204741,11 +204775,96 @@
           }
         ],
         "duration": {
-          "minimum_days": 2008,
-          "maximum_days": 2008,
-          "label": "5.50 years"
+          "minimum_days": 2099,
+          "maximum_days": 2099,
+          "label": "5.75 years"
         },
-        "audit_format": "firmware-pitch-v1"
+        "audit_format": "firmware-pitch-v1",
+        "prior_audits": [
+          {
+            "model_key": "Neural DSP::Quad Cortex",
+            "checked_date": "2026-11-22",
+            "first_release": {
+              "date": "2021-03-18",
+              "precision": "day",
+              "kind": "manufacturer shipping announcement",
+              "source_urls": [
+                "https://neuraldsp.com/quad-cortex-updates/quad-cortex-is-here"
+              ],
+              "note": "Manufacturer confirms customers are already receiving units. January 2020 preorders and the delayed planned November 2020 launch are not actual shipping dates."
+            },
+            "firmware": {
+              "version": "CorOS 4.1.1",
+              "date": "2026-09-16",
+              "precision": "day",
+              "status": "verified_latest",
+              "source_urls": [
+                "https://neuraldsp.com/quad-cortex-updates/coros-4-1-1-is-now-available",
+                "https://neuraldsp.com/quad-cortex-updates"
+              ],
+              "note": "Latest entry checked in the manufacturer update index. Fixes erroneous resource warnings, preset artifacts, Minivoicer level and Multivoicer MIDI-channel recall. Cloud-side Capture changes are not device firmware releases."
+            },
+            "pitch": {
+              "status": "pitch_present_polyphony_unverified",
+              "algorithms": "Ten factory Pitch devices: Aggi Sub Octaver, Chief OC2, Minivoicer, Pitch Correction, Pitch Shifter, Poly Octaver (POG-inspired), Subharmonic Synth, Transpose, Wham and Multivoicer. The Poly Octaver name does not establish chord tracking for every other algorithm; no blanket polyphony claim or tested note limit established.",
+              "preset": "Pitch blocks belong to the preset grid; 256 presets per setlist and eight scenes. CorOS 4.1.1 specifically fixes Multivoicer MIDI-channel recall when reloading a preset. Expression assignments remain subject to the existing per-preset documentation.",
+              "dsp": "No isolated pitch CPU percentage verified. CPU Monitor reports the active preset and Cortex Control can display usage per device block. Bypassing or disabling blocks does not free CPU; Global EQ and input gates may be disabled automatically when resources are exceeded. Grid capacity is not a pitch DSP benchmark.",
+              "source_urls": [
+                "https://neuraldsp.com/quad-cortex-updates/coros-4-1-1-is-now-available",
+                "https://neuraldsp.com/device-list",
+                "https://neuraldsp.com/manual/quad-cortex"
+              ],
+              "measurements": [],
+              "notes": [
+                "Factory Pitch category and separately licensed plugin devices must not be conflated. No physical-unit latency or chord-tracking test performed."
+              ]
+            },
+            "sources": [
+              {
+                "url": "https://neuraldsp.com/quad-cortex-updates/quad-cortex-is-here",
+                "title": "Quad Cortex is here",
+                "access": "Manufacturer HTML checked 2026-11-22",
+                "evidence": "March 18 2021 shipping confirmed; January 2020 preorders distinguished."
+              },
+              {
+                "url": "https://neuraldsp.com/quad-cortex-updates/coros-4-1-1-is-now-available",
+                "title": "CorOS 4.1.1 release",
+                "access": "Manufacturer HTML checked 2026-11-22",
+                "evidence": "September 16 2026 release; four fixes including Multivoicer recall."
+              },
+              {
+                "url": "https://neuraldsp.com/quad-cortex-updates",
+                "title": "Quad Cortex update index",
+                "access": "Manufacturer HTML checked 2026-11-22",
+                "evidence": "Newest listed release is CorOS 4.1.1."
+              },
+              {
+                "url": "https://neuraldsp.com/device-list",
+                "title": "Quad Cortex device list",
+                "access": "Manufacturer HTML checked 2026-11-22",
+                "evidence": "Ten factory Pitch entries, model inspirations and introduction versions."
+              },
+              {
+                "url": "https://neuraldsp.com/manual/quad-cortex",
+                "title": "Quad Cortex manual 4.1.1",
+                "access": "Manufacturer HTML checked 2026-11-22",
+                "evidence": "Preset/scenes, CPU monitor, per-block display and bypass resource behavior."
+              }
+            ],
+            "duration": {
+              "minimum_days": 2008,
+              "maximum_days": 2008,
+              "label": "5.50 years"
+            },
+            "audit_format": "firmware-pitch-v1"
+          }
+        ],
+        "pitch_checked_date": "2027-01-01",
+        "firmware_checked_date": "2027-01-01",
+        "notes": [
+          "Firmware and the new pitch algorithm checked on 2027-01-01. Earlier preset and CPU limits retain their 4.1.1 manual basis. The documented octave effect does not establish general-purpose polyphonic transposition.",
+          "Earlier firmware evidence as of 2026-11-22 · Latest entry checked in the manufacturer update index. Fixes erroneous resource warnings, preset artifacts, Minivoicer level and Multivoicer MIDI-channel recall. Cloud-side Capture changes are not device firmware releases."
+        ]
       },
       "Roland::GR-55": {
         "model_key": "Roland::GR-55",
@@ -219987,8 +220106,8 @@
     "next_models": [],
     "status": "all_models_checked_with_explicit_gaps",
     "completed_model_count": 403,
-    "last_model": "Valeton::GP-180",
-    "last_commit_parent": "d6c9ef0f4bd78cce553a1164216ae5eb1e891b6a",
+    "last_model": "Neural DSP::Quad Cortex",
+    "last_commit_parent": "556e70909e3f6a63a8b2ab2792a206bb7e9086f6",
     "format_version": "firmware-pitch-v1",
     "pitch_next_models": [],
     "pitch_completed_model_count": 403,
@@ -233692,9 +233811,10 @@
           "Mac"
         ],
         "sources": [
-          "https://neuraldsp.com/quad-cortex-control"
+          "https://neuraldsp.com/quad-cortex-control",
+          "https://neuraldsp.com/quad-cortex-updates/coros-and-quad-cortex-control-4-2-0-are-now-available"
         ],
-        "notes": ""
+        "notes": "Renamed from Cortex Control in [4.2.0](https://neuraldsp.com/quad-cortex-updates/coros-and-quad-cortex-control-4-2-0-are-now-available)"
       },
       {
         "tier": "Official",
