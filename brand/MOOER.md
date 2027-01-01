@@ -3230,18 +3230,24 @@ The routing exception does not settle the existing VOL-documentation conflict, g
 | Field | Sourced finding |
 |---|---|
 | Firmware / first hardware release | 2024-01-25 (manufacturer demo date index proxy). Official MOOER launch demo date listed in the video index; public introduction proxy, not confirmed first shipment. The index page’s June 2025 creation date is not the hardware release. [launch 1](https://www.effectsdatabase.com/model/mooer/ge1000) [launch 2](https://www.youtube.com/watch?v=JNnjGTvPVxE) |
-| Firmware / latest verification | 3.1.0 (explicit device firmware); 3.1.1 app package separately listed — Located; latest status unverified. English changelog dates GE1000 3.1.0 to July 15; Chinese page explicitly calls it device firmware. Newer July 28 entry is APP/MS_For_GE1000 3.1.1; bundled device payload unverified. This span uses the latest explicitly identified device release, not proof no newer payload exists. Native NAM applies specifically to A2 Lite; A1 requires conversion. Cloud 1.7.0 and USB driver 5.70.0 are separate; uniform September upload timestamps are not release dates. [firmware 1](https://www.mooeraudio.com/Downloads_xq/4.html) [firmware 2](https://cn.mooeraudio.com/Downloads_xq/2.html) |
+| Firmware / latest verification | 3.1.0 (device), 3.1.1 (Studio update, device build unconfirmed) — Located; latest status unverified. The last explicit device version is 3.1.0. Both regional firmware sections now lead with the Studio 3.1.1 package dated July 28, 2026. Its device build is unspecified. The December 21 Cloud 2.0.0 release adds AI Preset 3.0 to the mobile app. The December 23 file timestamps do not date a new device release. [firmware 1](https://www.mooeraudio.com/Downloads_xq/4.html) [firmware 2](https://cn.mooeraudio.com/Downloads_xq/2.html) |
 | Firmware / release date | 2026-07-15 (day precision) |
 | Firmware / release-to-update duration | 2.47 years; observed release span, not continuous support or promised future updates. |
-| Firmware / audit date | 2026-11-22; [firmware recap](../FIRMWARE-UPDATES.md). |
+| Firmware / audit date | 2027-01-01; [firmware recap](../FIRMWARE-UPDATES.md). |
 | Pitch / note handling | Documented polyphonic. Manufacturer manual lists Poly Shift as a poly pitch shifter with ±1 octave range, plus Detune, Octave and Harmony in the modulation category. Poly classification applies to Poly Shift; Harmony polyphony and measured tracking/latency remain unverified. [pitch 1](https://shop.warwick.de/media/55/3c/7c/1750089556/53668503f536bd30_ME_GE1000_Manual_2.5_EN.pdf.pdf?ts=1750089556) |
 | Pitch / preset recall | 255 slots across 85 banks of three. Presets store module types, sequence, on/off, parameters and expression settings; SAVE confirms destination. Exact held-pedal position recall untested. |
 | Pitch / DSP resources | Fourteen chain positions support repeated modules within DSP limits. DSP is reserved by module presence, independent of bypass or parameter settings. Exhausted choices gray out; Groove Station adds load, and meter updates lag. No isolated Poly Shift percentage located. |
 | Pitch / qualifications | Manufacturer-authored 2.5 manual, pp2,10–12,17,70–71; current firmware may differ. No hardware measurement. PDF metadata incorrectly says P2; body explicitly identifies GE1000/GE1000 Li. |
 | Pitch / comparison | [Polyphony, presets and DSP recap](../PITCH-SHIFTING.md). |
 
+Firmware rechecked on 2027-01-01. The pitch evidence retains its 2026-11-22 review date and original revision limits.
+
+Earlier firmware evidence as of 2026-11-22 · English changelog dates GE1000 3.1.0 to July 15; Chinese page explicitly calls it device firmware. Newer July 28 entry is APP/MS_For_GE1000 3.1.1; bundled device payload unverified. This span uses the latest explicitly identified device release, not proof no newer payload exists. Native NAM applies specifically to A2 Lite; A1 requires conversion. Cloud 1.7.0 and USB driver 5.70.0 are separate; uniform September upload timestamps are not release dates.
+
 Sources checked:
 
+- [GE1000 firmware and mobile app history](https://www.mooeraudio.com/Downloads_xq/4.html) — Studio 3.1.1 improves NAM A2 Lite playback and import volume balance. A1 requires conversion. Windows 10+ and macOS 10.13+ are listed. Cloud 2.0.0 is a separate app update. (checked 2027-01-01).
+- [GE1000 Chinese firmware and app history](https://cn.mooeraudio.com/Downloads_xq/2.html) — The firmware section separates MS_For_GE1000_V3.1.1 from the explicitly labeled firmware 3.1.0. Minimum macOS 12.0 conflicts with the English page. (checked 2027-01-01).
 - [GE1000 official-video publication index](https://www.effectsdatabase.com/model/mooer/ge1000) — Official MOOER demo dated 2024-01-25; page created June 2025 is separate. (Index read; date proxy for embedded manufacturer video only).
 - [MOOER GE1000/GE1000 Li Multi-Effect Official Demo](https://www.youtube.com/watch?v=JNnjGTvPVxE) — Exact official video linked from dated index. (Official-channel indexed identity read; direct open failed).
 - [GE1000 English firmware downloads and notes](https://www.mooeraudio.com/Downloads_xq/4.html) — GE1000 3.1.0 dated 2026-07-15; APP 3.1.1 dated July 28; A2 Lite native versus A1 conversion. (Manufacturer exact-model changelog read).
@@ -3287,12 +3293,12 @@ Reviewed 2026-10-14. Guitar/bass multi-effects, **large**, built-in expression. 
 | Processing | **14 slots**, two seven-position rows, DSP-limited; **11 module categories** in the checked manual. Repeat modules supported except loop restrictions; do not equate categories with simultaneous slots [J,M] |
 | Presets | **255 editable locations =85 banks×3**; factory-filled subset not established [J,M] |
 | IR import | **50 user IR slots**, WAV24-bit/44.1kHz, up to2048 samples. Separate50 MNRS amp slots [J,C] |
-| NAM / capture | **Native NAM A2 Lite** in current manufacturer roadmap; unrestricted A2 Full not claimed. MNRS/GNR amp and GIR cabinet files are proprietary and separate. Exact current firmware build/A1 workflow not established in this pass [N] |
+| NAM / capture | **Native NAM A2 Lite** in current manufacturer roadmap; unrestricted A2 Full not claimed. MNRS/GNR amp and GIR cabinet files are proprietary and separate. [Studio 3.1.1 notes](https://www.mooeraudio.com/Downloads_xq/4.html) specify A1 conversion and AMP-only import. MOOER recommends PREAMP SAMPLE for pedals or heads and ENTIRE SAMPLE for complete amp and cab models. Installed build unverified [N] |
 | Synth / acoustic sim | No specifically named synth or electric-to-acoustic simulator established in the inspected appendix; current firmware additions remain unverified. Pitch/ring modulation is not automatically synthesis |
 | DC / battery / USB power | **9V/1A center-negative specified supply**; standard GE1000 has no Li battery. USB-powered operation not established. Li model's3A supply must not be transferred to this record [J,M] |
 | Audio I/O | One¼-inch instrument input; stereo TRS send and return;2×¼-inch unbalanced main outs;2×balanced XLR outs;3.5mm stereo phones. No mic/phantom or analog aux input in complete rear diagram [J,M] |
 | MIDI / USB | **One** five-pin DIN socket selectable IN or OUT, not two ports; USB-C audio/MIDI/editing; wireless footswitch support [J,M] |
-| Configuration | MOOER Studio **Windows/macOS** full editor; Cloud mobile preset/sample management. Exact mobile OS/minimums and full mobile editing not established. Manual minimum Win10/macOS10.11 is revision-specific [M] |
+| Configuration | MOOER Studio **Windows/macOS** full editor; Cloud mobile preset/sample management. Exact mobile OS/minimums and full mobile editing not established. Manual minimum Win10/macOS10.11 is revision-specific [M]. Studio 3.1.1 lists Windows 10+, with macOS 10.13+ in English and 12.0+ in Chinese. Cloud 2.0.0 is a mobile release |
 | Recording | **2-in/2-out**,24-bit,44.1–192kHz USB; dry/wet and reamp; Windows ASIO/macOS class-compliant [J,M] |
 | Practice/live | **8-minute looper** in manual2.5; drum/looper synchronization, sub-patches, tuner and trails. Current rhythm-pattern count unverified [M] |
 
