@@ -1,5 +1,7 @@
 # Soran — multi-effects
 
+[Custom firmware](../CUSTOM-FIRMWARE.md) for Dual Stomp, Dual Stomp Lite, Tiny Stomp.
+
 [Repository](../README.md) · [Bass comparison](../all-bass.md)
 
 <!-- brand-index begins -->

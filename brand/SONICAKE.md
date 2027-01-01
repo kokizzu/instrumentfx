@@ -1,6 +1,6 @@
 # Sonicake multi-effects
 
-[Custom firmware](../CUSTOM-FIRMWARE.md) for Pocket Master QME-10, Smart Box QME-20.
+[Custom firmware](../CUSTOM-FIRMWARE.md) for Matribox II Pro QME-200, Matribox II QME-100, Pocket Master QME-10, Smart Box QME-20.
 
 [All guitar](../all-guitar.md) · [All bass](../all-bass.md) · [Category](../MULTI-EFFECTS.md) · [Repository](../README.md)
 

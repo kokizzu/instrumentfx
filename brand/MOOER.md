@@ -1,6 +1,6 @@
 # MOOER multi-effects
 
-[Custom firmware](../CUSTOM-FIRMWARE.md) for Prime M2.
+[Custom firmware](../CUSTOM-FIRMWARE.md) for GE150 original, GE200 original, Prime M2.
 
 Root-level canonical brand records. New evidence checked **2026-10-15**. All nineteen recorded MOOER models have root records below; technical verification and market discovery remain incomplete. Original legacy sources are retained. They are not new models and are not deleted by this addition. Unknown is `?`, not No.
 

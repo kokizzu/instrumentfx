@@ -1,6 +1,6 @@
 # NUX multi-effects
 
-[Custom firmware](../CUSTOM-FIRMWARE.md) for MG-30, Mighty Plug MP-2.
+[Custom firmware](../CUSTOM-FIRMWARE.md) for MG-30, Mighty Plug MP-2, Mighty Plug Pro MP-3.
 
 [All guitar](../all-guitar.md) · [All bass](../all-bass.md) · [Category](../MULTI-EFFECTS.md) · [Repository](../README.md)
 
