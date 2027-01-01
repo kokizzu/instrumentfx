@@ -95635,7 +95635,7 @@
     "scope": "Explicit uncertainty signals in selected comparison field labels and values only; omissions, stale historical caveats and semantic conflicts need human review. Zero flags never means fully verified.",
     "model_count": 403,
     "models_with_signals": 403,
-    "flagged_field_count": 5566,
+    "flagged_field_count": 5589,
     "models": {
       "Alesis::MIDIverb 4": {
         "link": "brand/ALESIS.md#midiverb-4",
@@ -113202,10 +113202,60 @@
         "link": "brand/LINE6.md#helix-stadium-xl-floor",
         "flagged_fields": [
           {
+            "field": "Expression / position-recall scope",
+            "source": "brand/LINE6.md",
+            "signals": [
+              "unresolved"
+            ]
+          },
+          {
+            "field": "Expression / external wiring and automatic targets",
+            "source": "brand/LINE6.md",
+            "signals": [
+              "unverified"
+            ]
+          },
+          {
+            "field": "Controls / snapshot return documentation conflict",
+            "source": "brand/LINE6.md",
+            "signals": [
+              "conflict"
+            ]
+          },
+          {
             "field": "Display",
             "source": "brand/LINE6.md",
             "signals": [
               "question_mark"
+            ]
+          },
+          {
+            "field": "Dimensions / regional width conflict",
+            "source": "brand/LINE6.md",
+            "signals": [
+              "conflict"
+            ]
+          },
+          {
+            "field": "Memory / regional setlist conflict",
+            "source": "brand/LINE6.md",
+            "signals": [
+              "unresolved",
+              "conflict"
+            ]
+          },
+          {
+            "field": "Processing / named modulation and reverb",
+            "source": "brand/LINE6.md",
+            "signals": [
+              "unverified"
+            ]
+          },
+          {
+            "field": "Processing / named filter and pedal effects",
+            "source": "brand/LINE6.md",
+            "signals": [
+              "not_established"
             ]
           },
           {
@@ -113237,6 +113287,20 @@
             ]
           },
           {
+            "field": "I/O / network and update scope",
+            "source": "brand/LINE6.md",
+            "signals": [
+              "conflict"
+            ]
+          },
+          {
+            "field": "I/O / quarter-inch main balancing",
+            "source": "brand/LINE6.md",
+            "signals": [
+              "not_established"
+            ]
+          },
+          {
             "field": "Power / battery / USB",
             "source": "brand/LINE6.md",
             "signals": [
@@ -113244,10 +113308,32 @@
             ]
           },
           {
+            "field": "Editor / firmware revision distinction",
+            "source": "brand/LINE6.md",
+            "signals": [
+              "not_established"
+            ]
+          },
+          {
+            "field": "Expression / firmware recall correction",
+            "source": "brand/LINE6.md",
+            "signals": [
+              "unverified",
+              "not_established"
+            ]
+          },
+          {
             "field": "Editor platforms",
             "source": "brand/LINE6.md",
             "signals": [
               "question_mark"
+            ]
+          },
+          {
+            "field": "Editor / driver and computer requirements",
+            "source": "brand/LINE6.md",
+            "signals": [
+              "not_established"
             ]
           },
           {
@@ -113273,10 +113359,25 @@
             ]
           },
           {
+            "field": "Storage / supported card scope",
+            "source": "brand/LINE6.md",
+            "signals": [
+              "not_established"
+            ]
+          },
+          {
+            "field": "Memory / backup contents and card migration",
+            "source": "brand/LINE6.md",
+            "signals": [
+              "conflict"
+            ]
+          },
+          {
             "field": "IDR Indexed hardware ask; sale condition unverified",
             "source": "brand/LINE6.md",
             "signals": [
               "unverified",
+              "conflict",
               "question_mark"
             ]
           },
@@ -113285,6 +113386,22 @@
             "source": "brand/LINE6.md",
             "signals": [
               "unknown"
+            ]
+          },
+          {
+            "field": "IDR Separate non-Shopee retailer;condition/stock unverified",
+            "source": "brand/LINE6.md",
+            "signals": [
+              "unknown",
+              "unverified"
+            ]
+          },
+          {
+            "field": "IDR Non-Shopee indexed retailer;condition unverified;sold-out snapshot,checked2026-11-04",
+            "source": "brand/LINE6.md",
+            "signals": [
+              "unknown",
+              "unverified"
             ]
           },
           {
@@ -113304,7 +113421,56 @@
             ]
           },
           {
+            "field": "MIDI / Matrix and assignment scope",
+            "source": "brand/LINE6.md",
+            "signals": [
+              "unverified"
+            ]
+          },
+          {
             "field": "USB audio / monitoring versus processing",
+            "source": "brand/LINE6.md",
+            "signals": [
+              "not_established"
+            ]
+          },
+          {
+            "field": "Looper / song-stop documentation conflict",
+            "source": "brand/LINE6.md",
+            "signals": [
+              "conflict"
+            ]
+          },
+          {
+            "field": "I/O / mobile adapters and USB role",
+            "source": "brand/LINE6.md",
+            "signals": [
+              "not_established"
+            ]
+          },
+          {
+            "field": "IDR / existing XL hardware cache",
+            "source": "brand/LINE6.md",
+            "signals": [
+              "unverified"
+            ]
+          },
+          {
+            "field": "Processing / independent output EQ",
+            "source": "brand/LINE6.md",
+            "signals": [
+              "not_established"
+            ]
+          },
+          {
+            "field": "Processing / EQ reset and bypass",
+            "source": "brand/LINE6.md",
+            "signals": [
+              "not_established"
+            ]
+          },
+          {
+            "field": "Processing / tuner trails",
             "source": "brand/LINE6.md",
             "signals": [
               "not_established"
@@ -203595,7 +203761,7 @@
       },
       "Line 6::Helix Stadium XL Floor": {
         "model_key": "Line 6::Helix Stadium XL Floor",
-        "checked_date": "2026-11-22",
+        "checked_date": "2027-01-01",
         "first_release": {
           "date": "2025-06-11",
           "precision": "day",
@@ -203607,14 +203773,14 @@
           "note": "Manufacturer-authored June 11, 2025 press release names both Stadium XL Floor and Stadium Floor. This is the public introduction, not retail shipping. Separate manufacturer-authored November 18, 2025 shipping announcement explicitly names XL and says it is currently shipping; introduction-to-update span therefore includes pre-shipping time. From that shipping announcement to latest update is about 0.94 years."
         },
         "firmware": {
-          "version": "1.4.2",
-          "date": "2026-10-27",
+          "version": "1.5",
+          "date": "2026-12-15",
           "precision": "day",
           "status": "verified_latest",
           "source_urls": [
-            "https://kb.line6.com/helix-stadium-1-4-release-notes"
+            "https://kb.line6.com/helix-stadium-1-5-release-notes"
           ],
-          "note": "Current manufacturer notes identify hardware 1.4.2 on October 27, 2026, correcting user-setlist preset recall after restart and Showcase setlist flags. Native plugin 1.4.1 on October 29 fixes a plugin-only impedance-curve issue and is not newer hardware firmware. Base 1.4 October 13 adds amps/effects and fixes; app, Native and device versions remain separate. No installed-device verification."
+          "note": "Line 6 released 1.5 for Stadium XL and Floor on December 15. The release adds three amp channels, two cabs, two distortion effects, Green Room support and Expand D10 connectivity. The desktop app and Native plugin have separate downloads."
         },
         "pitch": {
           "status": "documented_polyphonic",
@@ -203634,6 +203800,12 @@
           ]
         },
         "sources": [
+          {
+            "url": "https://kb.line6.com/helix-stadium-1-5-release-notes",
+            "title": "Line 6 Helix Stadium 1.5 release notes",
+            "access": "checked 2027-01-01",
+            "evidence": "Line 6 names XL and Floor hardware alongside Native. The December 15 update adds the Grammatico LG amp with three channels, two cabs, Reel Distorted and Brit Viceroy, Green Room access and Expand D10 support."
+          },
           {
             "url": "https://musicplayers.com/2025/06/helix-stadium-amp-effects-processors-from-line-6-establish-new-benchmarks-for-sound-feel-and-control/",
             "title": "Line 6 manufacturer introduction press release reproduced by MusicPlayers",
@@ -203678,11 +203850,110 @@
           }
         ],
         "duration": {
-          "minimum_days": 503,
-          "maximum_days": 503,
-          "label": "1.38 years"
+          "minimum_days": 552,
+          "maximum_days": 552,
+          "label": "1.51 years"
         },
-        "audit_format": "firmware-pitch-v1"
+        "audit_format": "firmware-pitch-v1",
+        "prior_audits": [
+          {
+            "model_key": "Line 6::Helix Stadium XL Floor",
+            "checked_date": "2026-11-22",
+            "first_release": {
+              "date": "2025-06-11",
+              "precision": "day",
+              "kind": "manufacturer public introduction, before shipping",
+              "source_urls": [
+                "https://musicplayers.com/2025/06/helix-stadium-amp-effects-processors-from-line-6-establish-new-benchmarks-for-sound-feel-and-control/",
+                "https://manuals.plus/m/d85299eac1297934ba368262f372ddfd286465fff84fda4b7f3b8d8d78a1d18f.pdf"
+              ],
+              "note": "Manufacturer-authored June 11, 2025 press release names both Stadium XL Floor and Stadium Floor. This is the public introduction, not retail shipping. Separate manufacturer-authored November 18, 2025 shipping announcement explicitly names XL and says it is currently shipping; introduction-to-update span therefore includes pre-shipping time. From that shipping announcement to latest update is about 0.94 years."
+            },
+            "firmware": {
+              "version": "1.4.2",
+              "date": "2026-10-27",
+              "precision": "day",
+              "status": "verified_latest",
+              "source_urls": [
+                "https://kb.line6.com/helix-stadium-1-4-release-notes"
+              ],
+              "note": "Current manufacturer notes identify hardware 1.4.2 on October 27, 2026, correcting user-setlist preset recall after restart and Showcase setlist flags. Native plugin 1.4.1 on October 29 fixes a plugin-only impedance-curve issue and is not newer hardware firmware. Base 1.4 October 13 adds amps/effects and fixes; app, Native and device versions remain separate. No installed-device verification."
+            },
+            "pitch": {
+              "status": "documented_polyphonic",
+              "algorithms": "Exact Stadium model list explicitly marks Poly Pitch, Poly Wham, Poly Capo and 12 String as polyphonic pitch-shifting effects; Poly Sustain and Poly Detune are also identified by the hardware DSP chapter. Mono in the model table describes audio channel format, not monophonic note tracking. Other named pitch choices include Pitch Wham, Twin Harmony, Simple Pitch, Dual Pitch, Boctaver and Legacy Smart Harmony/Bass Octaver; do not extend the Poly guarantee to those or to synth note tracking. The web model-list footnote says Modulation > Pitch Sustain while its actual row/manual say Poly Detune; preserve this naming inconsistency.",
+              "preset": "512 user preset locations, with separate read-only factory content. Eight snapshots per preset recall enabled parameter values and bypass states; they cannot swap algorithms or rearrange blocks. Thus pitch intervals/bypass can be recalled when assigned within an existing preset, subject to its loaded effects. Setlists contain aliases to user presets, not extra memory banks. Built-in pedal defaults for Pitch Wham are distinct from Poly algorithm tracking.",
+              "dsp": "Manufacturer hardware limit: two Poly/high-DSP effects per preset, one per primary path, sharing the class with Feedbacker, Poly Sustain and Poly Detune. Path 1 and Path 2 have independent DSP; 1A/1B share Path 1. No isolated pitch percentage published. Two effects maximum does not imply 50% each, and 48 block locations do not guarantee 48 heavy algorithms. Model choices are disabled when remaining DSP is insufficient; no device benchmark or transferred original Helix percentage.",
+              "source_urls": [
+                "https://line6.com/helix-stadium-models/",
+                "https://manuals.line6.com/en/helix-stadium/live/dynamic-dsp",
+                "https://manuals.line6.com/en/helix-stadium/live/presets",
+                "https://manuals.line6.com/en/helix-stadium/live/snapshots"
+              ],
+              "measurements": [],
+              "notes": [
+                "Primary manufacturer online manuals and model list read directly. No firmware installation, preset mutation or audio tracking test.",
+                "Existing exact-model inventory, older source qualifications and documented 46-processing-position template versus 48 block-location distinction retained."
+              ]
+            },
+            "sources": [
+              {
+                "url": "https://musicplayers.com/2025/06/helix-stadium-amp-effects-processors-from-line-6-establish-new-benchmarks-for-sound-feel-and-control/",
+                "title": "Line 6 manufacturer introduction press release reproduced by MusicPlayers",
+                "access": "Manufacturer-authored dated release body opened on mirror",
+                "evidence": "June 11, 2025 introduction explicitly includes XL; distinct from later shipping."
+              },
+              {
+                "url": "https://manuals.plus/m/d85299eac1297934ba368262f372ddfd286465fff84fda4b7f3b8d8d78a1d18f.pdf",
+                "title": "Line 6 Stadium XL now-shipping press release",
+                "access": "Manufacturer-authored one-page press-release PDF opened on mirror as text",
+                "evidence": "November 18, 2025 XL shipping announcement; not June announcement date."
+              },
+              {
+                "url": "https://kb.line6.com/helix-stadium-1-4-release-notes",
+                "title": "Line 6 Stadium 1.4 hardware and Native release notes",
+                "access": "Current manufacturer release notes opened as text",
+                "evidence": "Hardware 1.4.2 October 27, 2026 versus plugin 1.4.1 October 29."
+              },
+              {
+                "url": "https://line6.com/helix-stadium-models/",
+                "title": "Line 6 exact Stadium model list",
+                "access": "Manufacturer pitch table and polyphonic footnote read as text",
+                "evidence": "Named Poly algorithms; mono/stereo formats separate from note polyphony; footnote naming inconsistency."
+              },
+              {
+                "url": "https://manuals.line6.com/en/helix-stadium/live/dynamic-dsp",
+                "title": "Stadium hardware Dynamic DSP manual",
+                "access": "Current manufacturer chapter opened as text",
+                "evidence": "Two Poly/high-DSP effects maximum, one per primary path; independent primary DSP and finite resources, no pitch percentage."
+              },
+              {
+                "url": "https://manuals.line6.com/en/helix-stadium/live/presets",
+                "title": "Stadium presets and setlists manual",
+                "access": "Current manufacturer chapter opened as text",
+                "evidence": "512 writable user presets; factory separately read-only; setlists are aliases."
+              },
+              {
+                "url": "https://manuals.line6.com/en/helix-stadium/live/snapshots",
+                "title": "Stadium snapshots manual",
+                "access": "Current manufacturer chapter opened as text",
+                "evidence": "Eight snapshots store bypass/parameter values without algorithm substitution."
+              }
+            ],
+            "duration": {
+              "minimum_days": 503,
+              "maximum_days": 503,
+              "label": "1.38 years"
+            },
+            "audit_format": "firmware-pitch-v1"
+          }
+        ],
+        "pitch_checked_date": "2026-11-22",
+        "firmware_checked_date": "2027-01-01",
+        "notes": [
+          "Firmware rechecked on 2027-01-01. The pitch evidence retains its 2026-11-22 review date and original revision limits.",
+          "Earlier firmware evidence as of 2026-11-22 · Current manufacturer notes identify hardware 1.4.2 on October 27, 2026, correcting user-setlist preset recall after restart and Showcase setlist flags. Native plugin 1.4.1 on October 29 fixes a plugin-only impedance-curve issue and is not newer hardware firmware. Base 1.4 October 13 adds amps/effects and fixes; app, Native and device versions remain separate. No installed-device verification."
+        ]
       },
       "M-VAVE::TANK-G": {
         "model_key": "M-VAVE::TANK-G",
@@ -220874,8 +221145,8 @@
     "next_models": [],
     "status": "all_models_checked_with_explicit_gaps",
     "completed_model_count": 403,
-    "last_model": "Fender::Tone Master Pro",
-    "last_commit_parent": "a5cdf55d568240205d8d27fba22d2a5d8a15e337",
+    "last_model": "Line 6::Helix Stadium XL Floor",
+    "last_commit_parent": "2fc9f98bb1c17252b4b8761df2fd243a8e32feed",
     "format_version": "firmware-pitch-v1",
     "pitch_next_models": [],
     "pitch_completed_model_count": 403,
@@ -234164,9 +234435,10 @@
         "sources": [
           "https://line6.com/software/",
           "https://manuals.line6.com/en/helix-stadium/live/helix-stadium-edit-application",
-          "https://manuals.line6.com/en/helix-stadium/v1.5/helix-stadium-edit-application"
+          "https://manuals.line6.com/en/helix-stadium/v1.5/helix-stadium-edit-application",
+          "https://kb.line6.com/helix-stadium-1-5-release-notes"
         ],
-        "notes": "USB or Wi-Fi, installed app"
+        "notes": "USB or Wi-Fi, installed app. [1.5](https://kb.line6.com/helix-stadium-1-5-release-notes) adds the Controller Assignments panel."
       },
       {
         "tier": "Official",
