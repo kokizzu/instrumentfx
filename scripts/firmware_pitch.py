@@ -3,6 +3,7 @@
 No network, commits, workflows, or automatic unknown-filled model records.
 The existing firmware_lifecycle ledger and historical audit evidence are retained.
 """
+from collections import Counter
 import copy
 import datetime as dt
 import json
@@ -213,6 +214,23 @@ def recap_header(state, title):
 def render_firmware_page(state):
     records = state["firmware_lifecycle"]["models"]
     text = recap_header(state, "Firmware updates — release-to-update duration")
+    # A missing release or launch date affects the ranking, not the version evidence.
+    active = inventory(state)
+    counts = Counter(records[k]["firmware"]["status"] for k in active.intersection(records))
+    labels = {
+        "verified_latest": "Latest firmware verified",
+        "latest_located": "Update documented, latest status unresolved",
+        "no_public_firmware_found": "No public firmware found",
+        "unverified": "Firmware unverified",
+        "not_applicable": "Firmware updates do not apply",
+    }
+    assert labels.keys() == lifecycle.STATUSES
+    text += "| Firmware evidence | Active models |\n|---|---:|\n"
+    for status, label in labels.items():
+        if counts[status]:
+            text += f"| {label} | {counts[status]} |\n"
+    text += ("\nA verified version can appear under unresolved spans if its release date or the hardware launch date is unknown. "
+             "The model links give the evidence and the date of each check.\n\n")
     text += ("## Reading the ranking\n\nDuration is the device-firmware release date minus the first hardware release date, using the stated announcement or shipping basis. "
              "Editors, drivers, updater apps, manual revisions and web crawl dates are not device-firmware releases. Beta firmware is identified in the model evidence.\n\n"
              "Exact elapsed days are divided by 365.2425. Month/year precision produces minimum–maximum bounds. "
@@ -233,7 +251,7 @@ def render_firmware_page(state):
     text += "## Latest firmware verified — longest span first\n\n" + table(latest)
     text += "\n## Dated firmware located — current latest status unresolved\n\n" + table(historical)
     text += "\n## Unresolved spans and overlapping or pre-launch dates\n\n" + table(unresolved)
-    pending = sorted(inventory(state) - set(records), key=str.casefold)
+    pending = sorted(active - set(records), key=str.casefold)
     text += "\n## Remaining firmware checks\n\n" + ("; ".join(clean(k.replace("::", " ")) for k in pending) + ".\n" if pending else "Every active model has an audit record; unresolved fields above remain unresolved.\n")
     return text
 

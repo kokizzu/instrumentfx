@@ -4,6 +4,15 @@
 
 **Checked through 2027-01-01. 403/403 active models have firmware audits; 403/403 have pitch audits; 0 supplemental/archival records are separate from active counts.** Each model is updated individually. Audited records can retain unresolved fields; this is not a claim that every specification is verified.
 
+| Firmware evidence | Active models |
+|---|---:|
+| Latest firmware verified | 151 |
+| Update documented, latest status unresolved | 50 |
+| No public firmware found | 154 |
+| Firmware unverified | 48 |
+
+A verified version can appear under unresolved spans if its release date or the hardware launch date is unknown. The model links give the evidence and the date of each check.
+
 ## Reading the ranking
 
 Duration is the device-firmware release date minus the first hardware release date, using the stated announcement or shipping basis. Editors, drivers, updater apps, manual revisions and web crawl dates are not device-firmware releases. Beta firmware is identified in the model evidence.

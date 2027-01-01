@@ -222998,11 +222998,61 @@
     "status": "all_models_checked_with_explicit_gaps",
     "completed_model_count": 403,
     "last_model": "MOOER::GS1000",
-    "last_commit_parent": "6b6cc9956afd8d01fce87fb30aa642fb3fd3a588",
+    "last_commit_parent": "b3e2da9377622111be7d69af700c6d3bef368608",
     "format_version": "firmware-pitch-v1",
     "pitch_next_models": [],
     "pitch_completed_model_count": 403,
-    "supplemental_model_count": 0
+    "supplemental_model_count": 0,
+    "version_review_20270101": {
+      "checked_date": "2027-01-01",
+      "baseline_commit": "48e54d84acffe1db9ff12988b52d1e3e8f4cd148",
+      "last_model_commit": "b3e2da9377622111be7d69af700c6d3bef368608",
+      "scope": "All active records in firmware_lifecycle.scope at the last model commit. Count each key once across instruments. Archived single-function records are excluded.",
+      "model_count": 403,
+      "pass": "Screened the active catalogue for newer device versions using manufacturer downloads, release notes and existing model sources. For unavailable listings, the available evidence can be limited to indexed results, older manuals or third-party reports.",
+      "limits": "Unchanged records retain their original verification dates. Totals reflect the cumulative catalogue. Some devices may receive updates exclusively through their app. No hardware installation or audio test.",
+      "status_counts": {
+        "latest_located": 50,
+        "no_public_firmware_found": 154,
+        "unverified": 48,
+        "verified_latest": 151
+      },
+      "newer_device_releases": [
+        "Darkglass::Anagram",
+        "Fender::Tone Master Pro",
+        "Fractal Audio::AM4",
+        "GFI System::Solis Ventus",
+        "Kemper::PROFILER Head MK2",
+        "Kemper::PROFILER Player",
+        "Kemper::PROFILER PowerHead MK2",
+        "Kemper::PROFILER PowerRack MK2",
+        "Kemper::PROFILER Rack MK2",
+        "Kemper::PROFILER Stage MK2",
+        "Line 6::Helix Stadium XL Floor",
+        "MOD Audio::Duo",
+        "MOOER::GE100 Pro",
+        "Neural DSP::Quad Cortex"
+      ],
+      "previously_located_versions_now_verified": [
+        "TC Electronic::PLETHORA X3",
+        "TC Electronic::PLETHORA X5",
+        "Valeton::GP-100",
+        "Valeton::GP-150",
+        "Valeton::GP-180",
+        "Valeton::GP-5",
+        "Valeton::GP-50"
+      ],
+      "other_evidence_or_version_clarifications": [
+        "MOOER::GE100 Pro Li",
+        "MOOER::GE1000",
+        "MOOER::GE1000 Li",
+        "MOOER::GS1000",
+        "TC-Helicon::VoiceLive Play"
+      ],
+      "unchanged_firmware_records": 377,
+      "next_model": null,
+      "follow_up": "For unresolved versions filter firmware.status by latest_located or unverified and check each model’s source and note. Revisit no_public_firmware_found when new public device evidence appears. Track release dates separately from version confirmation."
+    }
   },
   "model_images": {
     "models": {
