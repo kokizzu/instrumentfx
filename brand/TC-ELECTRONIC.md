@@ -821,20 +821,26 @@ This resolves earlier physical-placement uncertainty only. Exact Shopee Indonesi
 | Field | Sourced finding |
 |---|---|
 | Firmware / first hardware release | 2022-05-26 (manufacturer official product launch video). TC Electronic official X3 launch video publishedMay26,2022;launch date,not independently verified first customer delivery. [launch 1](https://www.youtube.com/watch?v=lLFVbJVetGg) |
-| Firmware / latest verification | 1.5.6 — Located; latest status unverified. Manufacturer notes explicitly date1.5.6 forPX5andPX3. CurrentexactX3 productpage stillheads1.4.3 with1.3.11previous. Newer documentedrelease retained;presentdownload availability/lateststatus conflicts remain unresolved. No binary installed or update attempted. [firmware 1](https://cdn.mediavalet.com/aunsw/musictribe/7oqt3nY_P0ypQrubxyiAZA/ZxnHhPbDPka4xmUQl3N2-Q/Original/Plethora_X5_X3_Release_notes_FW_v1_5_6.pdf) [firmware 2](https://www.tcelectronic.com/en/products/0709-AIS) |
+| Firmware / latest verification | 1.5.6 — Latest verified. TC Electronic now lists the X3 firmware binary and release notes for 1.5.6, with 1.4.3 in previous versions. This resolves the November 2026 listing discrepancy. The original release date is unchanged. No installation tested. [firmware 1](https://www.tcelectronic.com/en/products/0709-AIS) [firmware 2](https://cdn-media.empowertribe.com/8377e195a6fc4dfd848c96bb48f84ade/Plethora_X5_X3_Release_notes_FW_v1_5_6.pdf) |
 | Firmware / release date | 2025-03-23 (day precision) |
 | Firmware / release-to-update duration | 2.83 years; observed release span, not continuous support or promised future updates. |
-| Firmware / audit date | 2026-11-22; [firmware recap](../FIRMWARE-UPDATES.md). |
+| Firmware / audit date | 2027-01-01; [firmware recap](../FIRMWARE-UPDATES.md). |
 | Pitch / note handling | Pitch present; polyphony unverified. ExactX3 inventory namesBRAINWAVES PITCH SHIFTER,SUB N UP OCTAVER andQUINTESSENCE HARMONY. Manufacturer standaloneBrainwaves documentation explicitly describes polyphonic shifting,two independent voices up/down2octaves;standaloneSubNUp describes both polyphonic andmonophonic modes. These are named-algorithm provenance,not directX3 mode-by-mode validation. X3-specific polyphony/note limits andQuintessence chordhandling remain unverified;two generated voices are not two simultaneous inputnotes. [pitch 1](https://www.tcelectronic.com/en/products/0709-AIS) [pitch 2](https://cdn-media.empowertribe.com/a7147f29903640918cc9bc9fc6e097dc/QSG_TE_0709-AIS_PLETHORA-X3_WW.pdf) [pitch 3](https://www.tcelectronic.com/en/products/0709-AIR) [pitch 4](https://tcelectronic.com/en/products/0709-AGR) [pitch 5](https://cdn.mediavalet.com/aunsw/musictribe/7oqt3nY_P0ypQrubxyiAZA/ZxnHhPbDPka4xmUQl3N2-Q/Original/Plethora_X5_X3_Release_notes_FW_v1_5_6.pdf) |
 | Pitch / preset recall | Up to127Boards of3pedals;75TonePrint favorites per effect. EDIT changes auto-save;PLAY HOTKNOB changesdo not. TonePrints include parameter values andknob/MASH mappings;MIDI canchangeBoards/controlparameters. Exact pitchmode/interval availability ineachX3TonePrint andgapless pitchchanges untested. |
 | Pitch / DSP resources | Pitch-specific CPU percentage andmeasured resource cost not published inchecked sources. Three slots are theBoard capacity,not33.3%CPU per pitchalgorithm. Manufacturer1.5.6 explicitly omitsInfinite reverb because ofsystemresourcecost evenwhenunused,requiringseparateHallOfFame2slot;this is qualitative sustainer evidence,not pitchDSPmeasurement. Published0.8–2.4ms device latency isnot pitch-specific tracking latency. |
 | Pitch / qualifications | Do not transfer the standalonepedals hardwarecontrols,TonePrintslotcounts,orallmodebehavior toX3. Infinite holds notes/chords but is not proof ofpolyphonictransposition. No trackingtest orinstalledfirmwarecheck performed. |
 | Pitch / comparison | [Polyphony, presets and DSP recap](../PITCH-SHIFTING.md). |
 
+Firmware rechecked on 2027-01-01. The pitch evidence retains its 2026-11-22 review date and original revision limits.
+
+Earlier firmware evidence as of 2026-11-22 · Manufacturer notes explicitly date1.5.6 forPX5andPX3. CurrentexactX3 productpage stillheads1.4.3 with1.3.11previous. Newer documentedrelease retained;presentdownload availability/lateststatus conflicts remain unresolved. No binary installed or update attempted.
+
 Sources checked:
 
+- [PLETHORA X3 product downloads](https://www.tcelectronic.com/en/products/0709-AIS) — Firmware 1.5.6 heads the downloads for 0709-AIS. Version 1.4.3 is previous. TonePrint 4.7.2 is separate. (checked 2027-01-01).
+- [PLETHORA X5/X3 firmware release notes](https://cdn-media.empowertribe.com/8377e195a6fc4dfd848c96bb48f84ade/Plethora_X5_X3_Release_notes_FW_v1_5_6.pdf) — Page 2 dates 1.5.6 to March 23, 2025 and explicitly names both PX3 and PX5. (checked 2027-01-01).
 - [TC Electronic PLETHORA X3 official launch video](https://www.youtube.com/watch?v=lLFVbJVetGg) — May26,2022 exactX3 launch;127miniBoards. (Manufacturer channel publication date/description inspected).
-- [TC Electronic PLETHORA X3 current exact0709-AIS page](https://www.tcelectronic.com/en/products/0709-AIS) — Namedpitchalgorithms,3slots,127Boards,75TonePrints;currentfirmwarelistheads1.4.3,not1.5.6. (Directmanufacturer page read).
+- [Historical listing at the 2026-11-22 audit · TC Electronic PLETHORA X3 current exact0709-AIS page](https://www.tcelectronic.com/en/products/0709-AIS) — Namedpitchalgorithms,3slots,127Boards,75TonePrints;currentfirmwarelistheads1.4.3,not1.5.6. (Directmanufacturer page read).
 - [TC Electronic shared X5/X3 firmware1.5.6 release notes](https://cdn.mediavalet.com/aunsw/musictribe/7oqt3nY_P0ypQrubxyiAZA/ZxnHhPbDPka4xmUQl3N2-Q/Original/Plethora_X5_X3_Release_notes_FW_v1_5_6.pdf) — ExplicitPX5andPX3 March23,2025;Infinite,momentarymodes,resource-drivenreverb omission. (Indexed originalmanufacturer firstpage read;directPDF500;earliercanonicalhistory retained).
 - [TC Electronic PLETHORA X3 V0.0 Quick Start Guide](https://cdn-media.empowertribe.com/a7147f29903640918cc9bc9fc6e097dc/QSG_TE_0709-AIS_PLETHORA-X3_WW.pdf) — EDITauto-save versusPLAYHOTKNOBexception;5rotaries3MASH,MiniB/MIDI/audioinventory. (Previously read directmanufacturer original;canonicalcontrolandsavingscope evidence reread).
 - [TC Electronic standalone BRAINWAVES PITCH SHIFTER](https://www.tcelectronic.com/en/products/0709-AIR) — Standalonepolyphonicshifting andindependentdualvoices±2octaves;notdirectX3confirmation. (Directmanufacturer featurelist read).
@@ -934,7 +940,7 @@ Checked2026-10-18.
 
 | Field | Evidence / qualification |
 |---|---|
-| Editor / current desktop listing | [Current exact-model page](https://www.tcelectronic.com/en/products/0709-AIS) lists **TonePrint4.7.2 for Windows/macOS**. Listed availability does not establish OS minima or tested compatibility. Its firmware list heads **1.4.3**,with1.3.11 previous;preserve the separate manufacturer1.5.6 release notes above. Omission does not prove withdrawal,unsupported hardware or a downgrade recommendation. |
+| Editor / current desktop listing | [Current exact-model page](https://www.tcelectronic.com/en/products/0709-AIS) lists **TonePrint4.7.2 for Windows/macOS**. Listed availability does not establish OS minima or tested compatibility. On 2027-01-01 the X3 listing showed **1.5.6** and moved 1.4.3 to previous versions. The earlier listing had shown 1.4.3 above 1.3.11. |
 | Display / original primary source restored | The page now links [manufacturer-hosted X3 guide](https://cdn-media.empowertribe.com/a7147f29903640918cc9bc9fc6e097dc/QSG_TE_0709-AIS_PLETHORA-X3_WW.pdf),**V0.0,©2022,35PDFpages**;printed18–19 independently confirms the existing LCD slot/PLAY/EDIT description. This is the same original revision,not proof of a newer V1.0 guide. Old mirror and failed endpoints retained. |
 | Expression / exact MIDI range | [Newly linked official X5/X3 table](https://cdn-media.empowertribe.com/c4ab468ba07f481080559bfc432c679c/PX5_3_MIDI_CC_table.pdf) prints **CC100:0–125→0–100%**,unlike adjacent0–127 mappings. Preserve this unusual range;126/127 behavior unverified. CC94/95 trigger Board down/up at64–127,0–63 inactive. MIDI expression still does not establish direct analog EXP or global master-volume assignment. |
 
@@ -980,7 +986,7 @@ Checked **2026-10-31**,[original manufacturer release-history PDF reproduction](
 | Live /1.5.6 reliability | **March23,2025:** fixes freezes during tap tempo orloading Boards with too many TempoSync-enabled slots,unwanted tuner-mode LED blinking,andintermittent reverb failure. No exact failing-slot threshold is published;do not infer a two-slot limit. |
 | MIDI /1.4.3 timing | **October19,2023:** fixes MIDI CCs being discarded immediately after a Board change,andcrashes from vigorous HOT KNOBZ adjustment when mapped to multiple delay times with tap enabled. These fixes do not establish zero switching latency orglobal-volume scope. |
 
-Installed behavior untested. Current X3 product listing still heads1.4.3 while the preserved manufacturer history includes1.5.6;no downgrade recommendation. Desktop OS minima remain unresolved. No local download,installation ordevice operation.
+Installed behavior untested. At the earlier review the X3 listing still showed 1.4.3. The 2027-01-01 check confirms the listing and release notes agree on 1.5.6. Desktop OS minima remain unresolved. No local download,installation ordevice operation.
 
 
 ### PLETHORA X3 — supplemental Indonesian used hardware offer
