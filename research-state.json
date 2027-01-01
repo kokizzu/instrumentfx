@@ -95635,7 +95635,7 @@
     "scope": "Explicit uncertainty signals in selected comparison field labels and values only; omissions, stale historical caveats and semantic conflicts need human review. Zero flags never means fully verified.",
     "model_count": 403,
     "models_with_signals": 403,
-    "flagged_field_count": 5544,
+    "flagged_field_count": 5566,
     "models": {
       "Alesis::MIDIverb 4": {
         "link": "brand/ALESIS.md#midiverb-4",
@@ -105359,6 +105359,13 @@
         "link": "brand/FENDER.md#tone-master-pro",
         "flagged_fields": [
           {
+            "field": "Expression / current firmware1.8 scope",
+            "source": "brand/FENDER.md",
+            "signals": [
+              "unverified"
+            ]
+          },
+          {
             "field": "Expression / host wiring and range conflict",
             "source": "brand/FENDER.md",
             "signals": [
@@ -105387,7 +105394,42 @@
             ]
           },
           {
+            "field": "Display / Song labels and Gig View",
+            "source": "brand/FENDER.md",
+            "signals": [
+              "not_established"
+            ]
+          },
+          {
             "field": "Display / editing and brightness",
+            "source": "brand/FENDER.md",
+            "signals": [
+              "unverified"
+            ]
+          },
+          {
+            "field": "Editor / App Store verification",
+            "source": "brand/FENDER.md",
+            "signals": [
+              "unresolved"
+            ]
+          },
+          {
+            "field": "Editor / iOS locale discrepancy",
+            "source": "brand/FENDER.md",
+            "signals": [
+              "unverified"
+            ]
+          },
+          {
+            "field": "Memory / microSD backups",
+            "source": "brand/FENDER.md",
+            "signals": [
+              "unverified"
+            ]
+          },
+          {
+            "field": "Memory / separate factory and cloud collections",
             "source": "brand/FENDER.md",
             "signals": [
               "unverified"
@@ -105408,10 +105450,24 @@
             ]
           },
           {
+            "field": "Processing / creative1.8 roles",
+            "source": "brand/FENDER.md",
+            "signals": [
+              "not_established"
+            ]
+          },
+          {
             "field": "Electric-to-acoustic simulation",
             "source": "brand/FENDER.md",
             "signals": [
               "not_established"
+            ]
+          },
+          {
+            "field": "IR / cabinet positioning",
+            "source": "brand/FENDER.md",
+            "signals": [
+              "unverified"
             ]
           },
           {
@@ -105430,6 +105486,13 @@
             ]
           },
           {
+            "field": "USB / dry-recording fader taps",
+            "source": "brand/FENDER.md",
+            "signals": [
+              "not_established"
+            ]
+          },
+          {
             "field": "USB / analog-loop boundary",
             "source": "brand/FENDER.md",
             "signals": [
@@ -105445,6 +105508,29 @@
           },
           {
             "field": "IDR Additional condition-unverified hardware ask,checked2026-10-31",
+            "source": "brand/FENDER.md",
+            "signals": [
+              "unknown",
+              "unverified"
+            ]
+          },
+          {
+            "field": "IDR Indonesian retailer,UK-plug variant;conflicting cached observations,checked2026-11-01",
+            "source": "brand/FENDER.md",
+            "signals": [
+              "unverified",
+              "conflict"
+            ]
+          },
+          {
+            "field": "IDR Non-Shopee EU-plug retail offer; condition unverified",
+            "source": "brand/FENDER.md",
+            "signals": [
+              "unverified"
+            ]
+          },
+          {
+            "field": "IDR Non-Shopee linked retail ask; condition unverified",
             "source": "brand/FENDER.md",
             "signals": [
               "unknown",
@@ -105494,6 +105580,48 @@
             ]
           },
           {
+            "field": "Expression / received MIDI sources",
+            "source": "brand/FENDER.md",
+            "signals": [
+              "not_established"
+            ]
+          },
+          {
+            "field": "Live / separate looper volume messages",
+            "source": "brand/FENDER.md",
+            "signals": [
+              "unverified"
+            ]
+          },
+          {
+            "field": "Display / Cerberus assignment frequency",
+            "source": "brand/FENDER.md",
+            "signals": [
+              "unverified"
+            ]
+          },
+          {
+            "field": "Controls / screen bypass gesture",
+            "source": "brand/FENDER.md",
+            "signals": [
+              "not_established"
+            ]
+          },
+          {
+            "field": "Memory / multi-IR Scene behavior",
+            "source": "brand/FENDER.md",
+            "signals": [
+              "not_established"
+            ]
+          },
+          {
+            "field": "Display / looper strip states",
+            "source": "brand/FENDER.md",
+            "signals": [
+              "not_established"
+            ]
+          },
+          {
             "field": "Editor platforms",
             "source": "brand/FENDER.md",
             "signals": [
@@ -105505,6 +105633,34 @@
             "source": "brand/FENDER.md",
             "signals": [
               "unresolved"
+            ]
+          },
+          {
+            "field": "IDR observations and qualifications",
+            "source": "brand/FENDER.md",
+            "signals": [
+              "unresolved"
+            ]
+          },
+          {
+            "field": "Tone Master Pro — firmware-qualified meter and EQ-label corrections",
+            "source": "brand/FENDER.md",
+            "signals": [
+              "not_established"
+            ]
+          },
+          {
+            "field": "Tone Master Pro — primary firmware1.8 expression scope",
+            "source": "brand/FENDER.md",
+            "signals": [
+              "unresolved"
+            ]
+          },
+          {
+            "field": "Firmware / first hardware release",
+            "source": "brand/FENDER.md",
+            "signals": [
+              "not_established"
             ]
           }
         ]
@@ -158630,10 +158786,10 @@
         "key": "Fender::Tone Master Pro",
         "canonical": "brand/FENDER.md#tone-master-pro",
         "synth": "Aethon / Cerberus / Wavemorph Polysynth",
-        "pitch": "Chromatic/Diatonic/Pedal Shifter; Pitch Sequencer; Virtual Capo polyphonic ±12semitones (firmware1.4)",
+        "pitch": "Chromatic/Diatonic/Pedal Shifter; Pitch Sequencer; Virtual Capo polyphonic ±12semitones (firmware1.4). Firmware 1.8.87 corrects a one-semitone error in the previous public beta at positive Virtual Capo settings from +1 to +12.",
         "instrument": "Electric-to-acoustic unverified",
         "qualification": "Synths1.7.53 (2025-12-03); newer Synthverb remains reverb",
-        "evidence_basis": "Existing canonical record and retained dated manufacturer evidence; not freshly reverified for this index. Focused Virtual Capo revision check2026-11-03; full current inventory remains unverified."
+        "evidence_basis": "Existing canonical record and retained dated manufacturer evidence; not freshly reverified for this index. Focused Virtual Capo revision check2026-11-03; full current inventory remains unverified. Virtual Capo release notes checked 2027-01-01 at https://support.fender.com/hc/en-us/articles/46768129660315-Fender-Tone-Master-Pro-Firmware-and-Pro-Control-App-Updates"
       },
       {
         "key": "Neural DSP::Quad Cortex",
@@ -190666,7 +190822,7 @@
       },
       "Fender::Tone Master Pro": {
         "model_key": "Fender::Tone Master Pro",
-        "checked_date": "2026-11-21",
+        "checked_date": "2027-01-01",
         "first_release": {
           "date": "2023-10-03",
           "precision": "day",
@@ -190677,19 +190833,19 @@
           "note": "Dated Fender launch announcement; exact first shipment not established."
         },
         "firmware": {
-          "version": "1.8.85",
-          "date": "2026-11-18",
+          "version": "1.8.87",
+          "date": "2026-11-23",
           "precision": "day",
           "status": "verified_latest",
           "source_urls": [
             "https://support.fender.com/hc/en-us/articles/46768129660315-Fender-Tone-Master-Pro-Firmware-and-Pro-Control-App-Updates"
           ],
-          "note": "Current maker release header and device download agree. Rebuilds Virtual Capo and rebrands Lightyear as licensed Greer Lightspeed. App1.8.10 and ASIO5.72.0 are separate products; no update installed."
+          "note": "Firmware 1.8.87 corrects a one-semitone error in the previous public beta at positive Virtual Capo settings from +1 to +12. Fender lists separate Pro Control builds for Mac (1.8.11.10267) and Windows (1.8.11.10280). The Windows ASIO driver is 5.72.0. The app is optional for firmware installation."
         },
         "pitch": {
           "status": "documented_polyphonic",
-          "algorithms": "Virtual Capo explicitly polyphonic, ±12semitones, with dry/shifted Mix. Firmware1.8.85 removes its old Resolution/Tracking controls. Other named pitch additions include Micro Shifter, Polygon Octave Shifter, PolyVoice Pitch Shifter, Granular Arpeggiator and Pitch Sequencer; their names alone do not establish identical input tracking or CPU cost.",
-          "preset": "Manufacturer firmware1.5 manual specifies504 user-created rig presets, with Factory/Cloud modes separate. Block Presets store reusable individual-block settings, not extra rig locations. Current1.8.85 memory allocation and factory fill were not independently counted.",
+          "algorithms": "Virtual Capo explicitly polyphonic, ±12semitones, with dry/shifted Mix. Firmware 1.8.85 removed the Resolution and Tracking controls. Firmware 1.8.87 corrects a one-semitone error in the previous public beta at positive Virtual Capo settings from +1 to +12. Other named pitch additions include Micro Shifter, Polygon Octave Shifter, PolyVoice Pitch Shifter, Granular Arpeggiator and Pitch Sequencer; their names alone do not establish identical input tracking or CPU cost.",
+          "preset": "Manufacturer firmware1.5 manual specifies504 user-created rig presets, with Factory/Cloud modes separate. Block Presets store reusable individual-block settings, not extra rig locations. Firmware 1.8.85 memory allocation and factory fill were not independently counted.",
           "dsp": "Maker says rebuilt Virtual Capo consumes the same CPU as its predecessor; no percentage or absolute cost supplied. Manufacturer1.5 manual describes additive blocks until resource limits gray out unavailable choices; no fixed current block ceiling established. Eight-core hardware is not evidence of eight equally allocated pitch slots.",
           "source_urls": [
             "https://support.fender.com/hc/en-us/articles/46768129660315-Fender-Tone-Master-Pro-Firmware-and-Pro-Control-App-Updates",
@@ -190702,6 +190858,12 @@
           ]
         },
         "sources": [
+          {
+            "url": "https://support.fender.com/hc/en-us/articles/46768129660315-Fender-Tone-Master-Pro-Firmware-and-Pro-Control-App-Updates",
+            "title": "Fender Tone Master Pro firmware history, November 23, 2026",
+            "access": "checked 2027-01-01",
+            "evidence": "Both the heading and the device download specify 1.8.87. The Virtual Capo fix concerns the previous public beta. The November 18 entry documents the algorithm rebuild and removed controls."
+          },
           {
             "url": "https://www.fender.com/newsroom/270203-fender-continues-legacy-of-boundless-sonic-innovation-with-tone-master-pro-a-digital-workstation-offering-quality-and-versatility-in-e/",
             "title": "Fender Tone Master Pro launch",
@@ -190725,14 +190887,104 @@
             "title": "Fender firmware1.5 owner manual reproduction",
             "access": "Manufacturer-authored manual body, cover/version and printed pages2/15 identified; host-generated FAQs excluded",
             "evidence": "504 user rigs; resource-dependent Add Block availability. Historical revision, not current numeric DSP benchmark."
+          },
+          {
+            "url": "https://apps.apple.com/us/app/fender-pro-control/id1520261115",
+            "title": "Fender Pro Control on the US App Store",
+            "evidence": "Bluetooth preset editing for Tone Master Pro on iPhone and iPad. The version history dates app 1.8.11 to November 24, 2026.",
+            "access": "checked 2027-01-01"
+          },
+          {
+            "url": "https://play.google.com/store/apps/details?hl=en_AU&id=com.fender.stompapp",
+            "title": "Fender Pro Control on Google Play",
+            "evidence": "Fender documents Android preset creation and editing over Bluetooth.",
+            "access": "checked 2027-01-01"
           }
         ],
         "duration": {
-          "minimum_days": 1142,
-          "maximum_days": 1142,
-          "label": "3.13 years"
+          "minimum_days": 1147,
+          "maximum_days": 1147,
+          "label": "3.14 years"
         },
-        "audit_format": "firmware-pitch-v1"
+        "audit_format": "firmware-pitch-v1",
+        "prior_audits": [
+          {
+            "model_key": "Fender::Tone Master Pro",
+            "checked_date": "2026-11-21",
+            "first_release": {
+              "date": "2023-10-03",
+              "precision": "day",
+              "kind": "manufacturer launch announcement proxy",
+              "source_urls": [
+                "https://www.fender.com/newsroom/270203-fender-continues-legacy-of-boundless-sonic-innovation-with-tone-master-pro-a-digital-workstation-offering-quality-and-versatility-in-e/"
+              ],
+              "note": "Dated Fender launch announcement; exact first shipment not established."
+            },
+            "firmware": {
+              "version": "1.8.85",
+              "date": "2026-11-18",
+              "precision": "day",
+              "status": "verified_latest",
+              "source_urls": [
+                "https://support.fender.com/hc/en-us/articles/46768129660315-Fender-Tone-Master-Pro-Firmware-and-Pro-Control-App-Updates"
+              ],
+              "note": "Current maker release header and device download agree. Rebuilds Virtual Capo and rebrands Lightyear as licensed Greer Lightspeed. App1.8.10 and ASIO5.72.0 are separate products; no update installed."
+            },
+            "pitch": {
+              "status": "documented_polyphonic",
+              "algorithms": "Virtual Capo explicitly polyphonic, ±12semitones, with dry/shifted Mix. Firmware1.8.85 removes its old Resolution/Tracking controls. Other named pitch additions include Micro Shifter, Polygon Octave Shifter, PolyVoice Pitch Shifter, Granular Arpeggiator and Pitch Sequencer; their names alone do not establish identical input tracking or CPU cost.",
+              "preset": "Manufacturer firmware1.5 manual specifies504 user-created rig presets, with Factory/Cloud modes separate. Block Presets store reusable individual-block settings, not extra rig locations. Current1.8.85 memory allocation and factory fill were not independently counted.",
+              "dsp": "Maker says rebuilt Virtual Capo consumes the same CPU as its predecessor; no percentage or absolute cost supplied. Manufacturer1.5 manual describes additive blocks until resource limits gray out unavailable choices; no fixed current block ceiling established. Eight-core hardware is not evidence of eight equally allocated pitch slots.",
+              "source_urls": [
+                "https://support.fender.com/hc/en-us/articles/46768129660315-Fender-Tone-Master-Pro-Firmware-and-Pro-Control-App-Updates",
+                "https://www.fender.com/articles/parts-and-accessories/unlock-new-effects-with-tone-master-pro-update",
+                "https://manualzz.com/doc/84104650/fender-tone-master-pro%C2%AE-owner-s-manual"
+              ],
+              "measurements": [],
+              "notes": [
+                "Legacy Virtual Capo Resolution/Tracking trade-offs retained below only as historical behavior. Newly rebuilt algorithm supersedes them for1.8.85. Manufacturer performance claims are not measured latency or a device test."
+              ]
+            },
+            "sources": [
+              {
+                "url": "https://www.fender.com/newsroom/270203-fender-continues-legacy-of-boundless-sonic-innovation-with-tone-master-pro-a-digital-workstation-offering-quality-and-versatility-in-e/",
+                "title": "Fender Tone Master Pro launch",
+                "access": "Direct/indexed manufacturer datelined newsroom release",
+                "evidence": "October3,2023 launch announcement;8-core hardware."
+              },
+              {
+                "url": "https://support.fender.com/hc/en-us/articles/46768129660315-Fender-Tone-Master-Pro-Firmware-and-Pro-Control-App-Updates",
+                "title": "Fender current Tone Master Pro firmware history",
+                "access": "Direct maker support page, November18,2026 header",
+                "evidence": "Device1.8.85; new polyphonic Virtual Capo ±12st, unchanged CPU, old controls removed; prior pitch-family additions separately versioned."
+              },
+              {
+                "url": "https://www.fender.com/articles/parts-and-accessories/unlock-new-effects-with-tone-master-pro-update",
+                "title": "Fender rebuilt Virtual Capo announcement",
+                "access": "Direct maker article; matches current firmware notes",
+                "evidence": "Polyphonic ±12st, Mix blends original and shifted signal; licensed Greer rename."
+              },
+              {
+                "url": "https://manualzz.com/doc/84104650/fender-tone-master-pro%C2%AE-owner-s-manual",
+                "title": "Fender firmware1.5 owner manual reproduction",
+                "access": "Manufacturer-authored manual body, cover/version and printed pages2/15 identified; host-generated FAQs excluded",
+                "evidence": "504 user rigs; resource-dependent Add Block availability. Historical revision, not current numeric DSP benchmark."
+              }
+            ],
+            "duration": {
+              "minimum_days": 1142,
+              "maximum_days": 1142,
+              "label": "3.13 years"
+            },
+            "audit_format": "firmware-pitch-v1"
+          }
+        ],
+        "pitch_checked_date": "2027-01-01",
+        "firmware_checked_date": "2027-01-01",
+        "notes": [
+          "Firmware and the Virtual Capo correction checked 2027-01-01. Existing memory and DSP evidence retains its stated revision limits. No device retest.",
+          "Earlier firmware evidence as of 2026-11-21 · Current maker release header and device download agree. Rebuilds Virtual Capo and rebrands Lightyear as licensed Greer Lightspeed. App1.8.10 and ASIO5.72.0 are separate products; no update installed."
+        ]
       },
       "Flamma::FB200": {
         "model_key": "Flamma::FB200",
@@ -220622,8 +220874,8 @@
     "next_models": [],
     "status": "all_models_checked_with_explicit_gaps",
     "completed_model_count": 403,
-    "last_model": "Darkglass::Anagram",
-    "last_commit_parent": "f29352e024193b6b5bd41f1500f44603d28069df",
+    "last_model": "Fender::Tone Master Pro",
+    "last_commit_parent": "a5cdf55d568240205d8d27fba22d2a5d8a15e337",
     "format_version": "firmware-pitch-v1",
     "pitch_next_models": [],
     "pitch_completed_model_count": 403,
@@ -232740,9 +232992,9 @@
         "Windows": 207,
         "Mac": 208,
         "Linux": 58,
-        "Android": 68,
-        "iPhone": 79,
-        "iPad": 66,
+        "Android": 69,
+        "iPhone": 80,
+        "iPad": 67,
         "Web": 36,
         "Fire OS": 6
       }
@@ -233441,12 +233693,17 @@
         "app": "Pro Control",
         "platforms": [
           "Windows",
-          "Mac"
+          "Mac",
+          "Android",
+          "iPhone",
+          "iPad"
         ],
         "sources": [
-          "https://support.fender.com/hc/en-us/articles/46768129660315-Fender-Tone-Master-Pro-Firmware-and-Pro-Control-App-Updates"
+          "https://support.fender.com/hc/en-us/articles/46768129660315-Fender-Tone-Master-Pro-Firmware-and-Pro-Control-App-Updates",
+          "https://apps.apple.com/us/app/fender-pro-control/id1520261115",
+          "https://play.google.com/store/apps/details?hl=en_AU&id=com.fender.stompapp"
         ],
-        "notes": ""
+        "notes": "Bluetooth preset editing on [Android](https://play.google.com/store/apps/details?hl=en_AU&id=com.fender.stompapp) and [iPhone/iPad](https://apps.apple.com/us/app/fender-pro-control/id1520261115). Match the app and firmware release series."
       },
       {
         "tier": "Official",

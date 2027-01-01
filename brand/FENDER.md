@@ -285,22 +285,29 @@ Original11-page PR6171 owner-manual pages corroborate the mirrored guide's effec
 | Field | Sourced finding |
 |---|---|
 | Firmware / first hardware release | 2023-10-03 (manufacturer launch announcement proxy). Dated Fender launch announcement; exact first shipment not established. [launch 1](https://www.fender.com/newsroom/270203-fender-continues-legacy-of-boundless-sonic-innovation-with-tone-master-pro-a-digital-workstation-offering-quality-and-versatility-in-e/) |
-| Firmware / latest verification | 1.8.85 — Latest verified. Current maker release header and device download agree. Rebuilds Virtual Capo and rebrands Lightyear as licensed Greer Lightspeed. App1.8.10 and ASIO5.72.0 are separate products; no update installed. [firmware 1](https://support.fender.com/hc/en-us/articles/46768129660315-Fender-Tone-Master-Pro-Firmware-and-Pro-Control-App-Updates) |
-| Firmware / release date | 2026-11-18 (day precision) |
-| Firmware / release-to-update duration | 3.13 years; observed release span, not continuous support or promised future updates. |
-| Firmware / audit date | 2026-11-21; [firmware recap](../FIRMWARE-UPDATES.md). |
-| Pitch / note handling | Documented polyphonic. Virtual Capo explicitly polyphonic, ±12semitones, with dry/shifted Mix. Firmware1.8.85 removes its old Resolution/Tracking controls. Other named pitch additions include Micro Shifter, Polygon Octave Shifter, PolyVoice Pitch Shifter, Granular Arpeggiator and Pitch Sequencer; their names alone do not establish identical input tracking or CPU cost. [pitch 1](https://support.fender.com/hc/en-us/articles/46768129660315-Fender-Tone-Master-Pro-Firmware-and-Pro-Control-App-Updates) [pitch 2](https://www.fender.com/articles/parts-and-accessories/unlock-new-effects-with-tone-master-pro-update) [pitch 3](https://manualzz.com/doc/84104650/fender-tone-master-pro%C2%AE-owner-s-manual) |
-| Pitch / preset recall | Manufacturer firmware1.5 manual specifies504 user-created rig presets, with Factory/Cloud modes separate. Block Presets store reusable individual-block settings, not extra rig locations. Current1.8.85 memory allocation and factory fill were not independently counted. |
+| Firmware / latest verification | 1.8.87 — Latest verified. Firmware 1.8.87 corrects a one-semitone error in the previous public beta at positive Virtual Capo settings from +1 to +12. Fender lists separate Pro Control builds for Mac (1.8.11.10267) and Windows (1.8.11.10280). The Windows ASIO driver is 5.72.0. The app is optional for firmware installation. [firmware 1](https://support.fender.com/hc/en-us/articles/46768129660315-Fender-Tone-Master-Pro-Firmware-and-Pro-Control-App-Updates) |
+| Firmware / release date | 2026-11-23 (day precision) |
+| Firmware / release-to-update duration | 3.14 years; observed release span, not continuous support or promised future updates. |
+| Firmware / audit date | 2027-01-01; [firmware recap](../FIRMWARE-UPDATES.md). |
+| Pitch / note handling | Documented polyphonic. Virtual Capo explicitly polyphonic, ±12semitones, with dry/shifted Mix. Firmware 1.8.85 removed the Resolution and Tracking controls. Firmware 1.8.87 corrects a one-semitone error in the previous public beta at positive Virtual Capo settings from +1 to +12. Other named pitch additions include Micro Shifter, Polygon Octave Shifter, PolyVoice Pitch Shifter, Granular Arpeggiator and Pitch Sequencer; their names alone do not establish identical input tracking or CPU cost. [pitch 1](https://support.fender.com/hc/en-us/articles/46768129660315-Fender-Tone-Master-Pro-Firmware-and-Pro-Control-App-Updates) [pitch 2](https://www.fender.com/articles/parts-and-accessories/unlock-new-effects-with-tone-master-pro-update) [pitch 3](https://manualzz.com/doc/84104650/fender-tone-master-pro%C2%AE-owner-s-manual) |
+| Pitch / preset recall | Manufacturer firmware1.5 manual specifies504 user-created rig presets, with Factory/Cloud modes separate. Block Presets store reusable individual-block settings, not extra rig locations. Firmware 1.8.85 memory allocation and factory fill were not independently counted. |
 | Pitch / DSP resources | Maker says rebuilt Virtual Capo consumes the same CPU as its predecessor; no percentage or absolute cost supplied. Manufacturer1.5 manual describes additive blocks until resource limits gray out unavailable choices; no fixed current block ceiling established. Eight-core hardware is not evidence of eight equally allocated pitch slots. |
 | Pitch / qualifications | Legacy Virtual Capo Resolution/Tracking trade-offs retained below only as historical behavior. Newly rebuilt algorithm supersedes them for1.8.85. Manufacturer performance claims are not measured latency or a device test. |
 | Pitch / comparison | [Polyphony, presets and DSP recap](../PITCH-SHIFTING.md). |
 
+Firmware and the Virtual Capo correction checked 2027-01-01. Existing memory and DSP evidence retains its stated revision limits. No device retest.
+
+Earlier firmware evidence as of 2026-11-21 · Current maker release header and device download agree. Rebuilds Virtual Capo and rebrands Lightyear as licensed Greer Lightspeed. App1.8.10 and ASIO5.72.0 are separate products; no update installed.
+
 Sources checked:
 
+- [Fender Tone Master Pro firmware history, November 23, 2026](https://support.fender.com/hc/en-us/articles/46768129660315-Fender-Tone-Master-Pro-Firmware-and-Pro-Control-App-Updates) — Both the heading and the device download specify 1.8.87. The Virtual Capo fix concerns the previous public beta. The November 18 entry documents the algorithm rebuild and removed controls. (checked 2027-01-01).
 - [Fender Tone Master Pro launch](https://www.fender.com/newsroom/270203-fender-continues-legacy-of-boundless-sonic-innovation-with-tone-master-pro-a-digital-workstation-offering-quality-and-versatility-in-e/) — October3,2023 launch announcement;8-core hardware. (Direct/indexed manufacturer datelined newsroom release).
 - [Fender current Tone Master Pro firmware history](https://support.fender.com/hc/en-us/articles/46768129660315-Fender-Tone-Master-Pro-Firmware-and-Pro-Control-App-Updates) — Device1.8.85; new polyphonic Virtual Capo ±12st, unchanged CPU, old controls removed; prior pitch-family additions separately versioned. (Direct maker support page, November18,2026 header).
 - [Fender rebuilt Virtual Capo announcement](https://www.fender.com/articles/parts-and-accessories/unlock-new-effects-with-tone-master-pro-update) — Polyphonic ±12st, Mix blends original and shifted signal; licensed Greer rename. (Direct maker article; matches current firmware notes).
 - [Fender firmware1.5 owner manual reproduction](https://manualzz.com/doc/84104650/fender-tone-master-pro%C2%AE-owner-s-manual) — 504 user rigs; resource-dependent Add Block availability. Historical revision, not current numeric DSP benchmark. (Manufacturer-authored manual body, cover/version and printed pages2/15 identified; host-generated FAQs excluded).
+- [Fender Pro Control on the US App Store](https://apps.apple.com/us/app/fender-pro-control/id1520261115) — Bluetooth preset editing for Tone Master Pro on iPhone and iPad. The version history dates app 1.8.11 to November 24, 2026. (checked 2027-01-01).
+- [Fender Pro Control on Google Play](https://play.google.com/store/apps/details?hl=en_AU&id=com.fender.stompapp) — Fender documents Android preset creation and editing over Bluetooth. (checked 2027-01-01).
 
 <!-- firmware-pitch:Fender::Tone Master Pro ends -->
 
@@ -366,7 +373,7 @@ Sources checked:
 | Processing / envelope and reverb control revisions | **1.6.48 (August27,2025)** improves Slow Attack retrigger behavior andfixes Shimmer Reverb Damping control; **1.8.45 (June3,2026)** adjusts Filtron Gain-control sensitivity for guitar/bass response. These are algorithm/control changes,not new models,physical knobs ormeasured pitch tracking. [Exact release qualifications](#tone-master-pro--envelope-and-reverb-control-revisions). |
 | Processing / creative1.8 roles | [Manufacturer descriptions](#tone-master-pro--18-pitched-delay-reverb-and-sequencing-roles) distinguish Prismatic pitched delay,Spectral pitch-shifted reverb,Cirrostratus Synthverb andPitch Sequencer. Sequencer freeze language doesnot establish buffer architecture orpolyphonic tracking. |
 | Synth | **Yes: Aethon Polysynth,Cerberus Polysynth,Wavemorph Polysynth**, introduced in1.7.53. Later Cirrostratus Synthverb is separately a reverb algorithm, not an additional verified general synthesizer. [R] |
-| Pitch / Virtual Capo | Firmware1.4 documents polyphonic ±12semitones with tracking/transient trade-offs; [revision-qualified details](#tone-master-pro--virtual-capo-polyphony-and-tracking-trade-offs). Synth tracking remains separate. |
+| Pitch / Virtual Capo | [Firmware 1.8.87](https://support.fender.com/hc/en-us/articles/46768129660315-Fender-Tone-Master-Pro-Firmware-and-Pro-Control-App-Updates) fixes the previous public beta’s one-semitone error at +1 through +12. The polyphonic ±12-semitone algorithm was rebuilt in 1.8.85. The earlier 1.4 controls are historical. [revision-qualified details](#tone-master-pro--virtual-capo-polyphony-and-tracking-trade-offs). Synth tracking remains separate. |
 | Pitch / special additions1.6.34 | [22 named release additions](#tone-master-pro--missing-1634-effect-inventory-and-cab-boundary), including PolyVoice Pitch Shifter, Polygon Octave Shifter and Granular Arpeggiator. Names do not establish synth-input polyphony. |
 | Electric-to-acoustic simulation | **Not established**. Acoustasonic preamp is documented for piezo-equipped electric/acoustic instruments; this alone does not prove an electric-to-acoustic simulator. [G] |
 | IR / cabinet positioning | [Firmware1.5 matrix](#tone-master-pro--cabinet-microphone-position-selection):32 placements fromfour speaker positions×eight distances,plus on/off-axis selection. These are IR variations,not32 cabinets,extra processing blocks oruser slots;current1.8 equivalence unverified. |
@@ -394,7 +401,7 @@ Four send/return pairs: **loops1/2 are fixed analog pre-conversion loops**, usef
 
 **Power: universal100–240 V AC,50/60 Hz,40 W**, supplied IEC cable; no DC pedal-adapter polarity applies. Regional store120V/230V labels are not a substitute for the manufacturer's universal input specification. Internal battery and USB-powered operation are not documented. [MS,M4]
 
-**Pro Control full editor: Windows 10 x64 22H2 / Windows 11, macOS 12.7+, iOS 15+, Android 8 arm64-v8a+.** These are the current retrieved requirements in the July 15, 2026 firmware 1.8.58 entry; its desktop app builds are Mac 1.8.4.9728 and PC 1.8.4.9733. The June 3 entry listed iOS 13.1+; retain that as historical compatibility, not the current minimum. Mobile editing is documented, not merely Bluetooth audio. Linux editor remains unverified. Firmware and app release generation must match. [R,J]
+**Pro Control full editor: Windows 10 x64 22H2 / Windows 11, macOS 12.7+, iOS 15+, Android 8 arm64-v8a+.** [Fender’s November 23 release](https://support.fender.com/hc/en-us/articles/46768129660315-Fender-Tone-Master-Pro-Firmware-and-Pro-Control-App-Updates) lists Mac 1.8.11.10267 and Windows 1.8.11.10280. The [App Store](https://apps.apple.com/us/app/fender-pro-control/id1520261115) and [Google Play](https://play.google.com/store/apps/details?hl=en_AU&id=com.fender.stompapp) confirm Bluetooth preset editing on iPhone, iPad and Android. The July 15, 2026 firmware 1.8.58 entry lists older builds of Mac 1.8.4.9728 and PC 1.8.4.9733. The June 3 entry listed iOS 13.1+; retain that as historical compatibility, not the current minimum. Mobile editing is documented, not merely Bluetooth audio. Linux editor remains unverified. Firmware and app release generation must match. [R,J]
 
 **USB4-in/4-out**, standard dry/processed recording and reamping; internal44.1 kHz, project synchronization44.1/48/88.2/96 kHz. In standard mode computer-return3/4 are disabled; reamp mode enables them for instrument/mic reamping and mutes the physical inputs. Windows ASIO driver is separate from the editor. [P,M35,R]
 
@@ -441,7 +448,7 @@ Official [release history](https://support.fender.com/hc/en-gb/articles/46768129
 | Field | Manufacturer qualification |
 |---|---|
 | Display / historical strip fixes | **1.7.75,January28,2026** records fixes for blank strips when selecting Setlist Mode in Pro Control or Preset View within a Setlist, and incorrect strip view after exiting DAW Mode. These are release-note claims,not tested hardware behavior or extra physical displays. |
-| Editor / current minimums | Current entry lists Pro Control **Mac1.8.4.9728 / PC1.8.4.9733**,macOS12.7+,Windows10x64 22H2+/11,**iOS15+**,Android8+arm64-v8a. The June entry’s iOS13.1+ remains historical. Firmware/app release generations must match; no software installed. |
+| Editor / July 2026 requirements | The July 15 entry lists Pro Control **Mac1.8.4.9728 / PC1.8.4.9733**,macOS12.7+,Windows10x64 22H2+/11,**iOS15+**,Android8+arm64-v8a. The June entry’s iOS13.1+ remains historical. Firmware/app release generations must match; no software installed. |
 
 ### Tone Master Pro — current product-page count conflicts
 
@@ -736,6 +743,8 @@ The card backs up settings,presets andIRs. No numeric minimum/maximum capacity,s
 The current GuideH PDF still fails through the reader with unsupported document/pdf type. Exact Shopee searches resurfaced the existing GH andSevenStereo offers,without new condition/stock verification. They do not resolve manufacturer specifications;all older prices and qualifications remain.
 
 ### Tone Master Pro — Virtual Capo polyphony and tracking trade-offs
+
+**[November 2026 revision](https://support.fender.com/hc/en-us/articles/46768129660315-Fender-Tone-Master-Pro-Firmware-and-Pro-Control-App-Updates).** Firmware 1.8.87 corrects a one-semitone error in the previous public beta at positive Virtual Capo settings from +1 to +12. The 1.8.85 rebuild removed Resolution and Tracking. The following settings apply to the earlier guide.
 
 Checked **2026-11-03**, manufacturer **Model Guide firmware1.4,printedp88**, [original document reproduction](https://www.scribd.com/document/830997091/OM-2274900000-Tone-Master-Pro-Model-Guide-EN). Cover,contents and Fender imprint identify this revision; host-generated summaries excluded.
 
