@@ -95635,7 +95635,7 @@
     "scope": "Explicit uncertainty signals in selected comparison field labels and values only; omissions, stale historical caveats and semantic conflicts need human review. Zero flags never means fully verified.",
     "model_count": 403,
     "models_with_signals": 403,
-    "flagged_field_count": 5615,
+    "flagged_field_count": 5618,
     "models": {
       "Alesis::MIDIverb 4": {
         "link": "brand/ALESIS.md#midiverb-4",
@@ -116605,6 +116605,27 @@
             "source": "brand/MOOER.md",
             "signals": [
               "question_mark"
+            ]
+          },
+          {
+            "field": "Firmware / first hardware release",
+            "source": "brand/MOOER.md",
+            "signals": [
+              "unresolved"
+            ]
+          },
+          {
+            "field": "Firmware / latest verification",
+            "source": "brand/MOOER.md",
+            "signals": [
+              "unverified"
+            ]
+          },
+          {
+            "field": "Pitch / note handling",
+            "source": "brand/MOOER.md",
+            "signals": [
+              "unverified"
             ]
           }
         ]
@@ -199342,7 +199363,7 @@
       },
       "MOOER::GE1000 Li": {
         "model_key": "MOOER::GE1000 Li",
-        "checked_date": "2026-11-22",
+        "checked_date": "2027-01-01",
         "first_release": {
           "date": "2024-01-25",
           "precision": "day",
@@ -199354,17 +199375,16 @@
           "note": "Joint GE1000/GE1000 Li official demo indexed on 2024-01-25. Public launch proxy; earliest shipment and earlier trade-show availability unresolved."
         },
         "firmware": {
-          "version": "3.1.0 (explicit device firmware); 3.1.1 app package separately listed",
+          "version": "3.1.0 (device), 3.1.1 (Studio update, device build unconfirmed)",
           "date": "2026-07-15",
           "precision": "day",
           "status": "latest_located",
           "source_urls": [
             "https://www.mooeraudio.com/Downloads_xq/4.html",
             "https://cn.mooeraudio.com/Downloads_xq/2.html",
-            "https://www.mooeraudio.com/products/224.html",
-            "https://shop.warwick.de/media/55/3c/7c/1750089556/53668503f536bd30_ME_GE1000_Manual_2.5_EN.pdf.pdf?ts=1750089556"
+            "https://www.mooeraudio.com/products/224.html"
           ],
-          "note": "Shared GE1000-series updater documented in the joint GE1000/GE1000 Li manual. Explicit device 3.1.0 release dated July 15, 2026; newer July 28 entry is APP/MS_For_GE1000 3.1.1, whose bundled device payload was not checked. Latest-device claim remains qualified. NAM A2 Lite is native; A1 requires conversion. Cloud and USB-driver releases are separate."
+          "note": "The joint GE1000 and GE1000 Li manual documents a shared updater. The last explicit device version is 3.1.0. Studio 3.1.1 leads the firmware sections for the series but its installed Li build remains unconfirmed. Cloud 2.0.0 (December 21, 2026) is a mobile app update."
         },
         "pitch": {
           "status": "documented_polyphonic",
@@ -199380,6 +199400,24 @@
           ]
         },
         "sources": [
+          {
+            "url": "https://www.mooeraudio.com/Downloads_xq/4.html",
+            "title": "GE1000 firmware and mobile app history",
+            "access": "checked 2027-01-01",
+            "evidence": "Studio 3.1.1 improves NAM A2 Lite playback and import volume balance. A1 requires conversion. Windows 10+ and macOS 10.13+ are listed. Cloud 2.0.0 is a separate app update."
+          },
+          {
+            "url": "https://cn.mooeraudio.com/Downloads_xq/2.html",
+            "title": "GE1000 Chinese firmware and app history",
+            "access": "checked 2027-01-01",
+            "evidence": "The firmware section separates MS_For_GE1000_V3.1.1 from the explicitly labeled firmware 3.1.0. Minimum macOS 12.0 conflicts with the English page."
+          },
+          {
+            "url": "https://www.mooeraudio.com/products/224.html",
+            "title": "GE1000 and GE1000 Li manufacturer page",
+            "access": "checked 2027-01-01",
+            "evidence": "MOOER identifies the standard and battery variants together. Shared updater scope is documented in the retained joint manual."
+          },
           {
             "url": "https://www.effectsdatabase.com/model/mooer/ge1000/li",
             "title": "GE1000 Li official-video publication index",
@@ -199422,7 +199460,99 @@
           "maximum_days": 902,
           "label": "2.47 years"
         },
-        "audit_format": "firmware-pitch-v1"
+        "audit_format": "firmware-pitch-v1",
+        "prior_audits": [
+          {
+            "model_key": "MOOER::GE1000 Li",
+            "checked_date": "2026-11-22",
+            "first_release": {
+              "date": "2024-01-25",
+              "precision": "day",
+              "kind": "manufacturer_demo_date_index_proxy",
+              "source_urls": [
+                "https://www.effectsdatabase.com/model/mooer/ge1000/li",
+                "https://www.youtube.com/watch?v=JNnjGTvPVxE"
+              ],
+              "note": "Joint GE1000/GE1000 Li official demo indexed on 2024-01-25. Public launch proxy; earliest shipment and earlier trade-show availability unresolved."
+            },
+            "firmware": {
+              "version": "3.1.0 (explicit device firmware); 3.1.1 app package separately listed",
+              "date": "2026-07-15",
+              "precision": "day",
+              "status": "latest_located",
+              "source_urls": [
+                "https://www.mooeraudio.com/Downloads_xq/4.html",
+                "https://cn.mooeraudio.com/Downloads_xq/2.html",
+                "https://www.mooeraudio.com/products/224.html",
+                "https://shop.warwick.de/media/55/3c/7c/1750089556/53668503f536bd30_ME_GE1000_Manual_2.5_EN.pdf.pdf?ts=1750089556"
+              ],
+              "note": "Shared GE1000-series updater documented in the joint GE1000/GE1000 Li manual. Explicit device 3.1.0 release dated July 15, 2026; newer July 28 entry is APP/MS_For_GE1000 3.1.1, whose bundled device payload was not checked. Latest-device claim remains qualified. NAM A2 Lite is native; A1 requires conversion. Cloud and USB-driver releases are separate."
+            },
+            "pitch": {
+              "status": "documented_polyphonic",
+              "algorithms": "Manufacturer manual lists Poly Shift as a poly pitch shifter with ±1 octave range, plus Detune, Octave and Harmony in the modulation category. Poly classification applies to Poly Shift; Harmony polyphony and measured tracking/latency remain unverified.",
+              "preset": "255 slots across 85 banks of three. Presets store module types, sequence, on/off, parameters and expression settings; SAVE confirms destination. Exact held-pedal position recall untested.",
+              "dsp": "Fourteen chain positions support repeated modules within DSP limits. DSP is reserved by module presence, independent of bypass or parameter settings. Exhausted choices gray out; Groove Station adds load, and meter updates lag. No isolated Poly Shift percentage located.",
+              "source_urls": [
+                "https://shop.warwick.de/media/55/3c/7c/1750089556/53668503f536bd30_ME_GE1000_Manual_2.5_EN.pdf.pdf?ts=1750089556"
+              ],
+              "measurements": [],
+              "notes": [
+                "Joint manufacturer GE1000/GE1000 Li 2.5 manual explicitly covers the battery model; no isolated Li DSP or tracking measurement. Later firmware may differ."
+              ]
+            },
+            "sources": [
+              {
+                "url": "https://www.effectsdatabase.com/model/mooer/ge1000/li",
+                "title": "GE1000 Li official-video publication index",
+                "access": "Index read; date proxy for embedded manufacturer video only",
+                "evidence": "Joint official demo indexed 2024-01-25; exact first shipment unresolved."
+              },
+              {
+                "url": "https://www.youtube.com/watch?v=JNnjGTvPVxE",
+                "title": "MOOER GE1000/GE1000 Li Multi-Effect Official Demo",
+                "access": "Official-channel indexed identity read; direct open failed",
+                "evidence": "Exact official video linked from dated index."
+              },
+              {
+                "url": "https://www.mooeraudio.com/Downloads_xq/4.html",
+                "title": "GE1000 English firmware downloads and notes",
+                "access": "Manufacturer exact-model changelog read",
+                "evidence": "GE1000 3.1.0 dated 2026-07-15; APP 3.1.1 dated July 28; A2 Lite native versus A1 conversion."
+              },
+              {
+                "url": "https://cn.mooeraudio.com/Downloads_xq/2.html",
+                "title": "GE1000 Chinese firmware downloads and notes",
+                "access": "Manufacturer exact-model page read",
+                "evidence": "Explicit device firmware V3.1.0 versus MS_For_GE1000 V3.1.1 entry."
+              },
+              {
+                "url": "https://shop.warwick.de/media/55/3c/7c/1750089556/53668503f536bd30_ME_GE1000_Manual_2.5_EN.pdf.pdf?ts=1750089556",
+                "title": "GE1000/GE1000 Li Owner’s Manual — 2.5 English",
+                "access": "Manufacturer-authored PDF body read on distributor mirror",
+                "evidence": "Joint manual covers both variants; same software updater, Poly Shift, preset storage and DSP reservation rules."
+              },
+              {
+                "url": "https://www.mooeraudio.com/products/224.html",
+                "title": "GE1000/GE1000 Li joint manufacturer page",
+                "access": "Manufacturer page read",
+                "evidence": "GE1000 Li explicitly identified as integrated-battery version of the joint processor family."
+              }
+            ],
+            "duration": {
+              "minimum_days": 902,
+              "maximum_days": 902,
+              "label": "2.47 years"
+            },
+            "audit_format": "firmware-pitch-v1"
+          }
+        ],
+        "pitch_checked_date": "2026-11-22",
+        "firmware_checked_date": "2027-01-01",
+        "notes": [
+          "Firmware rechecked on 2027-01-01. The pitch evidence retains its 2026-11-22 review date and original revision limits.",
+          "Earlier firmware evidence as of 2026-11-22 · Shared GE1000-series updater documented in the joint GE1000/GE1000 Li manual. Explicit device 3.1.0 release dated July 15, 2026; newer July 28 entry is APP/MS_For_GE1000 3.1.1, whose bundled device payload was not checked. Latest-device claim remains qualified. NAM A2 Lite is native; A1 requires conversion. Cloud and USB-driver releases are separate."
+        ]
       },
       "MOOER::GE200 Pro": {
         "model_key": "MOOER::GE200 Pro",
@@ -222756,8 +222886,8 @@
     "next_models": [],
     "status": "all_models_checked_with_explicit_gaps",
     "completed_model_count": 403,
-    "last_model": "MOOER::GE1000",
-    "last_commit_parent": "125b45ceb4f8f9e073e9fd0d06e724a1c1e9e2d5",
+    "last_model": "MOOER::GE1000 Li",
+    "last_commit_parent": "35f1db7eb2a1defb7c8684978dcd0ee3e854f111",
     "format_version": "firmware-pitch-v1",
     "pitch_next_models": [],
     "pitch_completed_model_count": 403,
@@ -236408,9 +236538,10 @@
         ],
         "sources": [
           "https://www.mooeraudio.com/Downloads_xq/4.html",
-          "https://cn.mooeraudio.com/Downloads_xq/2.html"
+          "https://cn.mooeraudio.com/Downloads_xq/2.html",
+          "https://www.mooeraudio.com/products/224.html"
         ],
-        "notes": "GE1000 Studio 3.1.1. Windows 10+. The [English](https://www.mooeraudio.com/Downloads_xq/4.html) and [Chinese](https://cn.mooeraudio.com/Downloads_xq/2.html) pages give different macOS minimums (10.13 and 12.0)."
+        "notes": "GE1000 series Studio 3.1.1. Windows 10+. The [English](https://www.mooeraudio.com/Downloads_xq/4.html) and [Chinese](https://cn.mooeraudio.com/Downloads_xq/2.html) pages give different macOS minimums (10.13 and 12.0)."
       },
       {
         "tier": "Official",
