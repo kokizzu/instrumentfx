@@ -95633,7 +95633,7 @@
     "scope": "Explicit uncertainty signals in selected comparison field labels and values only; omissions, stale historical caveats and semantic conflicts need human review. Zero flags never means fully verified.",
     "model_count": 403,
     "models_with_signals": 403,
-    "flagged_field_count": 5505,
+    "flagged_field_count": 5515,
     "models": {
       "Alesis::MIDIverb 4": {
         "link": "brand/ALESIS.md#midiverb-4",
@@ -128292,17 +128292,10 @@
             ]
           },
           {
-            "field": "Simultaneous blocks / categories and choices",
+            "field": "New / retail IDR observation",
             "source": "brand/VALETON.md",
             "signals": [
-              "question_mark"
-            ]
-          },
-          {
-            "field": "Synth / acoustic functions",
-            "source": "brand/VALETON.md",
-            "signals": [
-              "question_mark"
+              "unverified"
             ]
           },
           {
@@ -128310,6 +128303,85 @@
             "source": "brand/VALETON.md",
             "signals": [
               "unverified"
+            ]
+          },
+          {
+            "field": "Other relevant features",
+            "source": "brand/VALETON.md",
+            "signals": [
+              "conflict"
+            ]
+          },
+          {
+            "field": "Expression / socket roles",
+            "source": "brand/VALETON.md",
+            "signals": [
+              "unverified"
+            ]
+          },
+          {
+            "field": "Expression / assignment scope",
+            "source": "brand/VALETON.md",
+            "signals": [
+              "unverified",
+              "conflict"
+            ]
+          },
+          {
+            "field": "Expression / position and coverage",
+            "source": "brand/VALETON.md",
+            "signals": [
+              "unverified"
+            ]
+          },
+          {
+            "field": "Headphones / preset navigation",
+            "source": "brand/VALETON.md",
+            "signals": [
+              "not_established"
+            ]
+          },
+          {
+            "field": "IDR unresolved Shopee variation",
+            "source": "brand/VALETON.md",
+            "signals": [
+              "unknown",
+              "unresolved"
+            ]
+          },
+          {
+            "field": "IDR / separate sold-out hardware",
+            "source": "brand/VALETON.md",
+            "signals": [
+              "unknown"
+            ]
+          },
+          {
+            "field": "IDR / separate cached hardware ask",
+            "source": "brand/VALETON.md",
+            "signals": [
+              "unknown"
+            ]
+          },
+          {
+            "field": "Firmware / first hardware release",
+            "source": "brand/VALETON.md",
+            "signals": [
+              "unresolved"
+            ]
+          },
+          {
+            "field": "Firmware / release date",
+            "source": "brand/VALETON.md",
+            "signals": [
+              "unknown"
+            ]
+          },
+          {
+            "field": "Pitch / note handling",
+            "source": "brand/VALETON.md",
+            "signals": [
+              "not_established"
             ]
           }
         ]
@@ -211916,7 +211988,7 @@
       },
       "Valeton::GP-180": {
         "model_key": "Valeton::GP-180",
-        "checked_date": "2026-11-22",
+        "checked_date": "2027-01-01",
         "first_release": {
           "date": "2026",
           "precision": "year",
@@ -211931,11 +212003,11 @@
           "version": "1.1.1",
           "date": null,
           "precision": "unknown",
-          "status": "latest_located",
+          "status": "verified_latest",
           "source_urls": [
-            "https://www.valeton.net/wpfd_file/gp-180-firmware-v1-1-1-zip%EF%BC%88compatible-with-computer-software-v2-1-0-and-mobile-software-v2-1-0%EF%BC%89/"
+            "https://www.valeton.net/firmware/#130-246-wpfd-gp-180"
           ],
-          "note": "Highest numbered exact-model official package located is1.1.1,4.13MB,paired with desktop/mobile2.1.0. Created/Updated25-08-2026 are repository fields, not independently verified firmware release dates. Dynamic catalogue prevents exhaustive latest guarantee; no firmware executed."
+          "note": "Valeton lists 1.1.1 as the latest GP-180 firmware, compatible with desktop and mobile software 2.1.0. The directory does not give a firmware release date."
         },
         "pitch": {
           "status": "documented_polyphonic",
@@ -211954,6 +212026,12 @@
           ]
         },
         "sources": [
+          {
+            "url": "https://www.valeton.net/firmware/#130-246-wpfd-gp-180",
+            "title": "Valeton GP-180 firmware directory",
+            "access": "checked 2027-01-01",
+            "evidence": "The GP-180 folder lists 1.1.1 above 1.0.0 and specifies desktop and mobile software 2.1.0."
+          },
           {
             "url": "https://www.valeton.net/wpfd_file/gp-180-firmware-v1-1-1-zip%EF%BC%88compatible-with-computer-software-v2-1-0-and-mobile-software-v2-1-0%EF%BC%89/",
             "title": "Official GP-180 firmware1.1.1 package listing",
@@ -212066,7 +212144,93 @@
             ],
             "duration": null,
             "audit_format": "firmware-pitch-v1"
+          },
+          {
+            "model_key": "Valeton::GP-180",
+            "checked_date": "2026-11-22",
+            "first_release": {
+              "date": "2026",
+              "precision": "year",
+              "kind": "documented public demonstration year; exact first release unresolved",
+              "source_urls": [
+                "https://www.youtube.com/watch?v=SSWWvIbY_8w",
+                "https://www.youtube.com/watch?v=G3fLXbJH67A"
+              ],
+              "note": "Original NAMM demonstration video published23February2026 predates official26March introduction.2026 is established; exact announcement/show/shipment date is not inferred from either upload."
+            },
+            "firmware": {
+              "version": "1.1.1",
+              "date": null,
+              "precision": "unknown",
+              "status": "latest_located",
+              "source_urls": [
+                "https://www.valeton.net/wpfd_file/gp-180-firmware-v1-1-1-zip%EF%BC%88compatible-with-computer-software-v2-1-0-and-mobile-software-v2-1-0%EF%BC%89/"
+              ],
+              "note": "Highest numbered exact-model official package located is1.1.1,4.13MB,paired with desktop/mobile2.1.0. Created/Updated25-08-2026 are repository fields, not independently verified firmware release dates. Dynamic catalogue prevents exhaustive latest guarantee; no firmware executed."
+            },
+            "pitch": {
+              "status": "documented_polyphonic",
+              "algorithms": "Exact GP-180 firmware1.1.1 effects list explicitly labels OCTA,Pitch and P-Bend polyphonic; Hammy monophonic in PRE and WAH. Detune spans±50cents. Complete transposition endpoints and scale-aware harmony not established.",
+              "preset": "200 patch slots,100 factory-filled;12 reorderable effect slots subject to DSP. PRE menu alternatives do not guarantee all pitch choices concurrently.",
+              "dsp": "No per-pitch CPU percentage published in inspected documentation. Native A2 Lite mode uses more DSP; insufficient resources gray out choices or disable modules. Twelve movable slots do not guarantee all combinations and are not1/12 CPU per effect.",
+              "source_urls": [
+                "https://res.diversitone.com/Uploads/wp/download/1787706399070.GP-180_Effect%20List_EN_Firmware%20V1.1.1.pdf",
+                "https://res.diversitone.com/Uploads/wp/download/1787706377421.GP-180_Online%20Manual_EN_Firmware%20V1.1.1.pdf",
+                "https://shop.valeton.net/products/gp-180"
+              ],
+              "measurements": [],
+              "notes": [
+                "Evidence is exact GP-180 manufacturer1.1.1 documentation previously fully read:39-page effects list and44-page operating manual. No GP-150 pitch specification inherited.",
+                "No tracking-quality or latency test; stereo effects and capture storage do not establish note polyphony."
+              ]
+            },
+            "sources": [
+              {
+                "url": "https://www.valeton.net/wpfd_file/gp-180-firmware-v1-1-1-zip%EF%BC%88compatible-with-computer-software-v2-1-0-and-mobile-software-v2-1-0%EF%BC%89/",
+                "title": "Official GP-180 firmware1.1.1 package listing",
+                "access": "web page read",
+                "evidence": "4.13MB;paired with desktop/mobile2.1.0;25August2026 repository timestamps do not prove firmware release date."
+              },
+              {
+                "url": "https://www.youtube.com/watch?v=G3fLXbJH67A",
+                "title": "Valeton official GP-150 and GP-180 public introduction",
+                "access": "retained indexed official video metadata",
+                "evidence": "Published26March2026;public introduction,first shipment unresolved."
+              },
+              {
+                "url": "https://res.diversitone.com/Uploads/wp/download/1787706399070.GP-180_Effect%20List_EN_Firmware%20V1.1.1.pdf",
+                "title": "Manufacturer GP-180 firmware1.1.1 effects list",
+                "access": "retained prior complete39-page PDF text read and selected page visual inspection",
+                "evidence": "Printed4,6,27:OCTA/Pitch/P-Bend polyphonic;Hammy monophonic;Detune±50cents.196menu rows,not unique DSP implementations."
+              },
+              {
+                "url": "https://res.diversitone.com/Uploads/wp/download/1787706377421.GP-180_Online%20Manual_EN_Firmware%20V1.1.1.pdf",
+                "title": "Manufacturer GP-180 firmware1.1.1 operating manual",
+                "access": "retained prior complete44-page PDF read",
+                "evidence": "Printed15–17:20nativeA2Lite/100converted files separate;native mode more DSP;resource exhaustion can disable modules."
+              },
+              {
+                "url": "https://shop.valeton.net/products/gp-180",
+                "title": "Valeton official GP-180 shop",
+                "access": "web page read",
+                "evidence": "200patch slots/100factory;12reorderable modules;not per-pitch CPU cost."
+              },
+              {
+                "url": "https://www.youtube.com/watch?v=SSWWvIbY_8w",
+                "title": "Original GP-150/GP-180 NAMM2026 demonstration",
+                "access": "indexed original video metadata and description",
+                "evidence": "INFOMUSICFilms original show demonstration published23February2026;predates official26March video,not exact first-shipment date."
+              }
+            ],
+            "duration": null,
+            "audit_format": "firmware-pitch-v1"
           }
+        ],
+        "pitch_checked_date": "2026-11-22",
+        "firmware_checked_date": "2027-01-01",
+        "notes": [
+          "Firmware rechecked on 2027-01-01. The pitch evidence retains its 2026-11-22 review date and original revision limits.",
+          "Earlier firmware evidence as of 2026-11-22 · Highest numbered exact-model official package located is1.1.1,4.13MB,paired with desktop/mobile2.1.0. Created/Updated25-08-2026 are repository fields, not independently verified firmware release dates. Dynamic catalogue prevents exhaustive latest guarantee; no firmware executed."
         ]
       },
       "Valeton::GP-200": {
@@ -219823,8 +219987,8 @@
     "next_models": [],
     "status": "all_models_checked_with_explicit_gaps",
     "completed_model_count": 403,
-    "last_model": "Valeton::GP-150",
-    "last_commit_parent": "67699c6b9146fd3f557621fc86975c6d9d7a4879",
+    "last_model": "Valeton::GP-180",
+    "last_commit_parent": "d6c9ef0f4bd78cce553a1164216ae5eb1e891b6a",
     "format_version": "firmware-pitch-v1",
     "pitch_next_models": [],
     "pitch_completed_model_count": 403,
